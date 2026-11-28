@@ -2,3 +2,15 @@
 # Default: 20
 # Range: 1 ~ 9999
 tick_delay = 20
+#How many blocks the artisan hopper reaches on the X axis in each direction
+# Default: 4
+# Range: 0 ~ 32
+hopper_range_x = 4
+#How many blocks the artisan hopper reaches on the Y axis in each direction
+# Default: 1
+# Range: 0 ~ 32
+hopper_range_y = 1
+#How many blocks the artisan hopper reaches on the Z axis in each direction
+# Default: 4
+# Range: 0 ~ 32
+hopper_range_z = 4

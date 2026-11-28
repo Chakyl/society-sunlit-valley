@@ -86,6 +86,29 @@ let fishSmokerRecipe = (e, input, output) => {
         processing_hours: 4
     })
 }
+let baitMakerRecipe = (e, input) => {
+    let inputs = [{ item: input }];
+    e.custom({
+        type: "artisan_machines:bait_maker",
+        rank: 0,
+        required_upgrades: [],
+        chanced_results: [
+            {
+                chance: 1.0,
+                stack: {
+                    identifier: "starcatcher:targeted_bait",
+                    count: 1,
+                    data_components_patch: {
+                        "starcatcher:modifiers": [{ extra_chance: 100, fish: input, type: "starcatcher:increase_chance" }
+                        ]
+                    },
+                }
+            }
+        ],
+        ingredients: inputs,
+        processing_hours: 4
+    });
+}
 let mayoMachineRecipe = (e, input, output) => {
     let inputs = [{ item: input }];
     e.custom({
@@ -307,6 +330,33 @@ ServerEvents.recipes((e) => {
             ],
             processing_hours: 240
         })
+
+        e.custom({
+            type: "artisan_machines:ancient_cask",
+            rank: 0,
+            required_upgrades: [],
+            chanced_results: [
+                {
+                    chance: 1.0,
+                    stack: {
+                        identifier: ingredient,
+                        data_components_patch: {
+                            "quality_food:quality": {
+                                level: 3,
+                                type: "quality_food:diamond"
+                            }
+                        },
+                        count: 1
+                    }
+                }
+            ],
+            ingredients: [
+                {
+                    item: ingredient
+                }
+            ],
+            processing_hours: 480
+        })
     });
     [
         // { input: "aquaculture:tin_can", output: ["3x numismatics:cog"] },
@@ -382,6 +432,29 @@ ServerEvents.recipes((e) => {
         mayoMachineRecipe(e, egg.item, egg.mayo)
     });
     global.FISH.forEach((fish) => {
+        baitMakerRecipe(e, fish.item);
         fishSmokerRecipe(e, fish.item, `society:smoked_${global.getFishMappedItemName(fish.item)}`)
     });
+
+    e.custom({
+        type: "artisan_machines:deluxe_worm_farm",
+        chanced_results: [
+            {
+                chance: 1.0,
+                stack: {
+                    identifier: "starcatcher:seeking_worm"
+                }
+            }
+        ],
+        ingredients: [
+            {
+                item: "starcatcher:worm"
+            }
+        ],
+        processing_hours: 4,
+        rank: 0,
+        required_upgrades: []
+    })
 });
+
+
