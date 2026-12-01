@@ -1,8 +1,14 @@
 {
   "shop_id": "guild",
-  "name": { "translate": "shop.society_trading.guild" },
-  "texture": "create:textures/block/industrial_iron_block",
-  "jei_catalyst": { "id": "minecraft:leather_boots" },
+  "name": {
+    "translate": "shop.society_trading.guild"
+  },
+  "appearance": {
+    "texture": "create:textures/block/industrial_iron_block"
+  },
+  "jei_catalyst": {
+    "id": "minecraft:leather_boots"
+  },
   "selector_weight": 1,
   "trades": [
     {
@@ -136,7 +142,9 @@
       },
       "numismatics_cost": 32768,
       "stage_required": "adventuring_mastery",
-      "unlock_description": { "translate":  "jei.society_trading.adventuring_mastery_unlocked" },
+      "unlock_description": {
+        "translate": "jei.society_trading.adventuring_mastery_unlocked"
+      },
       "trade_id": "guild_collar_tag"
     },
     {
@@ -162,7 +170,9 @@
       },
       "numismatics_cost": 4096,
       "stage_required": "adventuring_mastery",
-      "unlock_description": { "translate":  "jei.society_trading.adventuring_mastery_unlocked" },
+      "unlock_description": {
+        "translate": "jei.society_trading.adventuring_mastery_unlocked"
+      },
       "trade_id": "guild_drum"
     },
     {
@@ -176,7 +186,9 @@
       },
       "numismatics_cost": 16384,
       "stage_required": "adventuring_mastery",
-      "unlock_description": { "translate":  "jei.society_trading.adventuring_mastery_unlocked" },
+      "unlock_description": {
+        "translate": "jei.society_trading.adventuring_mastery_unlocked"
+      },
       "trade_id": "guild_wayward_lantern"
     },
     {

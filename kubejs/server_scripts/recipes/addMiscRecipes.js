@@ -50,7 +50,7 @@ ServerEvents.recipes((e) => {
   e.shapeless("create:tree_fertilizer", [
     "4x farmersdelight:straw",
     "4x society:sap",
-    "twigs:pebble",
+    "nomansland:pebbles",
   ]);
   e.shapeless("3x society:prismatic_shard", [
     "society:token_of_unity",
@@ -112,12 +112,12 @@ ServerEvents.recipes((e) => {
     f: "society:hardwood",
   });
   // Earth Crystal
-  // e.shaped("artisan_machines:tapper", [" C ", "lwl", " e "], {
-  //   w: "meadow:wooden_bucket",
-  //   l: "meadow:fire_log",
-  //   e: "society:earth_crystal",
-  //   C: "minecraft:copper_block",
-  // });
+  e.shaped("artisan_machines:tapper", [" C ", "ewe", "lll"], {
+    w: "meadow:wooden_bucket",
+    l: "meadow:fire_log",
+    e: "etcetera:rubber",
+    C: "minecraft:copper_block",
+  });
   e.shaped("artisan_machines:mayonnaise_machine", [" e ", "fcf", "fCf"], {
     c: "minecraft:composter",
     C: "minecraft:copper_block",
@@ -216,12 +216,12 @@ ServerEvents.recipes((e) => {
     f: "society:small_gizmo",
     I: "minecraft:iron_block",
   });
-  // e.shaped("artisan_machines:mushroom_log", ["LLL", "LML", "mPm"], {
-  //   L: "meadow:fire_log",
-  //   P: "society:mossberry_preserves",
-  //   m: "society:mossberry",
-  //   M: "farmersdelight:rich_soil",
-  // });
+  e.shaped("artisan_machines:mushroom_log", ["mPm", "LLL", "LML"], {
+    L: "society:hardwood",
+    P: "society:mossberry_preserves",
+    m: "society:mossberry",
+    M: "farmersdelight:rich_soil",
+  });
   // Battery
   e.shaped("artisan_machines:crystalarium", ["IaI", "SDS", "IbI"], {
     D: "minecraft:diamond_block",
@@ -230,12 +230,12 @@ ServerEvents.recipes((e) => {
     a: "society:ancient_parts",
     I: "oreganized:lead_block",
   });
-  // e.shaped("artisan_machines:espresso_machine", ["iii", "ltl", "bib"], {
-  //   t: "herbalbrews:tea_kettle",
-  //   l: "minecraft:lime_dye",
-  //   b: "society:battery",
-  //   i: "create:zinc_ingot",
-  // });
+  e.shaped("artisan_machines:espresso_machine", ["iii", "ltl", "bib"], {
+    t: "herbalbrews:tea_kettle",
+    l: "minecraft:lime_dye",
+    b: "society:battery",
+    i: "create:zinc_ingot",
+  });
   // e.shaped("society:pickling_can", ["zbz", "scs", "zlz"], {
   //   l: "vintagedelight:salt_lamp_green",
   //   c: "minecraft:cactus",

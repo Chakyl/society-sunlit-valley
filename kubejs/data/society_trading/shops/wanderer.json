@@ -1,7 +1,11 @@
 {
   "shop_id": "wanderer",
-  "name": { "translate": "shop.society_trading.wanderer" },
-  "texture": "minecraft:textures/block/light_blue_glazed_terracotta",
+  "name": {
+    "translate": "shop.society_trading.wanderer"
+  },
+  "appearance": {
+    "texture": "minecraft:textures/block/light_blue_glazed_terracotta"
+  },
   "entity": "minecraft:wandering_trader",
   "hidden_from_selector": true,
   "jei_catalyst": {

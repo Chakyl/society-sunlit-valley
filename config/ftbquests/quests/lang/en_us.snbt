@@ -96,13 +96,7 @@
 	quest.0462313FFAEC4054.quest_subtitle: "FE - Furniture Energy"
 	quest.0462313FFAEC4054.title: "Furniture Constructing"
 	quest.048655663A5A82FC.quest_desc: ["The &6Market&r is the most essential supplier of your farm. It stocks seeds, farming, and cooking supplies."]
-	quest.057A1891E5864EBF.quest_desc: [
-		"Buying seeds for crops that require them really eats into your margins. The &6Seed Maker&r turns crops into seeds for free."
-		""
-		"Using crops with any quality will turn the seed into the lowest quality inputed into the &6Seed Maker&r in &61&r day. "
-		""
-		"Quality seeds will have a higher chance to grow quality crops, making it worth your time to produce good seeds!"
-	]
+	quest.057A1891E5864EBF.quest_desc: ["Buying seeds for crops that require them really eats into your margins. The &6Seed Maker&r turns crops into seeds for free in an hour."]
 	quest.062C9E95DF7C987D.quest_desc: [
 		""
 		""
@@ -524,6 +518,12 @@
 		""
 		"Few weapons rival it in raw power and speed."
 	]
+	quest.1CEABBD06473F6C8.quest_desc: [
+		"Some resources can only be obtained by leveling up your skills. Gaining access to these resources unlocks more advanced equipment for your farm."
+		""
+		"&6Sap&r is an example of this as it is unlocked at Foraging level 3 when chopping trees. It can be smelted into &6Rubber&r to craft &6Tappers&r."
+	]
+	quest.1CEABBD06473F6C8.title: "Skillful Sap"
 	quest.1D21615AEE411491.quest_desc: ["More effective fertilizers can be crafted using &6Plant Nutrients&r. Any good farmer will work towards stockpiling them."]
 	quest.1D21615AEE411491.title: "Advanced Fertilizers"
 	quest.1D39A308673157BA.quest_desc: [
@@ -762,7 +762,7 @@
 	quest.29C3F528FEC4D0C7.quest_subtitle: "&6Copper or Reinforced Brewingstation"
 	quest.2A64214504AAD5E5.quest_desc: ["The &6Fisher&r sells fishing rods and addons to upgrade them."]
 	quest.2B3BEC36F6C0F6BE.quest_desc: [
-		"Oak, Dark Oak, Spruce, and Pine trees can be tapped using a &6Tapper&r. "
+		"Various types of trees such as Oak, Dark Oak, Spruce, and Pine can be tapped using a &6Tapper&r. "
 		""
 		"The type of tree tapped will determine how many days it will take to complete as well as the output."
 	]
@@ -2208,7 +2208,7 @@
 	quest.7B26713E5E4E25CB.title: "The Automation Era"
 	quest.7B2AB58CA9C1C19B.quest_desc: ["The &6Barkeeper&r sells food and various multiplayer-oriented items, such as &6Cameras&r and &6Easels&r."]
 	quest.7B2AB58CA9C1C19B.title: "Barkeeper"
-	quest.7B2EB2B56F155E49.quest_desc: ["&6Oak Resin&r is tapped from oak logs, and is used as a sealant for many fluid-related items."]
+	quest.7B2EB2B56F155E49.quest_desc: ["&6Oak Resin&r is tapped from oak logs, and is used as a sealant for many fluid-related items such as &6Wine Kegs&r."]
 	quest.7BA3A7D6D37CFA69.title: "Mineral Collection Complete!"
 	quest.7BCC4E221CF97D0B.quest_desc: ["&6Frames&r are placeholder blocks for builds that can be quickly replaced by right clicking with a block. "]
 	quest.7BCC4E221CF97D0B.title: "Framing out a Building"

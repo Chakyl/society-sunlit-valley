@@ -3,9 +3,11 @@
 	"name": {
 		"translate": "shop.society_trading.building_shop.home"
 	},
-	"texture": "dialog:textures/portraits/carpenter",
+	"appearance": {
+		"texture": "dialog:textures/portraits/carpenter",
+		"display_type": "image"
+	},
 	"hidden_from_selector": true,
-	"display_type": "image",
 	"jei_catalyst": {
 		"id": "tanukidecor:antique_bed"
 	},

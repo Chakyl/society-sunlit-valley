@@ -3,7 +3,9 @@
   "name": {
     "translate": "shop.society_trading.market"
   },
-  "texture": "dialog:textures/portraits/market",
+  "appearance": {
+    "texture": "dialog:textures/portraits/market"
+  },
   "villager_profession": "farmer",
   "stage_required": "invited_market",
   "block_tag": "society:opens_market",
@@ -1004,7 +1006,7 @@
     },
     {
       "offer": {
-        "id": "society:placeholder",
+        "id": "artisan_machines:dehydrator",
         "count": 1
       },
       "request": {

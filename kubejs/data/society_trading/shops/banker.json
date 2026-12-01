@@ -1,7 +1,11 @@
 {
   "shop_id": "banker",
-  "name": { "translate": "shop.society_trading.banker" },
-  "texture": "dialog:textures/portraits/banker",
+  "name": {
+    "translate": "shop.society_trading.banker"
+  },
+  "appearance": {
+    "texture": "dialog:textures/portraits/banker"
+  },
   "jei_catalyst": {
     "id": "society:villager",
     "components": {

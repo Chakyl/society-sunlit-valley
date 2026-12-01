@@ -3,7 +3,9 @@
   "name": {
     "translate": "shop.society_trading.carpenter"
   },
-  "texture": "dialog:textures/portraits/carpenter",
+  "appearance": {
+    "texture": "dialog:textures/portraits/carpenter"
+  },
   "jei_catalyst": {
     "id": "society:villager",
     "components": {

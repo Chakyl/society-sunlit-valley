@@ -46,6 +46,19 @@ let wineKegRecipe = (e, input) => {
         processing_hours: 144
     })
 }
+
+let seedMakerRecipe = (e, input) => {
+    let output = [{ chance: 1.0, stack: { identifier: input.seed, count: input.item == "society:ancient_fruit" ? 1 : 3 } }];
+    let inputs = [{ item: input.item }]
+    e.custom({
+        type: 'artisan_machines:seed_maker',
+        rank: 0,
+        required_upgrades: [],
+        chanced_results: output,
+        ingredients: inputs,
+        processing_hours: 1
+    })
+}
 let fishSmokerRecipe = (e, input, output) => {
     let inputs = [{ item: input }];
 
@@ -64,27 +77,7 @@ let fishSmokerRecipe = (e, input, output) => {
         ],
         ingredients: inputs,
         processing_hours: 4
-    })
-    e.custom({
-        type: "artisan_machines:fish_smoker",
-        rank: 1,
-        required_upgrades: [
-            {
-                item: "artisan_machines:ancient_roe"
-            }
-        ],
-        chanced_results: [
-            {
-                chance: 1.0,
-                stack: {
-                    identifier: output,
-                    count: 2
-                }
-            }
-        ],
-        ingredients: inputs,
-        processing_hours: 4
-    })
+    });
 }
 let baitMakerRecipe = (e, input) => {
     let inputs = [{ item: input }];
@@ -99,7 +92,7 @@ let baitMakerRecipe = (e, input) => {
                     identifier: "starcatcher:targeted_bait",
                     count: 1,
                     data_components_patch: {
-                        "starcatcher:modifiers": [{ extra_chance: 100, fish: input, type: "starcatcher:increase_chance" }
+                        "starcatcher:modifiers": [{ chance: 0.9, entry: input, type: "starcatcher:force_select_fish_from_entry" }
                         ]
                     },
                 }
@@ -127,14 +120,13 @@ let mayoMachineRecipe = (e, input, output) => {
         ingredients: inputs,
         processing_hours: 3
     })
+}
+let cheesePressRecipe = (e, input, output) => {
+    let inputs = [{ item: input }];
     e.custom({
-        type: "artisan_machines:mayonnaise_machine",
-        rank: 1,
-        required_upgrades: [
-            {
-                item: "artisan_machines:enkephalin"
-            }
-        ],
+        type: 'artisan_machines:cheese_press',
+        rank: 0,
+        required_upgrades: [],
         chanced_results: [
             {
                 chance: 1.0,
@@ -142,20 +134,12 @@ let mayoMachineRecipe = (e, input, output) => {
                     identifier: output,
                     count: 1
                 }
-            },
-            {
-                chance: 0.05,
-                stack: {
-                    identifier: "society:supreme_mayonnaise",
-                    count: 1
-                }
             }
         ],
         ingredients: inputs,
-        processing_hours: 3
+        processing_hours: 6
     })
 }
-
 let preservesJarRecipe = (e, input) => {
     let output = [{ chance: 1.0, stack: { identifier: `society:${input.item.path}_preserves`, count: 1 } }];
     let inputs = []
@@ -192,6 +176,10 @@ const artisanBulkGenerators = (e, crop) => {
         }
         if (crop.products.includes("dried")) {
             basicArtisanMachineRecipe(e, "artisan_machines:dehydrator", { id: crop.item, count: 5 }, { identifier: `society:dried_${crop.item.path}`, count: 1 }, 144)
+        }
+        if (crop.seed) {
+            seedMakerRecipe(e, crop)
+
         }
         // if (crop.products.includes("pickle")) data.values[crop.pickle ? crop.pickle : `society:pickled_${crop.item.path}`] = global.getSaleData(calculatePickleValue(baseCropValue), [])
         // if (crop.products.includes("dried")) data.values[crop.dried ? crop.dried : `society:dried_${crop.item.path}`] = global.getSaleData(calculateDriedValue(baseCropValue), [])
@@ -420,9 +408,72 @@ ServerEvents.recipes((e) => {
             chanced_results: doubledOutputs,
             ingredients: [{ item: recipe.input }],
             processing_hours: 24
+        });
+    });
+    [
+        { input: "society:truffle", output: ["1x society:truffle_oil"] },
+        { input: 'culturaldelights:corn_cob', output: ["1x society:oil"] },
+        { input: "atmospheric:yellow_blossoms", output: ["1x society:oil"] },
+        { input: "minecraft:torchflower", output: ["3x society:oil"] },
+
+    ].forEach((recipe) => {
+        let outputs = []
+        recipe.output.forEach((out) => {
+            let itemStack = Item.of(out);
+            outputs.push({ chance: 1, stack: { identifier: itemStack.id, count: itemStack.count } })
+        })
+        e.custom({
+            type: "artisan_machines:oil_maker",
+            rank: 0,
+            required_upgrades: [],
+            chanced_results: outputs,
+            ingredients: [{ item: recipe.input }],
+            processing_hours: 24
         })
     });
-
+    [
+        { input: "minecraft:wool", tag: true, output: ["society:canvas"] },
+        { input: "etcetera:cotton_flower", output: ["society:canvas"] },
+        { input: "society:fine_wool", output: ["society:merino_wool"] },
+        { input: "crittersandcompanions:silk", output: ["society:merino_wool"] },
+    ].forEach((recipe) => {
+        let outputs = []
+        let inputs = []
+        if (recipe.tag) inputs.push({ tag: recipe.input });
+        else inputs.push({ item: recipe.input });
+        recipe.output.forEach((out) => {
+            let itemStack = Item.of(out);
+            outputs.push({ chance: 1, stack: { identifier: itemStack.id, count: itemStack.count } })
+        })
+        e.custom({
+            type: "artisan_machines:loom",
+            rank: 0,
+            required_upgrades: [],
+            chanced_results: outputs,
+            ingredients: inputs,
+            processing_hours: 4
+        })
+    });
+    [
+        { input: "society:ground_coffee", output: ["society:espresso"] },
+    ].forEach((recipe) => {
+        let outputs = []
+        let inputs = []
+        if (recipe.tag) inputs.push({ tag: recipe.input });
+        else inputs.push({ item: recipe.input });
+        recipe.output.forEach((out) => {
+            let itemStack = Item.of(out);
+            outputs.push({ chance: 1, stack: { identifier: itemStack.id, count: itemStack.count } })
+        })
+        e.custom({
+            type: "artisan_machines:espresso_machine",
+            rank: 0,
+            required_upgrades: [],
+            chanced_results: outputs,
+            ingredients: inputs,
+            processing_hours: 4
+        })
+    });
     global.CROP_DEFINITIONS.forEach((crop) => artisanBulkGenerators(e, crop));
     global.FORAGE_CROPS.forEach((crop) => artisanBulkGenerators(e, crop));
     global.MUSHROOMS.forEach((crop) => {
@@ -430,6 +481,10 @@ ServerEvents.recipes((e) => {
     });
     global.EGGS.forEach((egg) => {
         mayoMachineRecipe(e, egg.item, egg.mayo)
+    });
+    global.MILK.forEach((milk) => {
+        cheesePressRecipe(e, milk.item, milk.cheese)
+        if (milk.lgMilk && milk.lgCheese) cheesePressRecipe(e, milk.lgMilk, milk.lgCheese)
     });
     global.FISH.forEach((fish) => {
         baitMakerRecipe(e, fish.item);
@@ -456,5 +511,6 @@ ServerEvents.recipes((e) => {
         required_upgrades: []
     })
 });
+
 
 

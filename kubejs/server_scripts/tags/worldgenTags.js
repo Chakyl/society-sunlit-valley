@@ -1,8 +1,8 @@
 ServerEvents.tags("worldgen/biome", (e) => {
     e.add("society:mining_biomes", "#minecraft:is_overworld");
     e.add("minecraft:without_zombie_sieges", "#minecraft:is_overworld");
-    e.add("forge:is_snowy", "society:frozen_caves");
-    e.add("forge:is_snowy", "society:frozen_maelstrom");
+    e.add("c:is_snowy", "society:frozen_caves");
+    e.add("c:is_snowy", "society:frozen_maelstrom");
     e.add("minecraft:is_end", "society:umbra_barrens");
 
     const magmaGeodeBiomes = [

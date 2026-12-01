@@ -1,8 +1,14 @@
 {
   "shop_id": "barkeeper",
-  "name": { "translate": "shop.society_trading.barkeeper" },
-  "texture": "beachparty:textures/item/honey_cocktail",
-  "jei_catalyst": { "id": "brewery:beer_hops" },
+  "name": {
+    "translate": "shop.society_trading.barkeeper"
+  },
+  "appearance": {
+    "texture": "beachparty:textures/item/honey_cocktail"
+  },
+  "jei_catalyst": {
+    "id": "brewery:beer_hops"
+  },
   "villager_profession": "beach_guy",
   "selector_weight": 1,
   "trades": [

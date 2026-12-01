@@ -1,0 +1,174 @@
+{
+  "values": {
+    "artisan_machines:ancient_cog": {
+      "machines": [
+        "artisan_machines:seed_maker"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:add_random_to_result",
+          "chance": 0.05,
+          "stacks": [
+            {
+              "count": 1,
+              "id": "society:ancient_fruit_seeds"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    "artisan_machines:ancient_roe": {
+      "machines": [
+        "artisan_machines:fish_smoker"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:double_result"
+        }
+      ]
+    },
+    "artisan_machines:black_opal": {
+      "machines": [
+        "artisan_machines:crystalarium"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:transmute_result",
+          "transmutations": [
+            {
+              "chance": 0.1,
+              "original": {
+                "item": "minecraft:diamond"
+              },
+              "transmuted": {
+                "count": 1,
+                "id": "minecraft:diamond_block"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "artisan_machines:broken_clock": {
+      "machines": [
+        "artisan_machines:aging_cask"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:processing_time_multiplier",
+          "multiplier": 0.5
+        }
+      ]
+    },
+    "artisan_machines:cordycep": {
+      "machines": [
+        "artisan_machines:dehydrator"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:empty"
+        }
+      ]
+    },
+    "artisan_machines:enkephalin": {
+      "machines": [
+        "artisan_machines:mayonnaise_machine"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:add_all_to_result",
+          "chance": 1.0,
+          "stacks": [
+            {
+              "count": 1,
+              "id": "society:supreme_mayonnaise"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    "artisan_machines:gray_anatomy": {
+      "machines": [
+        "artisan_machines:wine_keg"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:double_result"
+        }
+      ]
+    },
+    "artisan_machines:infinity_worm": {
+      "machines": [
+        "artisan_machines:deluxe_worm_farm"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:infinite_craft",
+          "processing_hours": 4,
+          "result": [
+            {
+              "chance": 1.0,
+              "stack": {
+                "identifier": "starcatcher:seeking_worm"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "artisan_machines:inserter": {
+      "machines": [
+        "artisan_machines:ancient_cask"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:empty"
+        }
+      ]
+    },
+    "artisan_machines:pink_matter": {
+      "machines": [
+        "artisan_machines:cheese_press"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:transmute_result",
+          "transmutations": [
+            {
+              "chance": 1.0,
+              "original": {
+                "item": "minecraft:yellow_wool"
+              },
+              "transmuted": {
+                "count": 1,
+                "id": "minecraft:yellow_glazed_terracotta"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "artisan_machines:stone_hand": {
+      "machines": [
+        "artisan_machines:preserves_jar"
+      ]
+    },
+    "artisan_machines:tiny_gnome": {
+      "machines": [
+        "artisan_machines:loom"
+      ],
+      "upgrades": [
+        {
+          "type": "artisan_machines:add_random_to_result",
+          "chance": 0.25,
+          "stacks": [],
+          "tags": [
+            "#society:loot_furniture"
+          ]
+        }
+      ]
+    }
+  }
+}

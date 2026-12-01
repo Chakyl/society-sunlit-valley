@@ -43,7 +43,7 @@ function makeJsonIngredient(input, count, options) {
     var baseIngredient;
     var finalCount = count;
 
-    // Handle string inputs: "5x minecraft:iron_ingot" or "#forge:ingots"
+    // Handle string inputs: "5x minecraft:iron_ingot" or "#c:ingots"
     if (typeof input === "string") {
         var countMatch = input.match(/^(\d+)x\s+(.+)$/);
         if (countMatch) {

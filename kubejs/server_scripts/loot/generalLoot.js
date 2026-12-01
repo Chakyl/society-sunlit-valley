@@ -211,10 +211,10 @@ LootJS.modifiers((e) => {
     //     );
 
     // Seeds
-    e.addTableModifier("minecraft:grass").removeLoot("#forge:seeds");
-    e.addTableModifier("minecraft:tall_grass").removeLoot("#forge:seeds");
-    e.addTableModifier("minecraft:fern").removeLoot("#forge:seeds");
-    e.addTableModifier("minecraft:tall_fern").removeLoot("#forge:seeds");
+    e.addTableModifier("minecraft:grass").removeLoot("#c:seeds");
+    e.addTableModifier("minecraft:tall_grass").removeLoot("#c:seeds");
+    e.addTableModifier("minecraft:fern").removeLoot("#c:seeds");
+    e.addTableModifier("minecraft:tall_fern").removeLoot("#c:seeds");
 
     // Artisan Machines that save nbt on drop
     // e.addTableModifier("society:prize_machine").removeLoot("society:prize_machine");

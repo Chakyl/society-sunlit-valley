@@ -1,7 +1,11 @@
 {
   "shop_id": "wise_oak",
-  "name": { "translate": "shop.society_trading.wise_oak" },
-  "texture": "mysticaloaktree:textures/block/wise_oak",
+  "name": {
+    "translate": "shop.society_trading.wise_oak"
+  },
+  "appearance": {
+    "texture": "mysticaloaktree:textures/block/wise_oak"
+  },
   "hidden_from_selector": true,
   "jei_catalyst": {
     "id": "society:villager",
@@ -83,7 +87,7 @@
       },
       "request": {
         "id": "society:dried_glow_shroom",
-        "count":1
+        "count": 1
       },
       "trade_id": "wise_oak_dried_glow_shroom_for_"
     },
@@ -108,7 +112,9 @@
         "count": 1
       },
       "stage_required": "farming_mastery",
-      "unlock_description": { "translate":  "jei.society_trading.farming_mastery_unlocked" },
+      "unlock_description": {
+        "translate": "jei.society_trading.farming_mastery_unlocked"
+      },
       "trade_id": "wise_oak_mystic_syrup_for_fairy_dust"
     },
     {

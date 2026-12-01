@@ -191,6 +191,7 @@ let calculatePreservesValue = (cropValue) => (2 * (cropValue * 2)) + 64;
 let calculatePickleValue = (cropValue) => cropValue * 3;
 let calculateDriedValue = (cropValue) => (5 * (cropValue * 2)) + 128;
 let calculateMayoValue = (eggValue) => (2 * eggValue) + 32;
+let calculateCheeseValue = (cheeseValue) => (2 * cheeseValue);
 let calculatePristineValue = (baseValue) => (baseValue * 6) + 48;
 let calculateSmokeFishedValue = (baseValue) => (baseValue * 4);
 
@@ -249,6 +250,12 @@ ServerEvents.generateData('after_mods', (e) => {
     global.EGGS.forEach((egg) => {
         data.values[egg.item] = global.getSaleData(egg.value, [])
         if (egg.mayo) data.values[egg.mayo] = global.getSaleData(calculateMayoValue(egg.value), [])
+    })
+    global.MILK.forEach((milk) => {
+        data.values[milk.item] = global.getSaleData(milk.value, [])
+        if (milk.cheese) data.values[milk.cheese] = global.getSaleData(calculateCheeseValue(milk.value), [])
+        if (milk.lgMilk) data.values[milk.lgMilk] = global.getSaleData(milk.value * 4, [])
+        if (milk.lgCheese) data.values[milk.lgCheese] = global.getSaleData(calculateCheeseValue(milk.value * 4), [])
     })
     global.MISC_FORAGING.forEach((forage) => {
         data.values[forage.item] = global.getSaleData(forage.value, [])

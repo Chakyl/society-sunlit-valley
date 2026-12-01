@@ -14,3 +14,31 @@ hopper_range_y = 1
 # Default: 4
 # Range: 0 ~ 32
 hopper_range_z = 4
+#How many blocks the mini artisan hopper reaches on the X axis in each direction
+# Default: 2
+# Range: 0 ~ 32
+mini_hopper_range_x = 2
+#How many blocks the mini artisan hopper reaches on the Y axis in each direction
+# Default: 1
+# Range: 0 ~ 32
+mini_hopper_range_y = 1
+#How many blocks the mini artisan hopper reaches on the Z axis in each direction
+# Default: 2
+# Range: 0 ~ 32
+mini_hopper_range_z = 2
+#How many hours the mushroom log waits between each attempt at growing mushrooms
+# Default: 24
+# Range: 1 ~ 9999
+mushroom_log_hours = 24
+#How many blocks the mushroom log scans on the X axis in each direction
+# Default: 3
+# Range: 0 ~ 32
+mushroom_log_range_x = 3
+#How many blocks tall the mushroom log scans, starting at the log's level
+# Default: 9
+# Range: 1 ~ 64
+mushroom_log_range_y = 1
+#How many blocks the mushroom log scans on the Z axis in each direction
+# Default: 3
+# Range: 0 ~ 32
+mushroom_log_range_z = 3

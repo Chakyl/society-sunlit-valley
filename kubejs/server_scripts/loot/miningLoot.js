@@ -115,7 +115,7 @@ const addAdditionalGeodeRoll = (e, geodeStage) => {
             .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
             .addLoot(LootEntry.of("society:geode").randomChance(0.1));
         e.addBlockModifier(ore)
-            .matchBiome("#forge:is_cold")
+            .matchBiome("#c:is_cold")
             .hasAnyStage(geodeStage)
             .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
             .addLoot(LootEntry.of("society:frozen_geode").randomChance(0.1));
@@ -165,7 +165,7 @@ LootJS.modifiers((e) => {
             .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
             .addLoot(LootEntry.of("society:earth_crystal").randomChance(0.1));
         e.addBlockModifier(ore)
-            .matchBiome("#forge:is_cold")
+            .matchBiome("#c:is_cold")
             .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
             .matchPlayerCustom((player) => !player.isFake())
             .addLoot(LootEntry.of("society:frozen_geode").randomChance(0.1));
@@ -175,7 +175,7 @@ LootJS.modifiers((e) => {
             .matchPlayerCustom((player) => !player.isFake())
             .addLoot(LootEntry.of("society:frozen_geode").randomChance(0.1));
         e.addBlockModifier(ore)
-            .matchBiome("#forge:is_cold")
+            .matchBiome("#c:is_cold")
             .hasAnyStage("mineralogist")
             .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
             .addLoot(LootEntry.of("society:frozen_tear").randomChance(0.1));
@@ -208,7 +208,7 @@ LootJS.modifiers((e) => {
             .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
             .addLoot(LootEntry.of("society:pristine_star_shards").randomChance(0.06));
         e.addBlockModifier("society:geode_node")
-            .matchBiome("#forge:is_cold")
+            .matchBiome("#c:is_cold")
             .addLoot(LootEntry.of("society:frozen_geode").randomChance(0.1));
         e.addBlockModifier("society:geode_node")
             .addLoot(LootEntry.of("society:mining_monthly").randomChance(0.05));
@@ -255,7 +255,7 @@ LootJS.modifiers((e) => {
     });
     skullCavernOres.forEach((ore) => {
         e.addBlockModifier(ore)
-            .matchBiome("#forge:is_cold")
+            .matchBiome("#c:is_cold")
             .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
             .matchPlayerCustom((player) => !player.isFake())
             .addLoot(LootEntry.of("society:frozen_geode").randomChance(0.1));
@@ -265,7 +265,7 @@ LootJS.modifiers((e) => {
             .matchPlayerCustom((player) => !player.isFake())
             .addLoot(LootEntry.of("society:frozen_geode").randomChance(0.1));
         e.addBlockModifier(ore)
-            .matchBiome("#forge:is_cold")
+            .matchBiome("#c:is_cold")
             .hasAnyStage("mineralogist")
             .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
             .addLoot(LootEntry.of("society:frozen_tear").randomChance(0.1));
@@ -363,7 +363,7 @@ LootJS.modifiers((e) => {
     // e.addBlockModifier(overworldOres)
     //     .hasAnyStage("moon_extra_ore")
     //     .modifyLoot(Ingredient.all, (itemStack) => {
-    //         if (itemStack.hasTag("forge:raw_materials"))
+    //         if (itemStack.hasTag("c:raw_materials"))
     //             itemStack.setCount(itemStack.getCount() + 1);
     //         return itemStack;
     //     });

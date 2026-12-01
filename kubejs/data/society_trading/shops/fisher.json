@@ -3,7 +3,9 @@
   "name": {
     "translate": "shop.society_trading.fisher"
   },
-  "texture": "dialog:textures/portraits/fisher",
+  "appearance": {
+    "texture": "dialog:textures/portraits/fisher"
+  },
   "villager_profession": "fisher",
   "stage_required": "invited_fisher",
   "jei_catalyst": {
@@ -156,7 +158,7 @@
     },
     {
       "offer": {
-        "id": "artisanmachines:fish_smoker",
+        "id": "artisan_machines:fish_smoker",
         "count": 1
       },
       "request": {

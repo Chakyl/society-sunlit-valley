@@ -89,16 +89,16 @@ global.FORAGE_CROPS = [
     { item: "atmospheric:yucca_fruit", value: 8, products: ["preserves", "wine"], classifications: ["forage_crop", "fruit", "berry"] },
     { item: "atmospheric:currant", value: 8, products: ["preserves", "wine", "dried"], classifications: ["forage_crop", "fruit", "berry"] },
     { item: "atmospheric:aloe_leaves", value: 16, products: ["preserves"], classifications: ["forage_crop", "industrial"], seed: "atmospheric:aloe_kernels" },
-    { item: "society:morel", value: 16, products: ["dried"], classifications: ["forage_crop", "mushroom"] },
     { item: "society:winter_root", value: 16, products: [], classifications: ["forage_crop", "vegetable"] },
     { item: "society:cave_carrot", value: 22, products: [], classifications: ["forage_crop", "vegetable"] },
     { item: "society:wild_onion", value: 16, products: [], classifications: ["forage_crop", "vegetable"] },
-    { item: "society:leek", value: 16, products: [], classifications: ["forage_crop", "vegetable"] },
+    { item: "society:leek", value: 24, products: [], classifications: ["forage_crop", "vegetable"] },
+    { item: "society:juniper", value: 32, products: [], classifications: ["forage_crop", "seed"] },
     { item: "society:mint", value: 16, products: [], classifications: ["forage_crop", "herb"] },
+    { item: "society:morel", value: 64, products: ["dried"], classifications: ["forage_crop", "mushroom"] },
     { item: "society:blowball", value: 16, products: [], classifications: ["forage_crop", "flower"] },
-    { item: "society:juniper", value: 16, products: [], classifications: ["forage_crop", "seed"] },
     { item: "society:snow_yam", value: 16, products: [], classifications: ["forage_crop", "vegetable"] },
-    { item: "society:crabapple", value: 16, products: [], classifications: ["forage_crop", "fruit", "tree_crop"] },
+    { item: "society:crabapple", value: 20, products: [], classifications: ["forage_crop", "fruit", "tree_crop"] },
     { item: "nomansland:pear", value: 16, products: [], classifications: ["forage_crop", "fruit", "tree_crop"] },
 ]
 global.MUSHROOMS = [
@@ -111,6 +111,7 @@ global.MUSHROOMS = [
     { item: "minecraft:crimson_fungus", value: 16 },
     { item: "minecraft:warped_fungus", value: 16 },
     { item: "darkerdepths:glowshroom", value: 24 },
+    { item: "species:alphacene_mushroom", value: 80 },
     { item: "cluttered:blue_roundhead", value: 140 },
     { item: "cluttered:fly_agaric", value: 140 },
 ]
@@ -120,8 +121,8 @@ global.MISC_FOOD = [
 global.EGGS = [
     // Eggs
     { item: "minecraft:egg", mayo: "society:mayonnaise", value: 8 },
-    { item: "minecraft:brown_egg",mayo: "society:mayonnaise",  value: 8 },
-    { item: "minecraft:blue_egg",mayo: "society:mayonnaise",  value: 8 },
+    { item: "minecraft:brown_egg", mayo: "society:mayonnaise", value: 8 },
+    { item: "minecraft:blue_egg", mayo: "society:mayonnaise", value: 8 },
     { item: "untitledduckmod:duck_egg", mayo: "society:duck_mayonnaise", value: 12 },
     { item: "untitledduckmod:goose_egg", mayo: "society:goose_mayonnaise", value: 16 },
     { item: "wildernature:turkey_egg", mayo: "society:turkey_mayonnaise", value: 32 },
@@ -139,22 +140,13 @@ global.EGGS = [
     { item: "society:flamingo_egg", mayo: "society:flamingo_mayonnaise", value: 256 },
 ]
 global.MILK = [
-    { item: "society:sheep_milk", value: 8 },
-    { item: "society:milk", value: 16 },
-    { item: "society:grain_milk", value: 22 },
-    { item: "society:buffalo_milk", value: 64 },
-    { item: "society:goat_milk", value: 96 },
-    { item: "society:warped_milk", value: 96 },
-    { item: "society:amethyst_milk", value: 80 },
-    { item: "society:tri_bull_milk", value: 192 },
-    { item: "society:large_sheep_milk", value: 32 },
-    { item: "society:large_milk", value: 64 },
-    { item: "society:large_grain_milk", value: 88 },
-    { item: "society:large_buffalo_milk", value: 256 },
-    { item: "society:large_goat_milk", value: 384 },
-    { item: "society:large_warped_milk", value: 384 },
-    { item: "society:large_amethyst_milk", value: 320 },
-
+    { item: "society:sheep_milk", value: 8, cheese: "meadow:sheep_cheese_slice", lgMilk: "society:large_sheep_milk", lgCheese: "meadow:sheep_cheese_wheel" },
+    { item: "society:milk", value: 16, cheese: "meadow:cheese_slice", lgMilk: "society:large_milk", lgCheese: "meadow:cheese_wheel" },
+    { item: "society:grain_milk", value: 22, cheese: "meadow:grain_cheese_slice", lgMilk: "society:large_grain_milk", lgCheese: "meadow:grain_cheese_wheel" },
+    { item: "society:buffalo_milk", value: 64, cheese: "meadow:buffalo_cheese_slice", lgMilk: "society:large_buffalo_milk", lgCheese: "meadow:cheese_wheel" },
+    { item: "society:goat_milk", value: 96, cheese: "meadow:goat_cheese_slice", lgMilk: "society:large_goat_milk", lgCheese: "meadow:goat_cheese_wheel" },
+    { item: "society:warped_milk", value: 96, cheese: "meadow:warped_cheese_slice", lgMilk: "society:large_warped_milk", lgCheese: "meadow:cheese_wheel" },
+    { item: "society:amethyst_milk", value: 80, cheese: "meadow:amethyst_cheese_slice", lgMilk: "society:large_amethyst_milk", lgCheese: "meadow:amethyst_cheese_wheel" }
 ]
 global.MEAT = [
     { item: "minecraft:beef", value: 16 },
@@ -423,7 +415,8 @@ global.METALS = [
     { item: "society:sparkstone", value: 16 },
     { item: "oreganized:raw_silver", value: 64, storageBlock: "oreganized:raw_silver_block", ingot: "oreganized:silver_ingot", ingotBlock: "oreganized:silver_block" },
     { item: "minecraft:netherite_scrap", value: 1024 },
-    { item: "plentifulponds:oceanite", value: 2560 },
+    { item: "plentifulponds:oceanite", value: 284 },
+    { item: "plentifulponds:oceanite_cluster", value: 2556 },
 ]
 /**
  *   Artifacts
@@ -492,19 +485,19 @@ global.BUGS = [
  * 
  */
 global.FISH = [
-    { item: "starcatcher:blue_herring", value: 16 },
-    { item: "starcatcher:driftfin", value: 16 },
+    { item: "starcatcher:blue_herring", value: 20 },
+    { item: "starcatcher:driftfin", value: 20 },
     { item: "starcatcher:bluegigi", value: 16 },
-    { item: "starcatcher:silverveil_perch", value: 16 },
-    { item: "unusualfishmod:raw_sneep_snorp", value: 16 },
+    { item: "starcatcher:silverveil_perch", value: 20 },
+    { item: "unusualfishmod:raw_sneep_snorp", value: 22 },
     { item: "minecraft:salmon", value: 24 },
     { item: "starcatcher:dusktail_snapper", value: 24 },
-    { item: "unusualfishmod:raw_beaked_herring", value: 32 },
     { item: "starcatcher:agave_bream", value: 40 },
     { item: "starcatcher:pale_carp", value: 40 },
     { item: "starcatcher:hollowbelly_darter", value: 48 },
     { item: "starcatcher:petal_bass", value: 40 },
-    { item: "minecraft:cod", value: 16 },
+    { item: "minecraft:cod", value: 20 },
+    { item: "unusualfishmod:raw_beaked_herring", value: 52 },
     { item: "unusualfishmod:raw_picklefish", value: 48 },
     { item: "starcatcher:crystalback_boreal", value: 56 },
     { item: "starcatcher:rose_siamese_fish", value: 64 },

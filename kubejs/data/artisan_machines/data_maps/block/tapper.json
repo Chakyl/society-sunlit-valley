@@ -1,0 +1,139 @@
+{
+    "values": {
+        "minecraft:spruce_log": {
+            "processing_hours": 120,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:pine_tar"
+                    }
+                }
+            ]
+        },
+        "meadow:pine_log": {
+            "processing_hours": 120,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:pine_tar"
+                    }
+                }
+            ]
+        },
+        "windswept:pine_log": {
+            "processing_hours": 120,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:pine_tar"
+                    }
+                }
+            ]
+        },
+        "nomansland:pine_log": {
+            "processing_hours": 120,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:pine_tar"
+                    }
+                }
+            ]
+        },
+        "minecraft:oak_log": {
+            "processing_hours": 144,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:oak_resin"
+                    }
+                }
+            ]
+        },
+        "minecraft:dark_oak_log": {
+            "processing_hours": 144,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:oak_resin"
+                    }
+                }
+            ]
+        },
+        "minecraft:pale_oak_log": {
+            "processing_hours": 24,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "minecraft:resin_clump",
+                        "count": 8
+                    }
+                }
+            ]
+        },
+        "minecraft:acacia_log": {
+            "processing_hours": 24,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:sap",
+                        "count": 6
+                    }
+                }
+            ]
+        },
+        "minecraft:birch_log": {
+            "processing_hours": 24,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:sap",
+                        "count": 4
+                    }
+                }
+            ]
+        },
+        "nomansland:maple_log": {
+            "processing_hours": 96,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:maple_syrup"
+                    }
+                }
+            ]
+        },
+        "cluttered:fluorescent_maple_log": {
+            "processing_hours": 72,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:maple_syrup"
+                    }
+                }
+            ]
+        },
+        "cluttered:willow_log": {
+            "processing_hours": 168,
+            "result": [
+                {
+                    "chance": 1.0,
+                    "stack": {
+                        "identifier": "society:mystic_syrup"
+                    }
+                }
+            ]
+        }
+    }
+}

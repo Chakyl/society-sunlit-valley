@@ -1,7 +1,11 @@
 {
   "shop_id": "shepherd",
-  "name": { "translate": "shop.society_trading.shepherd" },
-  "texture": "dialog:textures/portraits/shepherd",
+  "name": {
+    "translate": "shop.society_trading.shepherd"
+  },
+  "appearance": {
+    "texture": "dialog:textures/portraits/shepherd"
+  },
   "villager_profession": "shepherd",
   "stage_required": "invited_shepherd",
   "selector_weight": -97,

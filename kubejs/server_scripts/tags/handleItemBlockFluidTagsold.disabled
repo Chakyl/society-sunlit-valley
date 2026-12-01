@@ -277,44 +277,44 @@ ServerEvents.tags("item", (e) => {
   // Misc tags
   e.add("stardew_fishing:bobbers", "society:needle_bobber");
   e.add("stardew_fishing:bobbers", "society:net_bobber");
-  e.add("forge:plates/lead", "oreganized:lead_sheet");
-  e.add("forge:plates", "oreganized:lead_sheet");
-  e.add("forge:plates/silver", "oreganized:silver_sheet");
-  e.add("forge:plates", "oreganized:silver_sheet");
-  e.add("forge:salt", "meadow:alpine_salt");
-  e.add("forge:crops", "society:tubabbaco");
-  e.add("forge:crops", "society:eggplant");
-  e.add("forge:crops", "farm_and_charm:strawberry");
-  e.add("forge:crops", "herbalbrews:green_tea_leaf");
-  e.add("forge:crops/cabbage", "farm_and_charm:lettuce");
-  e.add("forge:grapes", "nethervinery:warped_grape");
-  e.add("forge:grapes", "nethervinery:crimson_grape");
-  e.add("forge:vegetables/eggplant", "society:eggplant");
-  e.add("forge:vegetables", "society:eggplant");
+  e.add("c:plates/lead", "oreganized:lead_sheet");
+  e.add("c:plates", "oreganized:lead_sheet");
+  e.add("c:plates/silver", "oreganized:silver_sheet");
+  e.add("c:plates", "oreganized:silver_sheet");
+  e.add("c:salt", "meadow:alpine_salt");
+  e.add("c:crops", "society:tubabbaco");
+  e.add("c:crops", "society:eggplant");
+  e.add("c:crops", "farm_and_charm:strawberry");
+  e.add("c:crops", "herbalbrews:green_tea_leaf");
+  e.add("c:crops/cabbage", "farm_and_charm:lettuce");
+  e.add("c:grapes", "nethervinery:warped_grape");
+  e.add("c:grapes", "nethervinery:crimson_grape");
+  e.add("c:vegetables/eggplant", "society:eggplant");
+  e.add("c:vegetables", "society:eggplant");
   e.add("meadow:water_bottles", "herbalbrews:water_cup");
   e.add("farm_and_charm:water_bottles", "herbalbrews:water_cup");
-  e.add("forge:water_bottles", "herbalbrews:water_cup");
-  e.add("forge:food/raw_pasta", "farm_and_charm:raw_pasta");
-  e.add("forge:seeds", "farm_and_charm:strawberry_seed");
-  e.add("forge:salad_ingredients", "farm_and_charm:lettuce");
-  e.add("forge:grain/corn", "farm_and_charm:corn");
+  e.add("c:water_bottles", "herbalbrews:water_cup");
+  e.add("c:food/raw_pasta", "farm_and_charm:raw_pasta");
+  e.add("c:seeds", "farm_and_charm:strawberry_seed");
+  e.add("c:salad_ingredients", "farm_and_charm:lettuce");
+  e.add("c:grain/corn", "farm_and_charm:corn");
   e.add("candlelight:butter", "farm_and_charm:butter");
-  e.add("forge:cheeses", "farmlife:tribull_cheese_wedge");
+  e.add("c:cheeses", "farmlife:tribull_cheese_wedge");
   e.add("c:cheeses", "farmlife:tribull_cheese_wedge");
   e.add("meadow:cheese_blocks", "meadow:amethyst_cheese_block");
-  e.add("netherdepthsupgrade:lava_fishing_rod", "forge:tools/fishing_rods");
-  e.add("forge:rope", "brewery:rope");
-  e.add("forge:cobblestone", "meadow:cobbled_limestone");
-  e.remove("forge:chests/ender", "minecraft:ender_chest");
-  e.remove("forge:chests", "minecraft:ender_chest");
+  e.add("netherdepthsupgrade:lava_fishing_rod", "c:tools/fishing_rods");
+  e.add("c:rope", "brewery:rope");
+  e.add("c:cobblestone", "meadow:cobbled_limestone");
+  e.remove("c:chests/ender", "minecraft:ender_chest");
+  e.remove("c:chests", "minecraft:ender_chest");
   e.remove("whimsy_deco:gatcha_machine_accepts", "minecraft:diamond");
   // Vinery leaf fix
   e.add("minecraft:mineable/hoe", "vinery:apple_leaves");
   e.add("minecraft:mineable/hoe", "vinery:dark_cherry_leaves");
   // Tag tags
-  e.add("forge:food/cheese", "#forge:foods/cheese");
-  e.add("forge:food/pastas", "#forge:foods/pastas");
-  e.add("letsdo_addon_compat:tools/knives", "#forge:tools/knives");
+  e.add("c:food/cheese", "#c:foods/cheese");
+  e.add("c:food/pastas", "#c:foods/pastas");
+  e.add("letsdo_addon_compat:tools/knives", "#c:tools/knives");
   // Milk
   const bakeryMilks = ["minecraft:milk_bucket"];
   bakeryMilks.forEach((milk) => {
@@ -333,7 +333,7 @@ ServerEvents.tags("item", (e) => {
     e.remove("quark:seed_pouch_holdable", crop);
   });
   oresToTag.forEach((ore) => {
-    e.add("forge:ores", ore);
+    e.add("c:ores", ore);
   });
   [
     "society:boysenberry",
@@ -343,14 +343,14 @@ ServerEvents.tags("item", (e) => {
     "society:blueberry",
     "society:mossberry",
   ].forEach((berry) => {
-    e.add("forge:crops", berry);
-    e.add("forge:berries", berry);
-    e.add("forge:fruits", berry);
+    e.add("c:crops", berry);
+    e.add("c:berries", berry);
+    e.add("c:fruits", berry);
   });
   ["society:ancient_fruit", "society:mana_fruit", "society:sparkpod"].forEach(
     (berry) => {
-      e.add("forge:crops", berry);
-      e.add("forge:fruits", berry);
+      e.add("c:crops", berry);
+      e.add("c:fruits", berry);
     }
   );
   [
@@ -362,7 +362,7 @@ ServerEvents.tags("item", (e) => {
     "minecraft:warped_fungus",
     "minecraft:crimson_fungus",
   ].forEach((shroom) => {
-    e.add("forge:mushrooms", shroom);
+    e.add("c:mushrooms", shroom);
   });
   [
     "minecraft:apple",
@@ -372,7 +372,7 @@ ServerEvents.tags("item", (e) => {
     "minecraft:chorus_fruit",
     "minecraft:glow_berries",
   ].forEach((fruit) => {
-    e.add("forge:fruits", fruit);
+    e.add("c:fruits", fruit);
   });
   ['cluttered:sycamore_sapling', 'cluttered:fluorescent_maple_sapling', 'cluttered:crabapple_sapling'].forEach((fruit) => {
     e.add("minecraft:saplings", fruit);
@@ -390,7 +390,7 @@ ServerEvents.tags("item", (e) => {
     "untitledduckmod:raw_goose",
     'wildernature:pelican_meat'
   ].forEach((meat) => {
-    e.add("forge:raw_meat", meat);
+    e.add("c:raw_meat", meat);
   });
   [
     "minecraft:cooked_rabbit",
@@ -405,17 +405,17 @@ ServerEvents.tags("item", (e) => {
     "untitledduckmod:cooked_duck",
     'wildernature:cooked_pelican_meat'
   ].forEach((meat) => {
-    e.add("forge:cooked_meat", meat);
+    e.add("c:cooked_meat", meat);
   });
-  e.add("forge:milks", "meadow:wooden_grain_milk_bucket");
+  e.add("c:milks", "meadow:wooden_grain_milk_bucket");
   e.add("farm_and_charm:milk", "meadow:wooden_grain_milk_bucket");
   e.add("c:tools/shears", "society:magic_shears");
-  e.add("forge:shears", "society:magic_shears");
+  e.add("c:shears", "society:magic_shears");
   // Bulk
   [
     "c:vegetables",
     "diet:vegetables",
-    "forge:vegetables",
+    "c:vegetables",
     "farm_and_charm:vegetables"
   ].forEach((tag) => {
     e.remove(tag, 'farm_and_charm:strawberry');
@@ -452,7 +452,7 @@ ServerEvents.tags("item", (e) => {
   global.magmaGeodeList.forEach((mineral) => {
     e.add("society:mineral", mineral.item);
   });
-  e.add("forge:eggs", "society:cracked_egg");
+  e.add("c:eggs", "society:cracked_egg");
   [
     "society:large_egg",
     "society:large_duck_egg",
@@ -476,7 +476,7 @@ ServerEvents.tags("item", (e) => {
     "cluttered:stripped_flowering_willow_log",
     "minecraft:stripped_pale_oak_log",
   ].forEach((log) => {
-    e.add("forge:stripped_logs", log);
+    e.add("c:stripped_logs", log);
   });
   [
     "twigs:tangerine_seashell",
@@ -509,7 +509,7 @@ ServerEvents.tags("item", (e) => {
     }
   );
   e.add("create:crushed_raw_materials", "create:crushed_raw_bismuth");
-  e.add("forge:raw_materials", "etcetera:raw_bismuth");
+  e.add("c:raw_materials", "etcetera:raw_bismuth");
   e.add("splendid_slimes:slime_vac_fireable", "#society:omni_geode_treasure");
   e.add("splendid_slimes:slime_vac_fireable", "#society:preserves");
   e.add("splendid_slimes:slime_vac_fireable", "minecraft:bone");
@@ -610,7 +610,7 @@ ServerEvents.tags("item", (e) => {
     "society:prismatic_shard",
     "society:spinel"
   ].forEach((item) => {
-    e.add("forge:gems", item);
+    e.add("c:gems", item);
   });
   e.add("splendid_slimes:slime_vac_fireable", "#society:large_milk");
   [
@@ -705,7 +705,7 @@ ServerEvents.tags("block", (e) => {
     e.add("society:loot_furniture", furniture);
   });
   oresToTag.forEach((ore) => {
-    e.add("forge:ores", ore);
+    e.add("c:ores", ore);
   });
   [
     "cluttered:stripped_poplar_log",
@@ -717,7 +717,7 @@ ServerEvents.tags("block", (e) => {
     "cluttered:stripped_flowering_willow_log",
     "minecraft:stripped_pale_oak_log"
   ].forEach((log) => {
-    e.add("forge:stripped_logs", log);
+    e.add("c:stripped_logs", log);
   });
   [
     "society:prismatic_shard_block",
@@ -807,7 +807,7 @@ ServerEvents.tags("block", (e) => {
     "minecraft:wither_immune",
     "buildinggadgets2:deny",
     "minecraft:lava_pool_stone_cannot_replace",
-    "forge:relocation_not_supported",
+    "c:relocation_not_supported",
     "c:relocation_not_supported",
     "create:non_movable",
     "create:non_breakable",
@@ -886,6 +886,6 @@ ServerEvents.tags("block", (e) => {
 
 ServerEvents.tags("fluid", (e) => {
   e.removeAllTagsFrom("minecraft:milk");
-  e.remove("forge:milk", "minecraft:milk");
+  e.remove("c:milk", "minecraft:milk");
   e.remove("minecraft:milk", "minecraft:milk");
 });
