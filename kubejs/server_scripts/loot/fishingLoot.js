@@ -17,9 +17,12 @@ LootJS.modifiers((e) => {
         .addLoot("plentifulponds:oceanite_cluster");
     addOceanite(e, 'society:armored_fishing_crate', 0.15, 1, 2);
 
-
-    e.addTableModifier("society:gameplay/fishing/common_fishing")
+    e.addTableModifier(LootType.FISHING)
+        .hasAnyStage("fishing_lvl_6")
+        .matchBiome("#minecraft:is_river")
         .addLoot("society:river_jelly");
-    e.addTableModifier("society:gameplay/fishing/uncommon_fishing")
-        .addLoot("society:river_jelly");
+    e.addTableModifier(LootType.FISHING)
+        .matchBiome("#minecraft:is_ocean")
+        .hasAnyStage("fishing_lvl_6")
+        .addLoot("society:ocean_jelly");
 });
