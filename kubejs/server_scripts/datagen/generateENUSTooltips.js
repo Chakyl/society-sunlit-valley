@@ -59,6 +59,7 @@ const PHONE_BLOCK = registerUtil('tooltip.society.utils.phone', '<ltcolor>c=AAAA
 const GEODE = registerUtil("tooltip.society.geode.description", "Something's inside! A Blacksmith can help break it open.");
 const ARTIFACT = registerUtil('tooltip.society.utils.artifact', "🪣 §7Artifact");
 const ARTISAN_MACHINE = registerUtil("tooltip.society.artisan_machine", "✉ §6Artisan Machine");
+const CRAFTING_MATERIAL = registerUtil("tooltip.society.crafting_material", "🪣 §6Crafting Material");
 
 const MASTERY = registerUtil("tooltip.society.mastery", "🏹 §bSkill Mastery Item");
 const MASTERY_INFO = registerUtil("tooltip.society.mastery.description", "The Skill Mastery tree is unlocked after reaching level 10 in every skill.");
@@ -175,6 +176,27 @@ const artisanMachines = [
     { item: "artisan_machines:wine_keg", tooltips: ["Turns 3 of the same crop into wine"] },
 ]
 generateTaggedTooltip(artisanMachines, ARTISAN_MACHINE)
+const craftingMaterials = [
+    { item: "society:plant_nutrients", tooltips: ["Found by skilled farmers after harvesting a crop."] },
+    { item: "society:flax_oil", tooltips: ["Industrial oil used for advanced farming equipment."] },
+    { item: "society:sturdy_root", tooltips: ["Dug up by beginner farmers when tilling dirt into soil."] },
+    { item: "nomansland:resin", tooltips: ["Harvested by intermediate farmers from Clay."] },
+    { item: "society:sap", tooltips: ["Extracted by beginner foragers by chopping trees."] },
+    { item: "crittersandcompanions:silk", tooltips: ["Harvested from Silk Cocoons by beginner foragers."] },
+    { item: "plentifulponds:oceanite", tooltips: ["A rare aquatic mineral used for fishing equipment."] },
+    { item: "plentifulponds:oceanite_cluster", tooltips: ["A larger rare aquatic mineral used for fishing equipment."] },
+    { item: "society:ancient_parts", tooltips: ["Equipment parts used by an ancient civilization that can be harvested by a skilled miner."] },
+    { item: "society:small_gizmo", tooltips: ["Found by beginner miners in ancient ptos and urns."] },
+    { item: "society:earth_crystal", tooltips: ["Common mineral found in the Overworld."] },
+    { item: "society:fire_quartz", tooltips: ["Common mineral found in the Sunlit Lands."] },
+    { item: "society:jade", tooltips: ["Common mineral found in the Skull Cavern."] },
+    { item: "society:prismatic_shard", tooltips: ["Rare gem found in the Skull Cavern.", "It's radiating a powerful energy."] },
+    { item: "society:hardwood", tooltips: ["Dropped by brittle stumps found in the woods."] },
+    { item: "society:river_jelly", tooltips: ["Fished up from River biomes."] },
+    { item: "society:ocean_jelly", tooltips: ["Fished up from Ocean & Beach biomes."] },
+    { item: "society:lava_jelly", tooltips: ["Fished up from lava pools."] },
+]
+generateTaggedTooltip(craftingMaterials, CRAFTING_MATERIAL)
 /** 
  * Openables
  */
@@ -188,7 +210,6 @@ generateTaggedTooltip(openableTooltips, RIGHT_CLICK_TO_OPEN)
 const miscTooltips = [
     { item: "simplerecall:recall_potion", tooltips: ["Teleports you to your spawn location."] },
     { item: "numismatics_utils:bank_meter", tooltips: ["Shows balance in Bank Terminal when worn in curio slot."] },
-    { item: "society:hardwood", tooltips: ["Dropped by brittle stumps found in the woods."] },
     { item: "society:blueprints", tooltips: ["Allows you to purchase farm and villager buildings from Ace anywhere"] },
     { item: "society:face_note", tooltips: ["Shows the friendship all the villagers have for you."] },
     { item: "via_romana:charting_map", tooltips: ["Allows you to link signs on a path together for teleportation"] },
@@ -198,9 +219,6 @@ const miscTooltips = [
     { item: "society_trading:auto_trader", tooltips: ["Allows you to automatically trade from all unlocked shops. Cannot trade for stock-limited or unlocked trades."] },
     { item: "society:invitation", tooltips: ["Invites a villager to your town and gives a block to set their home."] },
     { item: "unusualfishmod:ripper_tooth", tooltips: ["Threatens the fish in a Fish Pond into changing their active quest."] },
-    { item: "society:river_jelly", tooltips: ["Fished up from River biomes."] },
-    { item: "society:ocean_jelly", tooltips: ["Fished up from Ocean & Beach biomes."] },
-    { item: "society:lava_jelly", tooltips: ["Fished up from lava pools."] },
     { item: "society:wooden_fishing_crate", tooltips: ["A box of loot lost at sea...", "Place and break to open"] },
     { item: "society:mossy_fishing_crate", tooltips: ["A box of loot lost at sea and covered in moss...", "Place and break to open"] },
     { item: "tanukidecor:diy_workbench", tooltips: ["Crafts any Catalog furniure item with Cobblestone, Logs, Clay Balls, and Iron Ingots"] },

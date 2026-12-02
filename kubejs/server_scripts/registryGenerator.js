@@ -317,9 +317,37 @@ ServerEvents.recipes((e) => {
         }
     }
 });
-
+const addClassificationTags = (e, registryArray) => {
+    registryArray.forEach((registryItem) => {
+        if (registryItem.classifications) {
+            registryItem.classifications.forEach((classific) => {
+                let resolvedTag;
+                switch (classific) {
+                    case "fruit":
+                        resolvedTag = 'c:foods/fruit';
+                        break;
+                    case "berry":
+                        resolvedTag = 'c:foods/berry';
+                        break;
+                    case "mushroom":
+                        resolvedTag = "minecraft:mushroom";
+                        break;
+                    case "vegetable":
+                        resolvedTag = 'c:foods/vegetable'
+                        break;
+                    default:
+                        resolvedTag = `society:${classific}`;
+                };
+                e.add(resolvedTag, registryItem.item);
+            });
+        };
+    });
+}
 ServerEvents.tags('item', (e) => {
     dishes.forEach((dish) => !dish.notDish && e.add('society:dish', dish.dish))
+    addClassificationTags(e, global.CROP_DEFINITIONS);
+    addClassificationTags(e, global.FORAGE_CROPS);
+    addClassificationTags(e, global.MUSHROOMS);
 })
 
 LootJS.lootTables((e) => {

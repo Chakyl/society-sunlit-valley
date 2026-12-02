@@ -415,6 +415,7 @@ ServerEvents.recipes((e) => {
         { input: 'culturaldelights:corn_cob', output: ["1x society:oil"] },
         { input: "atmospheric:yellow_blossoms", output: ["1x society:oil"] },
         { input: "minecraft:torchflower", output: ["3x society:oil"] },
+        { input: 'supplementaries:flax', output: ["1x society:flax_oil"] },
 
     ].forEach((recipe) => {
         let outputs = []

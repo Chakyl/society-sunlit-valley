@@ -63,7 +63,7 @@
 //       itemStack.setCount(itemStack.getCount() + 1);
 //       return itemStack;
 //     });
-    
+
 //   e.addTableModifier(global.cropList)
 //     .hasAnyStage("paradise_crop")
 //     .modifyLoot(Ingredient.all, (itemStack) => {
@@ -102,3 +102,14 @@
 //       }
 //     });
 // });
+
+
+
+LootJS.modifiers((e) => {
+    e.addBlockModifier("minecraft:clay")
+        .matchTool("#c:tools")
+        .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
+        .hasAnyStage("farming_lvl_6")
+        .randomChance(0.25)
+        .addLoot("nomansland:resin");
+});

@@ -185,6 +185,10 @@
         "mid_spring",
         "late_spring"
       ],
+      "stage_required": "farming_lvl_9",
+      "unlock_description": {
+        "translate": "jei.society_trading.farming_lvl_9"
+      },
       "stage_override": "universal_methods_of_farming",
       "trade_id": "market_flax_seeds"
     },
@@ -917,6 +921,10 @@
         "id": "numismatics:sprocket",
         "count": 2
       },
+      "stage_required": "farming_lvl_1",
+      "unlock_description": {
+        "translate": "jei.society_trading.farming_lvl_1"
+      },
       "numismatics_cost": 32,
       "trade_id": "minecraft:farmer_hydrating_fertilizer_for_sprocket"
     },
@@ -929,6 +937,10 @@
         "id": "numismatics:cog",
         "count": 1
       },
+      "stage_required": "farming_lvl_1",
+      "unlock_description": {
+        "translate": "jei.society_trading.farming_lvl_1"
+      },
       "numismatics_cost": 64,
       "trade_id": "minecraft:farmer_low_quality_fertilizer_for_cog"
     },
@@ -940,6 +952,10 @@
       "request": {
         "id": "numismatics:cog",
         "count": 1
+      },
+      "stage_required": "farming_lvl_4",
+      "unlock_description": {
+        "translate": "jei.society_trading.farming_lvl_4"
       },
       "numismatics_cost": 64,
       "trade_id": "minecraft:farmer_weak_fertilizer_for_cog"
@@ -1003,18 +1019,6 @@
       },
       "numismatics_cost": 4,
       "trade_id": "minecraft_farmer_bowl_for_spur"
-    },
-    {
-      "offer": {
-        "id": "artisan_machines:dehydrator",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:sun",
-        "count": 5
-      },
-      "numismatics_cost": 20480,
-      "trade_id": "farmer_dehydrator_for_sun"
     }
   ]
 }

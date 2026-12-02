@@ -70,7 +70,7 @@ global.CROP_DEFINITIONS = [
 
     { item: "minecraft:wheat", storageBlock: "minecraft:hay_block", dropCount: 1, growDays: 5, seasons: ["summer", "autumn"], products: ["wine"], wine: "kaleidoscope_tavern:whiskey", classifications: ["grain"], cropBlock: "minecraft:wheat", seed: "minecraft:wheat_seeds" },
     { item: "farmersdelight:rice", storageBlock: "farmersdelight:rice_bag", dropCount: 1, growDays: 6, regrowDays: 3, seasons: ["summer", "autumn"], reeseedable: true, products: [], classifications: ["grain"], cropBlock: "farmersdelight:rice", seed: "farmersdelight:rice" },
-
+    { item: "supplementaries:flax", storageBlock: "supplementaries:flax_block", dropCount: 3, growDays: 8, regrowDays: 4, seasons: ["spring", "summer", "autumn"], reeseedable: true, products: [], classifications: ["industrial"], cropBlock: "supplementaries:flax", seeds: "supplementaries:flax_seeds" },
     { item: "society:hops", storageBlock: "", dropCount: 3, growDays: 10, regrowDays: 1, seasons: ["summer", "autumn"], reeseedable: true, products: ["wine"], classifications: ["industrial"], cropBlock: "society:hops", seeds: "society:hops_seeds" },
     { item: "society:tubabacco_leaf", storageBlock: "society:tubabacco_leaf_block", dropCount: 1, growDays: 15, regrowDays: 5, seasons: ["spring", "winter"], yearTwo: true, products: [], classifications: ["industrial"], cropBlock: "society:tubabacco_leaf", seed: "society:tubabacco_leaf_seeds" },
     { item: "herbalbrews:rooibos_leaf", storageBlock: "herbalbrews:rooibos_leaf_block", dropCount: 1, growDays: 6, regrowDays: 3, seasons: ["summer"], reeseedable: true, lootOnly: true, products: [], classifications: ["industrial"], cropBlock: "herbalbrews:rooibos_plant" },
@@ -100,20 +100,25 @@ global.FORAGE_CROPS = [
     { item: "society:snow_yam", value: 16, products: [], classifications: ["forage_crop", "vegetable"] },
     { item: "society:crabapple", value: 20, products: [], classifications: ["forage_crop", "fruit", "tree_crop"] },
     { item: "nomansland:pear", value: 16, products: [], classifications: ["forage_crop", "fruit", "tree_crop"] },
+    { item: "crittersandcompanions:acorn", value: 1, products: [], classifications: ["forage_crop", "nut", "tree_crop"] },
+    { item: "nomansland:walnuts", value: 5, products: [], classifications: ["forage_crop", "nut", "tree_crop"] },
+    { item: "nomansland:pine_nuts", value: 4, products: [], classifications: ["forage_crop", "nut", "tree_crop"] },
+    { item: "windswept:chestnuts", value: 2, storageBlock: 'windswept:chestnut_crate', products: [], classifications: ["forage_crop", "nut", "tree_crop"] },
+    { item: "windswept:holly_berries", value: 3, storageBlock: 'windswept:holly_berry_basket', products: [], classifications: ["forage_crop", "tree_crop"] },
 ]
 global.MUSHROOMS = [
-    { item: "minecraft:brown_mushroom", value: 8 },
-    { item: "minecraft:red_mushroom", value: 8 },
-    { item: "ribbits:toadstool", value: 20 },
-    { item: "nomansland:field_mushroom", value: 6 },
-    { item: "nomansland:shelf_mushroom", value: 32 },
-    { item: "minecraft:shelf_mushroom", value: 40 },
-    { item: "minecraft:crimson_fungus", value: 16 },
-    { item: "minecraft:warped_fungus", value: 16 },
-    { item: "darkerdepths:glowshroom", value: 24 },
-    { item: "species:alphacene_mushroom", value: 80 },
-    { item: "cluttered:blue_roundhead", value: 140 },
-    { item: "cluttered:fly_agaric", value: 140 },
+    { item: "minecraft:brown_mushroom", value: 8, classifications: ["forage_crop", "mushroom"] },
+    { item: "minecraft:red_mushroom", value: 8, classifications: ["forage_crop", "mushroom"] },
+    { item: "ribbits:toadstool", value: 20, classifications: ["forage_crop", "mushroom"] },
+    { item: "nomansland:field_mushroom", value: 6, classifications: ["forage_crop", "mushroom"] },
+    { item: "nomansland:shelf_mushroom", value: 32, classifications: ["forage_crop", "mushroom"] },
+    { item: "minecraft:shelf_mushroom", value: 40, classifications: ["forage_crop", "mushroom"] },
+    { item: "minecraft:crimson_fungus", value: 16, classifications: ["forage_crop", "mushroom"] },
+    { item: "minecraft:warped_fungus", value: 16, classifications: ["forage_crop", "mushroom"] },
+    { item: "darkerdepths:glowshroom", value: 24, classifications: ["forage_crop", "mushroom"] },
+    { item: "species:alphacene_mushroom", value: 80, classifications: ["forage_crop", "mushroom"] },
+    { item: "cluttered:blue_roundhead", value: 140, classifications: ["forage_crop", "mushroom"] },
+    { item: "cluttered:fly_agaric", value: 140, classifications: ["forage_crop", "mushroom"] },
 ]
 global.MISC_FOOD = [
     { item: "minecraft:sugar", value: 4 }
@@ -215,6 +220,8 @@ global.MISC_FORAGING = [
     { item: "society:butterfly_amber", value: 64 },
     { item: "society:caterpillar_eggs", value: 132 },
     { item: "society:moth_pollen", value: 128 },
+    { item: "crittersandcompanions:silk", value: 128 },
+    { item: "crittersandcompanions:dragonfly_wing", value: 2200 },
 ]
 /**
  *  Logs

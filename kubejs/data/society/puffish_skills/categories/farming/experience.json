@@ -1,0 +1,36 @@
+{
+  "experience_per_level": {
+    "type": "values",
+    "data": {
+      "values": [500, 1000, 2000, 3500, 5000, 7000, 9000, 11000, 13000, 16000]
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:eat_food",
+      "data": {
+        "variables": {
+          "is_dish": {
+            "operations": [
+              {
+                "type": "get_eaten_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "item": "#society:dish"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "is_dish",
+            "expression": "20"
+          }
+        ]
+      }
+    }
+  ]
+}

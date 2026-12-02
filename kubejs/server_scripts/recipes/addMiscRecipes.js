@@ -73,10 +73,10 @@ ServerEvents.recipes((e) => {
     c: "minecraft:cobblestone",
     s: "meadow:alpine_salt",
   });
-  // e.shaped("16x society:enriched_bone_meal", ["bbb", "bfb", "bbb"], {
-  //   f: "farm_and_charm:fertilizer",
-  //   b: "minecraft:bone_block",
-  // });
+  e.shaped("16x society:enriched_bone_meal", ["bbb", "bfb", "bbb"], {
+    f: "society:plant_nutrients",
+    b: "minecraft:bone_block",
+  });
   e.shaped("society:magnifying_glass", [" g", "c "], {
     g: "minecraft:glass",
     c: "minecraft:copper_ingot",
@@ -192,18 +192,18 @@ ServerEvents.recipes((e) => {
     s: "supplementaries:jar",
     f: "society:hardwood",
   });
-  e.shaped("artisan_machines:preserves_jar", ["LLL", "LbL", "CiC"], {
+  e.shaped("artisan_machines:preserves_jar", ["LLL", "rbr", "CiC"], {
     b: "minecraft:barrel",
     L: "meadow:fire_log",
+    r: "society:sturdy_root",
     C: "#c:storage_blocks/coal",
     i: "minecraft:copper_block",
   });
-  e.shaped("artisan_machines:dehydrator", ["LGL", "pbp", "LfL"], {
+  e.shaped("artisan_machines:dehydrator", ["LGL", "pbp", "LpL"], {
     b: "minecraft:barrel",
-    L: "meadow:fire_log",
-    G: "society:dried_grape",
-    f: "society:battery",
-    p: "society:pine_tar",
+    L: "society:hardwood",
+    p: "nomansland:resin",
+    G: "society:pine_tar",
   });
   // e.shaped("society:snow_melter", [" f ", "fbf", " B "], {
   //   b: "minecraft:blast_furnace",
@@ -415,12 +415,12 @@ ServerEvents.recipes((e) => {
   //   p: "starcatcher:pearl",
   //   w: "#minecraft:wooden_slabs",
   // });
-  e.shaped("artisan_machines:wine_keg", ["FoF", "IbI", "FfF"], {
+  e.shaped("artisan_machines:wine_keg", ["FrF", "Ibf", "FoF"], {
     b: "minecraft:barrel",
     I: "minecraft:iron_block",
-    I: "minecraft:iron_block",
     f: "minecraft:quartz_block",
-    o: "society:oak_resin",
+    o: "society:flax_oil",
+    r: "society:oak_resin",
     F: "meadow:fire_log",
   });
 
@@ -545,8 +545,9 @@ ServerEvents.recipes((e) => {
   //   e.shapeless(fish, [`society:smoked_${fish.path}`, "1x minecraft:blue_ice"]);
   // });
   // Sprinklers
-  e.shaped("sunrisegardening:iron_sprinkler", [" C ", "IlI", " l "], {
+  e.shaped("sunrisegardening:iron_sprinkler", [" C ", "IsI", " l "], {
     I: "minecraft:iron_block",
+    s: "society:sturdy_root",
     C: "minecraft:copper_block",
     l: "#society:raw_logs",
   });
@@ -554,13 +555,13 @@ ServerEvents.recipes((e) => {
     G: "minecraft:gold_block",
     s: "sunrisegardening:iron_sprinkler",
     f: "society:fire_quartz",
-    e: "society:earth_crystal",
+    e: "nomansland:resin",
   });
   e.shaped("sunrisegardening:gold_sprinkler", ["fef", "GlG", " l "], {
     l: "#society:raw_logs",
     G: "minecraft:gold_block",
     f: "society:fire_quartz",
-    e: "society:earth_crystal",
+    e: "nomansland:resin",
   });
   // e.shaped(
   //   "society:caterpillar_box",
@@ -581,7 +582,7 @@ ServerEvents.recipes((e) => {
       s: "sunrisegardening:gold_sprinkler",
       D: "minecraft:diamond_block",
       b: "society:battery",
-      n: "plentifulponds:oceanite",
+      n: "society:flax_oil",
     }
   );
   e.shaped(
@@ -591,7 +592,7 @@ ServerEvents.recipes((e) => {
       l: "#society:raw_logs",
       D: "minecraft:diamond_block",
       b: "society:battery",
-      n: "plentifulponds:oceanite",
+      n: "society:flax_oil",
     }
   );
   e.shaped(
@@ -677,11 +678,11 @@ ServerEvents.recipes((e) => {
   //   n: "botania:dragonstone",
   // });
 
-  // e.shaped("society:spark_gro", ["oso", "sps", "oso"], {
-  //   o: "vintagedelight:organic_mash",
-  //   s: "society:sparkstone_dust",
-  //   p: "farm_and_charm:fertilizer",
-  // });
+  e.shaped("society:spark_gro", ["oso", "sps", "oso"], {
+    o: "vintagedelight:organic_mash",
+    s: "society:sparkstone_dust",
+    p: "society:plant_nutrients",
+  });
 
   e.shaped("4x society:spark_gro", ["oso", "sps", "oso"], {
     o: "vintagedelight:organic_mash",

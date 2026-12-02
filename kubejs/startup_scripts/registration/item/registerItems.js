@@ -166,6 +166,8 @@ StartupEvents.registry("item", (e) => {
   //   },
   // });
   e.create("society:sap").texture("society:item/sap");
+  e.create("society:sturdy_root").texture("society:item/sturdy_root");
+  e.create("society:plant_nutrients").texture("society:item/plant_nutrients");
   e.create("society:pine_tar").texture("society:item/pine_tar");
   e.create("society:oak_resin").texture("society:item/oak_resin");
   e.create("society:maple_syrup").texture("society:item/maple_syrup");
@@ -472,6 +474,7 @@ StartupEvents.registry("item", (e) => {
       .useAnimation("drink");
   });
   e.create("society:oil").texture("society:item/oil");
+  e.create("society:flax_oil").texture("society:item/flax_oil");
   e.create("society:coconut_oil").texture("society:item/coconut_oil");
   e.create("society:butterfly_amber").texture("society:item/butterfly_amber");
   e.create("society:moth_pollen").texture("society:item/moth_pollen");
