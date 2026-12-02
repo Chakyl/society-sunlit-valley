@@ -1,18 +1,18 @@
 {
-  "base_chance": 5,
+  "base_chance": 7,
   "catch_info": {
+    "fish_bucket": {
+      "identifier": "starcatcher:starcaught_bucket"
+    },
     "item": {
       "identifier": "starcatcher:frostjaw_trout"
     }
   },
   "difficulty": {
     "decay": 1.0,
-    "hp": 150,
+    "hp": 250,
     "missPenalty": 5,
     "modifiers": [
-      {
-        "type": "starcatcher:teleport"
-      },
       {
         "type": "starcatcher:freeze_on_miss",
         "length": 40,
@@ -58,14 +58,44 @@
   "restrictions": [
     {
       "type": "starcatcher:dimension",
-      "dimension_entry": "the_end",
-      "translation_override": "dimension.minecraft.the_end"
+      "dimension_entry": "overworld",
+      "translation_override": "dimension.minecraft.overworld"
+    },
+    {
+      "type": "starcatcher:biome",
+      "biomes": [
+        "#starcatcher:is_river"
+      ],
+      "blacklist": []
+    },
+    {
+      "type": "starcatcher:season",
+      "season_extra_chance": {
+        "early_winter": 0,
+        "late_winter": 0,
+        "mid_winter": 0
+      },
+      "translation_override": "gui.guide.seasons.winter"
     },
     {
       "type": "starcatcher:elevation_restriction",
       "max_y": 2147483647,
       "min_y": 50,
       "translation_override": "gui.guide.elevation.surface"
+    },
+    {
+      "type": "starcatcher:daytime_restriction",
+      "ranges": [
+        {
+          "max": 12700,
+          "min": 0
+        }
+      ],
+      "translation_override": "gui.guide.day"
+    },
+    {
+      "type": "starcatcher:weather_restriction",
+      "weather": "clear"
     },
     {
       "type": "starcatcher:fluid",

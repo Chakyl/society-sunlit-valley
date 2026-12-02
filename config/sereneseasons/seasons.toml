@@ -41,24 +41,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = -1.0
 	min_rain_time = 12000
-	grass_colour = 0x8F6F6F
+	grass_colour = 9400175
 	biome_temp_adjustment = 0.0
 	foliage_saturation = -1.0
-	birch_color = 0xB1A442
+	birch_color = 11641922
 	melt_percent = 12.5
 	max_rain_time = 180000
 	season = "EARLY_AUTUMN"
 	melt_rolls = 1
 	max_thunder_time = 180000
-	foliage_colour = 0xC44040
+	foliage_colour = 12861504
 	min_thunder_time = 12000
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -68,24 +63,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = 0.6
 	min_rain_time = 12000
-	grass_colour = 0x8E8181
+	grass_colour = 9339265
 	biome_temp_adjustment = -0.8
 	foliage_saturation = 0.6
-	birch_color = 0x8F925F
+	birch_color = 9409119
 	melt_percent = 0.0
 	max_rain_time = 36000
 	season = "LATE_WINTER"
 	melt_rolls = 0
 	max_thunder_time = -1
-	foliage_colour = 0xA57070
+	foliage_colour = 10842224
 	min_thunder_time = -1
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -95,24 +85,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = 0.85
 	min_rain_time = 12000
-	grass_colour = 0xAF4F4F
+	grass_colour = 11489103
 	biome_temp_adjustment = -0.25
 	foliage_saturation = 0.85
-	birch_color = 0xC98A35
+	birch_color = 13208117
 	melt_percent = 6.25
 	max_rain_time = 180000
 	season = "LATE_AUTUMN"
 	melt_rolls = 1
 	max_thunder_time = 180000
-	foliage_colour = 0xDB3030
+	foliage_colour = 14364720
 	min_thunder_time = 12000
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -122,24 +107,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = -1.0
 	min_rain_time = 12000
-	grass_colour = 0x678297
+	grass_colour = 6783639
 	biome_temp_adjustment = 0.0
 	foliage_saturation = -1.0
-	birch_color = 0x6EB283
+	birch_color = 7254659
 	melt_percent = 8.33
 	max_rain_time = 96000
 	season = "MID_SPRING"
 	melt_rolls = 1
 	max_thunder_time = 180000
-	foliage_colour = 0x4F86AF
+	foliage_colour = 5211823
 	min_thunder_time = 12000
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -149,24 +129,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = -1.0
 	min_rain_time = 12000
-	grass_colour = 0x778087
+	grass_colour = 7831687
 	biome_temp_adjustment = 0.0
 	foliage_saturation = -1.0
-	birch_color = 0x7AAA64
+	birch_color = 8039012
 	melt_percent = 25.0
 	max_rain_time = 96000
 	season = "EARLY_SUMMER"
 	melt_rolls = 1
 	max_thunder_time = 180000
-	foliage_colour = 0x6F818F
+	foliage_colour = 7307663
 	min_thunder_time = 12000
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -176,24 +151,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = -1.0
 	min_rain_time = 12000
-	grass_colour = 0x877777
+	grass_colour = 8877943
 	biome_temp_adjustment = 0.0
 	foliage_saturation = -1.0
-	birch_color = 0x98A54B
+	birch_color = 10003787
 	melt_percent = 25.0
 	max_rain_time = 96000
 	season = "LATE_SUMMER"
 	melt_rolls = 1
 	max_thunder_time = 180000
-	foliage_colour = 0x9F5F5F
+	foliage_colour = 10444639
 	min_thunder_time = 12000
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -203,24 +173,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = 0.45
 	min_rain_time = 12000
-	grass_colour = 0xAF4F4F
+	grass_colour = 11489103
 	biome_temp_adjustment = -0.8
 	foliage_saturation = 0.45
-	birch_color = 0xA0824D
+	birch_color = 10519117
 	melt_percent = 0.0
 	max_rain_time = 36000
 	season = "MID_WINTER"
 	melt_rolls = 0
 	max_thunder_time = -1
-	foliage_colour = 0xDB3030
+	foliage_colour = 14364720
 	min_thunder_time = -1
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -230,24 +195,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = -1.0
 	min_rain_time = 12000
-	grass_colour = 0x6F818F
+	grass_colour = 7307663
 	biome_temp_adjustment = 0.0
 	foliage_saturation = -1.0
-	birch_color = 0x74AE73
+	birch_color = 7646835
 	melt_percent = 12.5
 	max_rain_time = 96000
 	season = "LATE_SPRING"
 	melt_rolls = 1
 	max_thunder_time = 180000
-	foliage_colour = 0x5F849F
+	foliage_colour = 6259871
 	min_thunder_time = 12000
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -257,24 +217,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = -1.0
 	min_rain_time = 12000
-	grass_colour = 0x9F5F5F
+	grass_colour = 10444639
 	biome_temp_adjustment = 0.0
 	foliage_saturation = -1.0
-	birch_color = 0xE2A231
+	birch_color = 14852657
 	melt_percent = 8.33
 	max_rain_time = 180000
 	season = "MID_AUTUMN"
 	melt_rolls = 1
 	max_thunder_time = 180000
-	foliage_colour = 0xEF2121
+	foliage_colour = 15671585
 	min_thunder_time = 12000
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -284,24 +239,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = 0.85
 	min_rain_time = 12000
-	grass_colour = 0x778087
+	grass_colour = 7831687
 	biome_temp_adjustment = -0.25
 	foliage_saturation = 0.85
-	birch_color = 0x869A68
+	birch_color = 8821352
 	melt_percent = 6.25
 	max_rain_time = 96000
 	season = "EARLY_SPRING"
 	melt_rolls = 1
 	max_thunder_time = 180000
-	foliage_colour = 0x6F818F
+	foliage_colour = 7307663
 	min_thunder_time = 12000
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -311,24 +261,19 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = -1.0
 	min_rain_time = 12000
-	grass_colour = 0xFFFFFF
+	grass_colour = 16777215
 	biome_temp_adjustment = 0.0
 	foliage_saturation = -1.0
-	birch_color = 0x80A755
+	birch_color = 8431445
 	melt_percent = 25.0
 	max_rain_time = 96000
 	season = "MID_SUMMER"
 	melt_rolls = 1
 	max_thunder_time = 180000
-	foliage_colour = 0xFFFFFF
+	foliage_colour = 16777215
 	min_thunder_time = 12000
 #melt_percent is the 0-1 percentage chance a snow or ice block will melt when chosen. (e.g. 100.0 = 100%, 50.0 = 50%)
 #melt_rolls is the number of blocks randomly picked in each chunk, each tick. (High number rolls is not recommended on servers)
@@ -338,22 +283,17 @@
 #max_rain_time is the maximum time interval between rain events in ticks. Set to -1 to disable rain.
 #min_thunder_time is the minimum time interval between thunder events in ticks. Set to -1 to disable thunder.
 #max_thunder_time is the maximum time interval between thunder events in ticks. Set to -1 to disable thunder.
-#grass_colour is the color of grass in RGB, from 0x000000 to 0xFFFFFF.
-#grass_saturation is the saturation multiplier of grass color. Set to -1 to disable.
-#foliage_colour is the color of foliage in RGB, from 0x000000 to 0xFFFFFF.
-#foliage_saturation is the saturation multiplier of foliage color. Set to -1 to disable.
-#birch_color is the color of birch foliage in RGB, from 0x000000 to 0xFFFFFF. It will use the same saturation multiplier of foliage_colour
 [[season_properties]]
 	grass_saturation = 0.6
 	min_rain_time = 12000
-	grass_colour = 0xAF4F4F
+	grass_colour = 11489103
 	biome_temp_adjustment = -0.8
 	foliage_saturation = 0.6
-	birch_color = 0xB1723B
+	birch_color = 11629115
 	melt_percent = 0.0
 	max_rain_time = 36000
 	season = "EARLY_WINTER"
 	melt_rolls = 0
 	max_thunder_time = -1
-	foliage_colour = 0xDB3030
+	foliage_colour = 14364720
 	min_thunder_time = -1

@@ -1,6 +1,9 @@
 {
   "base_chance": 7,
   "catch_info": {
+    "fish_bucket": {
+      "identifier": "starcatcher:starcaught_bucket"
+    },
     "item": {
       "identifier": "starcatcher:gold_fan"
     }
@@ -10,6 +13,9 @@
     "hp": 100,
     "missPenalty": 20,
     "modifiers": [
+      {
+        "type": "starcatcher:teleport"
+      },
       {
         "type": "starcatcher:spawn_sweetspots",
         "chance": 1.0,
@@ -83,30 +89,13 @@
       }
     ]
   },
-  "has_guide_entry": true,
+  "has_guide_entry": false,
   "rarity": "epic",
   "restrictions": [
     {
       "type": "starcatcher:dimension",
-      "dimension_entry": "overworld",
-      "translation_override": "dimension.minecraft.overworld"
-    },
-    {
-      "type": "starcatcher:biome",
-      "biomes": [
-        "#starcatcher:is_ocean",
-        "#starcatcher:is_beach"
-      ],
-      "blacklist": []
-    },
-    {
-      "type": "starcatcher:season",
-      "season_extra_chance": {
-        "early_summer": 0,
-        "late_summer": 0,
-        "mid_summer": 0
-      },
-      "translation_override": "gui.guide.seasons.summer"
+      "dimension_entry": "the_end",
+      "translation_override": "dimension.minecraft.the_end"
     },
     {
       "type": "starcatcher:elevation_restriction",

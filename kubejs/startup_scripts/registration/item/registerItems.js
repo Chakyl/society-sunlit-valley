@@ -771,12 +771,6 @@ StartupEvents.registry("item", (e) => {
         food.saturation(2);
       });
     const roeHex = fishRoeMapping.find((val) => val.item === fish.item)?.hex;
-    e.create(`society:${fishId}_bait`)
-      .texture("society:item/fish_bait")
-      .color(0, roeHex)
-      .tag("crabbersdelight:crab_trap_bait")
-      .tag("society:targeted_bait")
-      .tooltip(Text.translatable("society.fish_bait.description").gray());
   });
 
   // Placeholders

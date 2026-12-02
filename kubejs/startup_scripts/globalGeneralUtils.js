@@ -93,3 +93,13 @@ global.isLateSeason = (level) => {
 global.addItemCooldown = (player, item, time) => {
   if (!player.isFake()) player.addItemCooldown(item, time);
 };
+
+global.teleportHome = (player, server, level) => {
+  let respawnPosition = player.getRespawnPosition();
+  if (respawnPosition == null) {
+    respawnPosition = level.getSharedSpawnPos();
+  };
+  server.runCommandSilent(
+    `execute in ${player.getRespawnDimension().location()} run tp ${player.username} ${respawnPosition.x} ${respawnPosition.y} ${respawnPosition.z}`
+  );
+};

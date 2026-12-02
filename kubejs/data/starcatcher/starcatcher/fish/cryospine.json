@@ -1,58 +1,35 @@
 {
-  "base_chance": 15,
+  "base_chance": 10,
   "catch_info": {
     "fish_bucket": {
       "identifier": "starcatcher:starcaught_bucket"
     },
     "item": {
-      "identifier": "starcatcher:lightning_bass"
+      "identifier": "starcatcher:cryospine"
     }
   },
   "difficulty": {
     "decay": 1.0,
-    "hp": 100,
-    "missPenalty": 20,
-    "modifiers": [
-      {
-        "type": "starcatcher:spawn_sweetspots",
-        "chance": 1.0,
-        "cooldown": 140,
-        "sudoku_vanish": false,
-        "sweetspot": {
-          "color_as_int": -15732736,
-          "hitbox_size_in_pixels": 22,
-          "is_flip": false,
-          "moving_rate": 1.0,
-          "reward": 0,
-          "sweetspot_type": "starcatcher:mirage",
-          "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
-          "vanishing_rate": 0.0
-        }
-      },
-      {
-        "type": "starcatcher:spawn_sweetspots",
-        "chance": 0.3,
-        "cooldown": 100,
-        "sudoku_vanish": false,
-        "sweetspot": {
-          "color_as_int": -15732736,
-          "hitbox_size_in_pixels": 22,
-          "is_flip": false,
-          "moving_rate": 1.0,
-          "reward": 0,
-          "sweetspot_type": "starcatcher:mirage",
-          "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
-          "vanishing_rate": 0.0
-        }
-      }
-    ],
-    "speed": 10,
+    "hp": 75,
+    "missPenalty": 5,
+    "modifiers": [],
+    "speed": 12,
     "sweetspots": [
       {
         "color_as_int": -15732736,
         "hitbox_size_in_pixels": 22,
         "is_flip": false,
-        "moving_rate": 1.0,
+        "moving_rate": 0.0,
+        "reward": 15,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
+        "vanishing_rate": 0.0
+      },
+      {
+        "color_as_int": -15732736,
+        "hitbox_size_in_pixels": 22,
+        "is_flip": false,
+        "moving_rate": 0.0,
         "reward": 15,
         "sweetspot_type": "starcatcher:normal",
         "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
@@ -61,7 +38,7 @@
     ]
   },
   "has_guide_entry": true,
-  "rarity": "rare",
+  "rarity": "common",
   "restrictions": [
     {
       "type": "starcatcher:dimension",
@@ -78,21 +55,17 @@
     {
       "type": "starcatcher:season",
       "season_extra_chance": {
-        "early_summer": 0,
-        "late_summer": 0,
-        "mid_summer": 0
+        "early_winter": 0,
+        "late_winter": 0,
+        "mid_winter": 0
       },
-      "translation_override": "gui.guide.seasons.summer"
+      "translation_override": "gui.guide.seasons.winter"
     },
     {
       "type": "starcatcher:elevation_restriction",
       "max_y": 2147483647,
       "min_y": 50,
       "translation_override": "gui.guide.elevation.surface"
-    },
-    {
-      "type": "starcatcher:weather_restriction",
-      "weather": "rain"
     },
     {
       "type": "starcatcher:daytime_restriction",
@@ -113,10 +86,10 @@
     }
   ],
   "size_and_weight": {
-    "average_size_cm": 40.0,
-    "average_weight_grams": 1300.0,
-    "deviation_size_cm": 12.0,
-    "deviation_weight_grams": 620.0,
+    "average_size_cm": 6.0,
+    "average_weight_grams": 6.0,
+    "deviation_size_cm": 4.0,
+    "deviation_weight_grams": 7.0,
     "golden_chance": 0.02
   },
   "skips_minigame": false,

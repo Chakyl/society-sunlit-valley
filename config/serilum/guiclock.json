@@ -38,7 +38,7 @@
 	},
 	"showDaysPlayedWorld": {
 		"//": "Show the days played in the world.",
-		"value": false
+		"value": true
 	},
 	"minuteStep": {
 		"//": "Rounds the in-game minutes down to a multiple of this value. For example, 15 shows 6:00, 6:15, 6:30 and 6:45. 1 shows every minute. min: 1, max: 60",
@@ -54,7 +54,7 @@
 	},
 	"clockWidthOffset": {
 		"//": "The horizontal offset (x coord) for the Clock. min: -3,000, max: 3,000",
-		"value": 14
+		"value": 12
 	},
 	"drawTextShadow": {
 		"//": "If the text displayed should have a shadow drawn below it.",

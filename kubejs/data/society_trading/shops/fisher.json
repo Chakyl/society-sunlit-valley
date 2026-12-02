@@ -216,6 +216,22 @@
     },
     {
       "offer": {
+        "id": "starcatcher:wood_hook",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:cog",
+        "count": 1
+      },
+      "numismatics_cost": 64,
+      "stage_required": "fishing_lvl_3",
+      "unlock_description": {
+        "translate": "jei.society_trading.fishing_lvl_3"
+      },
+      "trade_id": "fisher_wood_hook"
+    },
+    {
+      "offer": {
         "id": "starcatcher:vanilla_hook",
         "count": 1
       },

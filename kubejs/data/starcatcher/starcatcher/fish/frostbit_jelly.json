@@ -1,44 +1,38 @@
 {
-  "base_chance": 10,
+  "base_chance": 5,
   "catch_info": {
-    "fish_bucket": {
-      "identifier": "starcatcher:starcaught_bucket"
-    },
     "item": {
-      "identifier": "starcatcher:boreal"
+      "identifier": "starcatcher:frostbit_jelly"
     }
   },
   "difficulty": {
-    "decay": 3.0,
-    "hp": 300,
-    "missPenalty": 75,
+    "decay": 1.0,
+    "hp": 150,
+    "missPenalty": 20,
     "modifiers": [
-      {
-        "type": "starcatcher:teleport"
-      },
       {
         "type": "starcatcher:freeze_on_miss",
         "length": 40,
         "rampTime": 10
       }
     ],
-    "speed": 14,
+    "speed": 10,
     "sweetspots": [
       {
-        "color_as_int": -5383962,
-        "hitbox_size_in_pixels": 33,
+        "color_as_int": -15732736,
+        "hitbox_size_in_pixels": 22,
         "is_flip": false,
-        "moving_rate": 1.0,
+        "moving_rate": 0.0,
         "reward": 15,
-        "sweetspot_type": "starcatcher:freeze",
-        "texture_path": "starcatcher:textures/gui/minigame/spots/frozen.png",
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
         "vanishing_rate": 0.0
       },
       {
         "color_as_int": -5383962,
         "hitbox_size_in_pixels": 33,
         "is_flip": false,
-        "moving_rate": 1.0,
+        "moving_rate": 0.0,
         "reward": 15,
         "sweetspot_type": "starcatcher:freeze",
         "texture_path": "starcatcher:textures/gui/minigame/spots/frozen.png",
@@ -47,12 +41,29 @@
     ]
   },
   "has_guide_entry": true,
-  "rarity": "legendary",
+  "rarity": "uncommon",
   "restrictions": [
     {
       "type": "starcatcher:dimension",
-      "dimension_entry": "the_end",
-      "translation_override": "dimension.minecraft.the_end"
+      "dimension_entry": "overworld",
+      "translation_override": "dimension.minecraft.overworld"
+    },
+    {
+      "type": "starcatcher:biome",
+      "biomes": [
+        "#starcatcher:is_ocean",
+        "#starcatcher:is_beach"
+      ],
+      "blacklist": []
+    },
+    {
+      "type": "starcatcher:season",
+      "season_extra_chance": {
+        "early_winter": 0,
+        "late_winter": 0,
+        "mid_winter": 0
+      },
+      "translation_override": "gui.guide.seasons.winter"
     },
     {
       "type": "starcatcher:elevation_restriction",
@@ -61,34 +72,18 @@
       "translation_override": "gui.guide.elevation.surface"
     },
     {
-      "type": "starcatcher:daytime_restriction",
-      "ranges": [
-        {
-          "max": 24000,
-          "min": 12700
-        }
-      ],
-      "translation_override": "gui.guide.night"
-    },
-    {
       "type": "starcatcher:fluid",
       "fluids": [
         "minecraft:water"
       ],
       "translation_override": "fluid.starcatcher.water"
-    },
-    {
-      "type": "starcatcher:bait",
-      "baits": {
-        "starcatcher:legendary_bait": 50
-      }
     }
   ],
   "size_and_weight": {
-    "average_size_cm": 30.0,
-    "average_weight_grams": 1000.0,
-    "deviation_size_cm": 15.0,
-    "deviation_weight_grams": 200.0,
+    "average_size_cm": 35.0,
+    "average_weight_grams": 1600.0,
+    "deviation_size_cm": 8.0,
+    "deviation_weight_grams": 1200.0,
     "golden_chance": 0.02
   },
   "skips_minigame": false,

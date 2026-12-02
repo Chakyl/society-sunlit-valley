@@ -1,5 +1,5 @@
 {
-  "base_chance": 5,
+  "base_chance": 2,
   "catch_info": {
     "item": {
       "identifier": "starcatcher:scorched_bloodsucker"
@@ -7,63 +7,120 @@
   },
   "difficulty": {
     "decay": 1.0,
-    "hp": 100,
-    "missPenalty": 20,
+    "hp": 200,
+    "missPenalty": 10,
     "modifiers": [
       {
-        "type": "starcatcher:teleport"
+        "type": "starcatcher:burn_on_miss",
+        "extra_speed": 20,
+        "length": 40,
+        "ramp_time": 10
       }
     ],
-    "speed": 11,
+    "speed": 14,
     "sweetspots": [
       {
-        "color_as_int": -15732736,
-        "hitbox_size_in_pixels": 15,
+        "color_as_int": -3324603,
+        "hitbox_size_in_pixels": 24,
         "is_flip": false,
-        "moving_rate": 1.0,
-        "reward": 20,
+        "moving_rate": 0.0,
+        "reward": 10,
         "sweetspot_type": "starcatcher:normal",
-        "texture_path": "starcatcher:textures/gui/minigame/spots/thin.png",
-        "vanishing_rate": 0.1
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_claw.png",
+        "vanishing_rate": 0.0
       },
       {
-        "color_as_int": -15732736,
+        "color_as_int": -3324603,
+        "hitbox_size_in_pixels": 24,
+        "is_flip": false,
+        "moving_rate": 0.0,
+        "reward": 10,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_claw.png",
+        "vanishing_rate": 0.0
+      },
+      {
+        "color_as_int": -3324603,
         "hitbox_size_in_pixels": 15,
         "is_flip": false,
-        "moving_rate": 1.0,
-        "reward": 20,
+        "moving_rate": 0.0,
+        "reward": 1,
         "sweetspot_type": "starcatcher:normal",
-        "texture_path": "starcatcher:textures/gui/minigame/spots/thin.png",
-        "vanishing_rate": 0.1
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0.0
+      },
+      {
+        "color_as_int": -3324603,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0.0,
+        "reward": 1,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0.0
+      },
+      {
+        "color_as_int": -3324603,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0.0,
+        "reward": 1,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0.0
+      },
+      {
+        "color_as_int": -3324603,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0.0,
+        "reward": 1,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0.0
+      },
+      {
+        "color_as_int": -3324603,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0.0,
+        "reward": 1,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0.0
+      },
+      {
+        "color_as_int": -3324603,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0.0,
+        "reward": 1,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/nether_crab_leg.png",
+        "vanishing_rate": 0.0
       }
     ]
   },
   "has_guide_entry": true,
-  "rarity": "legendary",
+  "rarity": "epic",
   "restrictions": [
     {
       "type": "starcatcher:dimension",
-      "dimension_entry": "the_end",
-      "translation_override": "dimension.minecraft.the_end"
+      "dimension_entry": "overworld",
+      "translation_override": "dimension.minecraft.overworld"
     },
     {
       "type": "starcatcher:elevation_restriction",
-      "max_y": 2147483647,
-      "min_y": 50,
-      "translation_override": "gui.guide.elevation.surface"
+      "max_y": 50,
+      "min_y": -2147483648,
+      "translation_override": "gui.guide.elevation.underground"
     },
     {
       "type": "starcatcher:fluid",
       "fluids": [
-        "minecraft:water"
+        "minecraft:lava"
       ],
-      "translation_override": "fluid.starcatcher.water"
-    },
-    {
-      "type": "starcatcher:bait",
-      "baits": {
-        "starcatcher:legendary_bait": 50
-      }
+      "translation_override": "fluid.starcatcher.lava"
     }
   ],
   "size_and_weight": {
@@ -78,7 +135,7 @@
     "buttons": "starcatcher:textures/gui/minigame/buttons.png",
     "handle": "starcatcher:textures/gui/minigame/handle.png",
     "rod": "starcatcher:textures/gui/minigame/rod.png",
-    "tank": "starcatcher:textures/gui/minigame/tanks/surface.png",
+    "tank": "starcatcher:textures/gui/minigame/tanks/lava_overworld.png",
     "treasure": "starcatcher:textures/gui/minigame/treasure.png",
     "wheels": "starcatcher:textures/gui/minigame/wheels.png"
   }

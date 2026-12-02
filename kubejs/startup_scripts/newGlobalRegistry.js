@@ -8,7 +8,7 @@ global.CROP_DEFINITIONS = [
     { item: "minecraft:potato", storageBlock: "farmersdelight:potato_crate", dropCount: [3, 6], growDays: 7, seasons: ["spring"], products: ["preserves", "pickle", "wine"], wine: "kaleidoscope_tavern:vodka", classifications: ["vegetable"], cropBlock: "minecraft:potatoes", seed: "society:potato_seeds" },
     { item: "farmersdelight:onion", storageBlock: "farmersdelight:onion_crate", dropCount: [1, 4], growDays: 5, seasons: ["spring"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "farmersdelight:onions", seed: "society:onion_seeds" },
     { item: "veggiesdelight:garlic", storageBlock: "veggiesdelight:garlic_crate", dropCount: 1, growDays: 5, seasons: ["spring"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:garlic_crop", seed: "society:garlic_seeds" },
-    { item: "vintagedelight:cucumber", storageBlock: "vintagedelight:cucumber_crate", dropCount: 1, growDays: 10, regrowDays: 3, seasons: ["spring"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: 'vintagedelight:cucumber_crop', seed: "vintagedelight:cucumber_seeds" },
+    { item: "vintagedelight:cucumber", storageBlock: "vintagedelight:cucumber_crate", dropCount: 1, growDays: 10, regrowDays: 3, seasons: ["spring"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "vintagedelight:cucumber_crop", seed: "vintagedelight:cucumber_seeds" },
     { item: "farmersdelight:cabbage", storageBlock: "farmersdelight:cabbage_crate", dropCount: 1, growDays: 8, seasons: ["spring"], products: [], classifications: ["vegetable"], cropBlock: "farmersdelight:cabbages", seed: "farmersdelight:cabbage_seeds", },
 
     { item: "farmersdelight:tomato", storageBlock: "farmersdelight:tomato_crate", dropCount: [2, 3], growDays: 6, regrowDays: 3, seasons: ["spring", "summer"], products: ["preserves"], classifications: ["vegetable"], cropBlock: "farmersdelight:tomatoes", seed: "farmersdelight:tomato_seeds" },
@@ -509,7 +509,6 @@ global.FISH = [
     { item: "starcatcher:carpenjoe", value: 96 },
     { item: "unusualfishmod:raw_forkfish", value: 96 },
     { item: "unusualfishmod:raw_frosty_fin", value: 96 },
-    { item: "starcatcher:lightning_bass", value: 112 },
     { item: "starcatcher:dripfin", value: 112 },
     { item: "unusualfishmod:raw_sailor_barb", value: 112 },
     { item: "starcatcher:frostgill_chub", value: 120 },
@@ -535,23 +534,39 @@ global.FISH = [
     { item: "crittersandcompanions:koi_fish", value: 340 },
     { item: "unusualfishmod:raw_hatchetfish", value: 352 },
     { item: "unusualfishmod:raw_spindlefish", value: 368 },
+    { item: "starcatcher:rainfin", value: 112 },
     // { item: "society:neptuna", value: 384 },
     { item: "starcatcher:sandtail", value: 400 },
     { item: "unusualfishmod:raw_eyelash", value: 480 },
     { item: "unusualfishmod:raw_duality_damselfish", value: 448 },
-    { item: "starcatcher:gold_fan", value: 512 },
-    // Nether
-    { item: "starcatcher:pyrotrout", value: 264 },
+    { item: "starcatcher:cryospine", value: 80 },
+    { item: "starcatcher:frostjaw_trout", value: 64 },
+    { item: "starcatcher:blue_crystal_fin", value: 300 },
+    { item: "starcatcher:frostbit_jelly", value: 220 },
+    { item: "starcatcher:crystalback_sturgeon", value: 40 },
+    { item: "starcatcher:blue_ice_pike", value: 130 },
+    // Overworld Lava
+    { item: "starcatcher:pyrotrout", value: 128 },
+    { item: "starcatcher:scalding_pike", value: 224 },
+    { item: "starcatcher:embergill", value: 312 },
+    { item: "starcatcher:obidontiee", value: 412 },
+    { item: "starcatcher:scorched_bloodsucker", value: 512 },
+    // Overworld Underground
+    { item: "starcatcher:stonefish", value: 160 },
+    { item: "starcatcher:the_quarrish", value: 172 },
+    { item: "starcatcher:deepslatefish", value: 200 },
+    { item: "starcatcher:fossilized_angelfish", value: 256 },
+    { item: "starcatcher:geode_eel", value: 324 },
+    // NYI
     { item: "starcatcher:magma_fish", value: 408 },
     { item: "starcatcher:glowstone_pufferfish", value: 264 },
-    { item: "starcatcher:obsidian_crab", value: 512 },
-    { item: "starcatcher:scalding_pike", value: 364 },
-    { item: "starcatcher:embergill", value: 412 },
     { item: "starcatcher:glowstone_seeker", value: 620 },
-    { item: "starcatcher:suneater", value: 448 },
-    { item: "starcatcher:scorched_bloodsucker", value: 312 }, // Soulsucker
     { item: "starcatcher:black_eel", value: 666 },
     { item: "starcatcher:willish", value: 408 },
+    // Legendary
+    { item: "starcatcher:gold_fan", value: 512 },
+    { item: "starcatcher:suneater", value: 448 },
+    { item: "starcatcher:lightning_bass", value: 112 },
 ];
 global.getSaleData = (value, processors, customProcessor) => {
     let resolvedProcessors = [

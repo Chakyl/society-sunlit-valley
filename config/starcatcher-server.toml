@@ -8,23 +8,23 @@ enable_minigame = true
 enable_ftb_team_sharing = false
 #Adjusts the vanishing rate, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 vanishing_rate_multiplier = 1.0
 #Adjusts the moving sweet-spots speed, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 moving_speed_multiplier = 1.0
 #Adjusts the penalty for missing rate, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 penalty_multiplier = 1.0
 #Adjusts the fish decay rate, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 decay_multiplier = 1.0
 #Adjusts the fish's HP, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 hp_multiplier = 1.0
 #Hides entries in the guide book until one has been caught.
 hide_entries_until_found = true
@@ -60,7 +60,7 @@ max_tackle_box_fish_storage = 900
 give_rod = true
 #Adjusts the handle speed, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 handle_speed_multiplier = 1.0
 #Hides the treasure item during minigame
 hide_treasures = true
@@ -72,3 +72,9 @@ enable_rod_durability = false
 allow_guide_keybind = true
 #Whether players should see and access the guide help pages
 enable_guide_help_pages = true
+#If enabled each golden fish can only be caught once per player. If disabled golden fish can be caught again.
+single_golden_catch = true
+#Base cooldown in ticks between fish movements in the aquarium, a random 0-99 ticks is added on top
+# Default: 20
+# Range: 0 ~ 12000
+aquarium_fish_movement_cooldown = 20

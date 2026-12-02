@@ -1,19 +1,18 @@
 {
-  "base_chance": 2,
+  "base_chance": 8,
   "catch_info": {
+    "fish_bucket": {
+      "identifier": "starcatcher:starcaught_bucket"
+    },
     "item": {
       "identifier": "starcatcher:deepslatefish"
     }
   },
   "difficulty": {
     "decay": 0.0,
-    "hp": 3000,
+    "hp": 400,
     "missPenalty": 30,
-    "modifiers": [
-      {
-        "type": "starcatcher:teleport"
-      }
-    ],
+    "modifiers": [],
     "speed": 14,
     "sweetspots": [
       {
@@ -59,18 +58,28 @@
     ]
   },
   "has_guide_entry": true,
-  "rarity": "legendary",
+  "rarity": "uncommon",
   "restrictions": [
     {
       "type": "starcatcher:dimension",
-      "dimension_entry": "the_end",
-      "translation_override": "dimension.minecraft.the_end"
+      "dimension_entry": "overworld",
+      "translation_override": "dimension.minecraft.overworld"
+    },
+    {
+      "type": "starcatcher:biome",
+      "biomes": [],
+      "blacklist": [
+        "minecraft:dripstone_caves",
+        "minecraft:lush_caves",
+        "minecraft:deep_dark"
+      ],
+      "translation_override": "gui.guide.caves"
     },
     {
       "type": "starcatcher:elevation_restriction",
-      "max_y": 2147483647,
-      "min_y": 50,
-      "translation_override": "gui.guide.elevation.surface"
+      "max_y": 50,
+      "min_y": -2147483648,
+      "translation_override": "gui.guide.elevation.underground"
     },
     {
       "type": "starcatcher:fluid",
@@ -78,12 +87,6 @@
         "minecraft:water"
       ],
       "translation_override": "fluid.starcatcher.water"
-    },
-    {
-      "type": "starcatcher:bait",
-      "baits": {
-        "starcatcher:legendary_bait": 50
-      }
     }
   ],
   "size_and_weight": {
@@ -98,7 +101,7 @@
     "buttons": "starcatcher:textures/gui/minigame/buttons.png",
     "handle": "starcatcher:textures/gui/minigame/handle.png",
     "rod": "starcatcher:textures/gui/minigame/rod.png",
-    "tank": "starcatcher:textures/gui/minigame/tanks/surface.png",
+    "tank": "starcatcher:textures/gui/minigame/tanks/cave.png",
     "treasure": "starcatcher:textures/gui/minigame/treasure.png",
     "wheels": "starcatcher:textures/gui/minigame/wheels.png"
   }

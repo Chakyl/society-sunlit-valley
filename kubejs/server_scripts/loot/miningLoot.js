@@ -32,7 +32,9 @@ const potsAndCrates = [
     "society:spruce_supply_crate",
     "society:grimwood_supply_crate",
     "society:palm_supply_crate",
-    'supplementaries:urn'
+    'supplementaries:urn',
+    'nomansland:ancient_pot',
+    'nomansland:large_ancient_pot'
 ];
 const bettherOres = [
     "minecraft:nether_gold_ore",
@@ -295,10 +297,12 @@ LootJS.modifiers((e) => {
     });
     potsAndCrates.forEach((ore) => {
         e.addBlockModifier(ore)
+            .matchTool("#c:tools")
             .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
             .hasAnyStage("mining_lvl_3")
-            .addLoot(LootEntry.of('society:small_gizmo').randomChance(0.15));
+            .addLoot(LootEntry.of('society:small_gizmo').randomChance(0.2));
         e.addBlockModifier(ore)
+            .matchTool("#c:tools")
             .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
             .hasAnyStage("mining_lvl_9")
             .addLoot(LootEntry.of('society:ancient_parts').randomChance(0.1));

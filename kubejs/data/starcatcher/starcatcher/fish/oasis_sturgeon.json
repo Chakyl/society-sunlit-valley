@@ -1,6 +1,9 @@
 {
   "base_chance": 17,
   "catch_info": {
+    "fish_bucket": {
+      "identifier": "starcatcher:starcaught_bucket"
+    },
     "item": {
       "identifier": "starcatcher:oasis_sturgeon"
     }
@@ -140,7 +143,7 @@
       }
     ]
   },
-  "has_guide_entry": true,
+  "has_guide_entry": false,
   "rarity": "legendary",
   "restrictions": [
     {

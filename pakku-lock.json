@@ -709,7 +709,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "artisan_machines-0.4-NEOFORGE-1.21.1.jar",
+                    "file_name": "artisan_machines-0.7-NEOFORGE-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -717,20 +717,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/jdQphBVF/versions/OiZZ9CtH/artisan_machines-0.4-NEOFORGE-1.21.1.jar",
-                    "id": "OiZZ9CtH",
+                    "url": "https://cdn.modrinth.com/data/jdQphBVF/versions/FC5SrM4X/artisan_machines-0.7-NEOFORGE-1.21.1.jar",
+                    "id": "FC5SrM4X",
                     "parent_id": "jdQphBVF",
                     "hashes": {
-                        "sha512": "800b8a78ff3d124554ef2f8fda7d058c218de6f7a2bd59b5e214c27bf0700f9d79b296a6af3209f38d4e4bb3f341f40acf6d0625489d3b21e04eacf0453c8b87",
-                        "sha1": "6ac98b2f01274e1656c6c973478d875719540a1d"
+                        "sha512": "b64b5649dee48931ca7c813e832e877eef7bd2210ea4a2ccd7d21b671ad94d84e0ed0e38876e5407b484b46e0f1f46b688cca4bfb7ba9b60dc5bb3c43e86e4e0",
+                        "sha1": "57738fa9be924e9526cb38a17da568d8f4442623"
                     },
                     "required_dependencies": [],
-                    "size": 650807,
-                    "date_published": "2026-11-16T21:06:47.254707Z"
+                    "size": 22985363,
+                    "date_published": "2026-11-29T06:30:33.415112Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "artisan_machines-0.4-NEOFORGE-1.21.1.jar",
+                    "file_name": "artisan_machines-0.7-NEOFORGE-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -738,16 +738,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9654/852/artisan_machines-0.4-NEOFORGE-1.21.1.jar",
-                    "id": "9654852",
+                    "url": "https://edge.forgecdn.net/files/9884/317/artisan_machines-0.7-NEOFORGE-1.21.1.jar",
+                    "id": "9884317",
                     "parent_id": "1801755",
                     "hashes": {
-                        "sha1": "6ac98b2f01274e1656c6c973478d875719540a1d",
-                        "md5": "beb37e271c6c16b5e98f031ad3a31c72"
+                        "sha1": "57738fa9be924e9526cb38a17da568d8f4442623",
+                        "md5": "bd29cf70e2c22bcba0cc7868ea1fb92f"
                     },
                     "required_dependencies": [],
-                    "size": 650807,
-                    "date_published": "2026-11-16T21:06:49.800Z"
+                    "size": 22985363,
+                    "date_published": "2026-11-29T06:30:32.817Z"
                 }
             ]
         },
@@ -1568,35 +1568,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "biomespawnpoint-1.21.1-2.4.jar",
-                    "mc_versions": [
-                        "1.21",
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "neoforge",
-                        "forge",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/6186/421/biomespawnpoint-1.21.1-2.4.jar",
-                    "id": "6186421",
-                    "parent_id": "695238",
-                    "hashes": {
-                        "sha1": "7e0b120679be73711eac3330dad5ec20f79356f4",
-                        "md5": "ac8ffccb6cd011f1cb7ad725461f6a73"
-                    },
-                    "required_dependencies": [
-                        "342584"
-                    ],
-                    "size": 48170,
-                    "date_published": "2025-02-12T18:51:10.773Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "biomespawnpoint-1.21.1-2.4.jar",
+                    "file_name": "biomespawnpoint-1.21.1-4.1.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -1608,18 +1581,45 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/mtfbtanr/versions/WCzp4bMK/biomespawnpoint-1.21.1-2.4.jar",
-                    "id": "WCzp4bMK",
+                    "url": "https://cdn.modrinth.com/data/mtfbtanr/versions/WtWc9RGZ/biomespawnpoint-1.21.1-4.1.jar",
+                    "id": "WtWc9RGZ",
                     "parent_id": "mtfbtanr",
                     "hashes": {
-                        "sha512": "da8fd49be669c68636372ad1d7546eab2342e15f9b645224ac341ef4600ad40546d39e81f3ff3f3a47063cd433742a588f17a27fc256753308fe1a4db9fa5fbb",
-                        "sha1": "7e0b120679be73711eac3330dad5ec20f79356f4"
+                        "sha512": "6cd895cdda949b713c5c8f3bea36156878ab30bcee44fca3b5616737332146008fc8ee33284e1ace0e7e9eb95e160fc12446f217ac6712fc3bc2d4884a9eaa74",
+                        "sha1": "95d0d3df6501cdc7e8ebb72d2322939b41accf8e"
                     },
                     "required_dependencies": [
                         "e0M1UDsY"
                     ],
-                    "size": 48170,
-                    "date_published": "2025-02-12T18:51:23.344249Z"
+                    "size": 116874,
+                    "date_published": "2026-11-07T11:32:13.989709Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "biomespawnpoint-1.21.1-4.1.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9490/618/biomespawnpoint-1.21.1-4.1.jar",
+                    "id": "9490618",
+                    "parent_id": "695238",
+                    "hashes": {
+                        "sha1": "95d0d3df6501cdc7e8ebb72d2322939b41accf8e",
+                        "md5": "2250b7b734a3266d1a979905169d3525"
+                    },
+                    "required_dependencies": [
+                        "342584"
+                    ],
+                    "size": 116874,
+                    "date_published": "2026-11-07T11:32:07.890Z"
                 }
             ]
         },
@@ -2621,33 +2621,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "collective-1.21.1-8.40.jar",
-                    "mc_versions": [
-                        "1.21",
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "forge",
-                        "neoforge",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8940/150/collective-1.21.1-8.40.jar",
-                    "id": "8940150",
-                    "parent_id": "342584",
-                    "hashes": {
-                        "sha1": "f32e8ccf56cbd8f9f64f265364fd3d255489d2e9",
-                        "md5": "e52a0e8880fd6a6da78bd0c28c96da8f"
-                    },
-                    "required_dependencies": [],
-                    "size": 1061918,
-                    "date_published": "2026-09-21T14:08:35.377Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "collective-1.21.1-8.40.jar",
+                    "file_name": "collective-1.21.1-8.88.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -2659,16 +2634,41 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/aP0sKWst/collective-1.21.1-8.40.jar",
-                    "id": "aP0sKWst",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/MOZ0Ulou/collective-1.21.1-8.88.jar",
+                    "id": "MOZ0Ulou",
                     "parent_id": "e0M1UDsY",
                     "hashes": {
-                        "sha512": "e3048f5dcd8047cbd2b0651e6ed1197b25536c271111f1b80f9a6b5f34c6098a9262f3401a35f82828922c0387351210d513abe0466eae159225400ce011dbe9",
-                        "sha1": "f32e8ccf56cbd8f9f64f265364fd3d255489d2e9"
+                        "sha512": "8be9df9717972973dbb1e70701b747067ca028094050f756c749d86f6da2f4befbb0dbdd8d3cfc6699d7f4a35f4018fcc03e9f7b571cb9e6196baf4d6f88fefa",
+                        "sha1": "5cd4ac6351641a06f70190af91c3d55a0f946c2a"
                     },
                     "required_dependencies": [],
-                    "size": 1061918,
-                    "date_published": "2026-09-21T14:08:50.474257Z"
+                    "size": 1634642,
+                    "date_published": "2026-11-22T16:48:08.761154Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "collective-1.21.1-8.88.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9754/866/collective-1.21.1-8.88.jar",
+                    "id": "9754866",
+                    "parent_id": "342584",
+                    "hashes": {
+                        "sha1": "5cd4ac6351641a06f70190af91c3d55a0f946c2a",
+                        "md5": "f1cd39f0bae96125a2904555ae22e4dd"
+                    },
+                    "required_dependencies": [],
+                    "size": 1634642,
+                    "date_published": "2026-11-22T16:48:02.587Z"
                 }
             ]
         },
@@ -7581,35 +7581,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "guiclock-1.21.1-4.7.jar",
-                    "mc_versions": [
-                        "1.21",
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "neoforge",
-                        "forge",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/6225/63/guiclock-1.21.1-4.7.jar",
-                    "id": "6225063",
-                    "parent_id": "347529",
-                    "hashes": {
-                        "sha1": "d3834b97b550ecae3a5f738f4c40e48dca9884fb",
-                        "md5": "9b0376a6782938c913b9d4b38bdfea12"
-                    },
-                    "required_dependencies": [
-                        "342584"
-                    ],
-                    "size": 53615,
-                    "date_published": "2025-02-23T10:44:18.293Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "guiclock-1.21.1-4.7.jar",
+                    "file_name": "guiclock-1.21.1-5.1.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -7621,18 +7594,45 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/g1yXisD2/versions/XyYypU1P/guiclock-1.21.1-4.7.jar",
-                    "id": "XyYypU1P",
+                    "url": "https://cdn.modrinth.com/data/g1yXisD2/versions/sH6zEoEV/guiclock-1.21.1-5.1.jar",
+                    "id": "sH6zEoEV",
                     "parent_id": "g1yXisD2",
                     "hashes": {
-                        "sha512": "cd5730b6a3cde9bdd691722b667f268cab5d5e77a724809bc97fc5f7379ae8fb03813161e49d7b32f0bed9d90ba7c39ccb7abf0f0b944bc7f798d72f8b35221b",
-                        "sha1": "d3834b97b550ecae3a5f738f4c40e48dca9884fb"
+                        "sha512": "2d81726d5f789b8a2f1e90c038541769d1b7db6dd76635d3591fe758ff4c261cf17ffad07e3ca5faa7198db7a7c2593285748c171e7250540b11782db2581930",
+                        "sha1": "b4fdba996c18e101ceaa48fb083ba503f4ff24b5"
                     },
                     "required_dependencies": [
                         "e0M1UDsY"
                     ],
-                    "size": 53615,
-                    "date_published": "2025-02-23T10:44:32.405317Z"
+                    "size": 55623,
+                    "date_published": "2026-11-09T15:10:02.125360Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "guiclock-1.21.1-5.1.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9527/711/guiclock-1.21.1-5.1.jar",
+                    "id": "9527711",
+                    "parent_id": "347529",
+                    "hashes": {
+                        "sha1": "b4fdba996c18e101ceaa48fb083ba503f4ff24b5",
+                        "md5": "7a708f1cd7ed8296816d6351c9fd37e3"
+                    },
+                    "required_dependencies": [
+                        "342584"
+                    ],
+                    "size": 55623,
+                    "date_published": "2026-11-09T15:09:55.077Z"
                 }
             ]
         },
@@ -15422,7 +15422,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "starcatcher-3.3.10-NEOFORGE-1.21.1.jar",
+                    "file_name": "starcatcher-4.2-NEOFORGE-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15430,20 +15430,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/D3OA7xyh/starcatcher-3.3.10-NEOFORGE-1.21.1.jar",
-                    "id": "D3OA7xyh",
+                    "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/9LV9ULJi/starcatcher-4.2-NEOFORGE-1.21.1.jar",
+                    "id": "9LV9ULJi",
                     "parent_id": "h2jXvxNR",
                     "hashes": {
-                        "sha512": "d6b067cd224524aaaea447e2d1b22b0559a83b4abea67a331717b63de6399dfda800521f43344b98bd4199485b382e8fca97e716ade0cb32bb3b06262156e109",
-                        "sha1": "e3e5749556bd96d9972583d741b986f801249a3f"
+                        "sha512": "6e27c8bf5a6cc04e36c399d57a152327c0ba757a5dc84ca7f489a2147695902323dcfe9110ee83345e41c05c5ee4257841cce279c8698e00e9aaf0e068c8ce1c",
+                        "sha1": "fc333f8f6e33f7fb4b38b84fc5c22bad08f241d0"
                     },
                     "required_dependencies": [],
-                    "size": 4814033,
-                    "date_published": "2026-10-16T06:39:57.208004Z"
+                    "size": 5149249,
+                    "date_published": "2026-12-01T19:18:36.405800Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "starcatcher-3.3.10-NEOFORGE-1.21.1.jar",
+                    "file_name": "starcatcher-4.2-NEOFORGE-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15451,20 +15451,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9204/486/starcatcher-3.3.10-NEOFORGE-1.21.1.jar",
-                    "id": "9204486",
+                    "url": "https://edge.forgecdn.net/files/9954/81/starcatcher-4.2-NEOFORGE-1.21.1.jar",
+                    "id": "9954081",
                     "parent_id": "1357603",
                     "hashes": {
-                        "sha1": "e3e5749556bd96d9972583d741b986f801249a3f",
-                        "md5": "36c46bf138b9f3a7c36b1502a98d769c"
+                        "sha1": "fc333f8f6e33f7fb4b38b84fc5c22bad08f241d0",
+                        "md5": "96aad2a97e41f93402eb6c7ff213253d"
                     },
                     "required_dependencies": [
                         "1537163",
                         "1370245",
                         "1483881"
                     ],
-                    "size": 4814033,
-                    "date_published": "2026-10-16T06:38:53.780Z"
+                    "size": 5149249,
+                    "date_published": "2026-12-01T19:18:09.200Z"
                 }
             ]
         },
@@ -17116,35 +17116,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "whatdurability-1.21.1-1.3.jar",
-                    "mc_versions": [
-                        "1.21",
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "neoforge",
-                        "forge",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/5631/873/whatdurability-1.21.1-1.3.jar",
-                    "id": "5631873",
-                    "parent_id": "981008",
-                    "hashes": {
-                        "sha1": "e49650efa036ad7f29ec39d9f9377ebeec99f130",
-                        "md5": "7d7bcc5d723ae30ffa2d0b2945c8266f"
-                    },
-                    "required_dependencies": [
-                        "342584"
-                    ],
-                    "size": 21665,
-                    "date_published": "2024-08-15T14:02:36.763Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "whatdurability-1.21.1-1.3.jar",
+                    "file_name": "whatdurability-1.21.1-2.1.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -17156,18 +17129,45 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/lKY2kyjj/versions/WGuXuwwz/whatdurability-1.21.1-1.3.jar",
-                    "id": "WGuXuwwz",
+                    "url": "https://cdn.modrinth.com/data/lKY2kyjj/versions/jlXritl6/whatdurability-1.21.1-2.1.jar",
+                    "id": "jlXritl6",
                     "parent_id": "lKY2kyjj",
                     "hashes": {
-                        "sha512": "07fac305dd41460ef1eb2052a5042be102802e00ec60a8c79ccbecca50a723be34ab106efe810c15e646c58b83ab02e1452d41d72cb0aa160db1ff107a95adb4",
-                        "sha1": "e49650efa036ad7f29ec39d9f9377ebeec99f130"
+                        "sha512": "d4af24d52a01257c9a9f92c44e30e2726f66625e593fc3eac1d70ea32a37acd92b9eeb3c8bbd762442d54ce64cf4c3104f5ef13254b13b8d52358c99819aa3f3",
+                        "sha1": "3a226664f365d6df686d792d2919a6343953acc0"
                     },
                     "required_dependencies": [
                         "e0M1UDsY"
                     ],
-                    "size": 21665,
-                    "date_published": "2024-08-15T14:02:48.981441Z"
+                    "size": 64964,
+                    "date_published": "2026-10-20T19:38:37.826565Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "whatdurability-1.21.1-2.1.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9270/661/whatdurability-1.21.1-2.1.jar",
+                    "id": "9270661",
+                    "parent_id": "981008",
+                    "hashes": {
+                        "sha1": "3a226664f365d6df686d792d2919a6343953acc0",
+                        "md5": "73bd4b7a0bff4890c80c855c0c80cc7b"
+                    },
+                    "required_dependencies": [
+                        "342584"
+                    ],
+                    "size": 64964,
+                    "date_published": "2026-10-20T19:38:22.683Z"
                 }
             ]
         },

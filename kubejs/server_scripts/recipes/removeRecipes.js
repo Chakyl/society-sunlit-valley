@@ -67,6 +67,7 @@ ServerEvents.recipes((event) => {
     "minecraft:netherite_brush_smithing",
     "sophisticatedbackpacks:backpack",
     "sophisticatedbackpacks:iron_backpack",
+    
   ];
 
   const removedInputs = [];
@@ -74,8 +75,45 @@ ServerEvents.recipes((event) => {
   const removedOutputs = [
     '@sophisticatedbackpacks',
     '/^sophisticatedstorage:.*upgrade.*/',
-    '/^sophisticatedstorage:.*downgrade.*/'
-  ];
+    '/^sophisticatedstorage:.*downgrade.*/',
+    "starcatcher:amethyst_hook",
+    "starcatcher:shiny_hook",
+    "starcatcher:gold_hook",
+    "starcatcher:mossy_hook",
+    "starcatcher:stone_hook",
+    "starcatcher:split_hook",
+    "starcatcher:heavy_hook",
+    "starcatcher:vanilla_hook",
+    "starcatcher:copper_hook",
+    "starcatcher:exposed_copper_hook",
+    "starcatcher:weathered_copper_hook",
+    "starcatcher:oxidised_copper_hook",
+    "starcatcher:echoing_hook",
+    "starcatcher:frozen_hook",
+    "starcatcher:rusty_hook",
+    "starcatcher:wood_hook",
+    "starcatcher:clear_bobber",
+    "starcatcher:steady_bobber",
+    "starcatcher:dripstone_bobber",
+    "starcatcher:vanilla_bobber",
+    "starcatcher:leaf_bobber",
+    "starcatcher:slimey_bobber",
+    "starcatcher:glowing_bobber",
+    "starcatcher:golden_bobber",
+    "starcatcher:cloud_bobber",
+    "starcatcher:almighty_worm",
+    "starcatcher:seeking_worm",
+    "starcatcher:gunpowder_bait",
+    "starcatcher:cherry_bait",
+    "starcatcher:lush_bait",
+    "starcatcher:sculk_bait",
+    "starcatcher:dripstone_bait",
+    "starcatcher:murkwater_bait",
+    "starcatcher:legendary_bait",
+    "starcatcher:meteorological_bait",
+    'starcatcher:targeted_bait',
+    'starcatcher:starcatcher_rod'
+  ]
 
   const removedMods = []
 
@@ -84,6 +122,6 @@ ServerEvents.recipes((event) => {
   removedInputs.forEach((input) => event.remove({ input: input }));
   removedOutputs.forEach((output) => event.remove({ output: output }));
   removedMods.forEach((mod) => event.remove({ mod: mod }));
-  
+
   global.FURNITURE.forEach((output) => event.remove({ output: output }));
 });

@@ -12,4 +12,21 @@ LootJS.modifiers((e) => {
         .matchTool(ItemFilter.tag("c:tools/shear").negate())
         .hasAnyStage("foraging_lvl_2")
         .addLoot("crittersandcompanions:silk");
+    ['society:juniper_bush', 'society:wild_onion_bush', 'society:leek_bush', 'society:mint_bush', 'society:morel_bush', 'society:blowball_bush', 'society:snow_yam_bush', 'society:winter_root_bush', 'society:salmonberry_bush', 'society:boysenberry_bush', 'society:cranberry_bush', 'society:crystalberry_bush'].forEach((block) => {
+        e.addBlockModifier(block)
+            .matchTool(ItemFilter.tag("c:tools/shear").negate())
+            .randomChance(0.5)
+            .hasAnyStage("gatherer")
+            .modifyLoot(Ingredient.all, (itemStack) => {
+                itemStack.setCount(itemStack.getCount() * 2);
+                return itemStack;
+            });
+        e.addBlockModifier(block)
+            .matchTool(ItemFilter.tag("c:tools/shear").negate())
+            .hasAnyStage("botanist")
+            .modifyLoot(Ingredient.all, (itemStack) => {
+                itemStack.set("quality_food:quality", { level: 3, type: "quality_food:diamond" })
+                return itemStack;
+            });
+    })
 });

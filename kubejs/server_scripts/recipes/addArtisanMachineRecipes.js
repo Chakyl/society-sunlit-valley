@@ -395,7 +395,7 @@ ServerEvents.recipes((e) => {
             required_upgrades: [],
             chanced_results: outputs,
             ingredients: [{ item: recipe.input }],
-            processing_hours: 24
+            processing_hours: 3
         })
         e.custom({
             type: "artisan_machines:recycling_machine",
@@ -407,7 +407,7 @@ ServerEvents.recipes((e) => {
             ],
             chanced_results: doubledOutputs,
             ingredients: [{ item: recipe.input }],
-            processing_hours: 24
+            processing_hours: 3
         });
     });
     [

@@ -1,6 +1,9 @@
 {
   "base_chance": 20,
   "catch_info": {
+    "fish_bucket": {
+      "identifier": "starcatcher:starcaught_bucket"
+    },
     "item": {
       "identifier": "starcatcher:azure_crystalback_minnow"
     }
@@ -19,31 +22,31 @@
         "rampTime": 10
       }
     ],
-    "speed": 14,
+    "speed": 29,
     "sweetspots": [
       {
-        "color_as_int": -5383962,
-        "hitbox_size_in_pixels": 33,
+        "color_as_int": -15732736,
+        "hitbox_size_in_pixels": 15,
         "is_flip": false,
         "moving_rate": 0.0,
-        "reward": 15,
-        "sweetspot_type": "starcatcher:freeze",
-        "texture_path": "starcatcher:textures/gui/minigame/spots/frozen.png",
+        "reward": 20,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/thin.png",
         "vanishing_rate": 0.1
       },
       {
-        "color_as_int": -5383962,
-        "hitbox_size_in_pixels": 33,
+        "color_as_int": -15732736,
+        "hitbox_size_in_pixels": 15,
         "is_flip": false,
         "moving_rate": 0.0,
-        "reward": 15,
-        "sweetspot_type": "starcatcher:freeze",
-        "texture_path": "starcatcher:textures/gui/minigame/spots/frozen.png",
+        "reward": 20,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/thin.png",
         "vanishing_rate": 0.1
       }
     ]
   },
-  "has_guide_entry": true,
+  "has_guide_entry": false,
   "rarity": "legendary",
   "restrictions": [
     {

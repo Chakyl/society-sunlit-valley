@@ -17,9 +17,10 @@
         "type": "starcatcher:teleport"
       },
       {
-        "type": "starcatcher:freeze_on_miss",
+        "type": "starcatcher:burn_on_miss",
+        "extra_speed": 10,
         "length": 40,
-        "rampTime": 10
+        "ramp_time": 10
       },
       {
         "type": "starcatcher:multi_layer",
@@ -27,6 +28,11 @@
       },
       {
         "type": "starcatcher:deep_dark"
+      },
+      {
+        "type": "starcatcher:mycelium",
+        "max_mycelium": 6,
+        "removed_per_leg": 1
       },
       {
         "type": "starcatcher:spawn_sweetspots",
@@ -129,10 +135,30 @@
         "sweetspot_type": "starcatcher:normal",
         "texture_path": "starcatcher:textures/gui/minigame/spots/stone.png",
         "vanishing_rate": 0.0
+      },
+      {
+        "color_as_int": -2998465,
+        "hitbox_size_in_pixels": 24,
+        "is_flip": false,
+        "moving_rate": 0.0,
+        "reward": 10,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/pure_strain_claw.png",
+        "vanishing_rate": 0.0
+      },
+      {
+        "color_as_int": -2998465,
+        "hitbox_size_in_pixels": 15,
+        "is_flip": false,
+        "moving_rate": 0.0,
+        "reward": 1,
+        "sweetspot_type": "starcatcher:normal",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/pure_strain_leg.png",
+        "vanishing_rate": 0.0
       }
     ]
   },
-  "has_guide_entry": true,
+  "has_guide_entry": false,
   "rarity": "legendary",
   "restrictions": [
     {

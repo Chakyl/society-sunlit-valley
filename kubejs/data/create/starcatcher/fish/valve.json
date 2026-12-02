@@ -1,6 +1,9 @@
 {
   "base_chance": 5,
   "catch_info": {
+    "fish_bucket": {
+      "identifier": "starcatcher:starcaught_bucket"
+    },
     "item": {
       "identifier": "starcatcher:valve"
     }
@@ -38,7 +41,7 @@
       }
     ]
   },
-  "has_guide_entry": true,
+  "has_guide_entry": false,
   "rarity": "common",
   "restrictions": [
     {

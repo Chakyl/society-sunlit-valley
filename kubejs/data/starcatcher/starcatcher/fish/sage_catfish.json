@@ -1,6 +1,9 @@
 {
   "base_chance": 11,
   "catch_info": {
+    "fish_bucket": {
+      "identifier": "starcatcher:starcaught_bucket"
+    },
     "item": {
       "identifier": "starcatcher:sage_catfish"
     }
@@ -38,7 +41,7 @@
       }
     ]
   },
-  "has_guide_entry": true,
+  "has_guide_entry": false,
   "rarity": "epic",
   "restrictions": [
     {

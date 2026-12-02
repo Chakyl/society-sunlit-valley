@@ -19,6 +19,8 @@ overlay_update_frequency = 1000
 enable_hit_sounds = true
 #Controls whether villager sounds for winning and losing the minigame should play. Does not affect tackle skins with custom sounds.
 enable_villager_sound = true
+#Shows the caught fish, its size, weight and percentile above the hotbar after catching a fish
+show_caught_fish_overlay = true
 
 [ui_settings]
 	# Default: 0.0
