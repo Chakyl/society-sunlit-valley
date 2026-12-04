@@ -75,9 +75,9 @@
       }
     ]
   },
-  "geologist": {
-    "title": {"translate": "society_skills.mining.geologist"},
-    "description": {"translate": "society_skills.mining.geologist.description"},
+  "gemologist": {
+    "title": {"translate": "society_skills.mining.gemologist"},
+    "description": {"translate": "society_skills.mining.gemologist.description"},
     "frame": {
       "type": "advancement",
       "data": {
@@ -94,8 +94,8 @@
       {
         "type": "puffish_skills:command",
         "data": {
-          "unlock_command": "kubejs stages add @s geologist",
-          "lock_command": "kubejs stages remove @s geologist"
+          "unlock_command": "kubejs stages add @s gemologist",
+          "lock_command": "kubejs stages remove @s gemologist"
         }
       }
     ]

@@ -440,8 +440,11 @@ ServerEvents.recipes((e) => {
     ].forEach((recipe) => {
         let outputs = []
         let inputs = []
-        if (recipe.tag) inputs.push({ tag: recipe.input });
-        else inputs.push({ item: recipe.input });
+        for (let index = 0; index < 4; index++) {
+            if (recipe.tag) inputs.push({ tag: recipe.input });
+            else inputs.push({ item: recipe.input });
+
+        }
         recipe.output.forEach((out) => {
             let itemStack = Item.of(out);
             outputs.push({ chance: 1, stack: { identifier: itemStack.id, count: itemStack.count } })
