@@ -50,11 +50,11 @@
 	},
 	"clockHeightOffset": {
 		"//": "The vertical offset (y coord) for the Clock. This determines how far down the time should be on the screen. Can be changed to prevent GUIs from overlapping. min: 0, max: 3,000",
-		"value": 18
+		"value": 14
 	},
 	"clockWidthOffset": {
 		"//": "The horizontal offset (x coord) for the Clock. min: -3,000, max: 3,000",
-		"value": 12
+		"value": 16
 	},
 	"drawTextShadow": {
 		"//": "If the text displayed should have a shadow drawn below it.",

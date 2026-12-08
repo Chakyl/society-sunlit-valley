@@ -1,0 +1,97 @@
+{
+  "values": {
+    "minecraft:dandelion": [
+      {
+        "chance": 0.2,
+        "required_flower": "minecraft:lily_of_the_valley",
+        "mutation_flower": "minecraft:azure_bluet"
+      }
+    ],
+    "minecraft:azure_bluet": [
+      {
+        "chance": 0.4,
+        "required_flower": "minecraft:oxeye_daisy",
+        "mutation_flower": "minecraft:lily_of_the_valley"
+      },
+      {
+        "chance": 0.25,
+        "required_flower": "minecraft:dandelion",
+        "mutation_flower": "minecraft:sunflower"
+      }
+    ],
+    "minecraft:oxeye_daisy": [
+      {
+        "chance": 0.25,
+        "required_flower": "minecraft:dandelion",
+        "mutation_flower": "minecraft:sunflower"
+      }
+    ],
+    "minecraft:allium": [
+      {
+        "chance": 0.4,
+        "required_flower": "minecraft:rose_bush",
+        "mutation_flower": "minecraft:lilac"
+      }
+    ],
+    "minecraft:flowering_azalea": [
+      {
+        "chance": 1,
+        "required_flower": "minecraft:poppy",
+        "mutation_flower": "minecraft:rose_bush"
+      },
+      {
+        "chance": 1,
+        "required_flower": "minecraft:allium",
+        "mutation_flower": "minecraft:lilac"
+      },
+      {
+        "chance": 1,
+        "required_flower": "minecraft:pink_tulip",
+        "mutation_flower": "minecraft:peony"
+      }
+    ],
+    "minecraft:white_tulip": [
+      {
+        "chance": 0.25,
+        "required_flower": "minecraft:sunflower",
+        "mutation_flower": "minecraft:orange_tulip"
+      },
+      {
+        "chance": 0.25,
+        "required_flower": "minecraft:poppy",
+        "mutation_flower": "minecraft:red_tulip"
+      },
+      {
+        "chance": 0.25,
+        "required_flower": "minecraft:pink_petals",
+        "mutation_flower": "minecraft:pink_tulip"
+      }
+    ],
+    "minecraft:cornflower": [
+      {
+        "chance": 0.4,
+        "required_flower": "minecraft:lily_of_the_valley",
+        "mutation_flower": "minecraft:blue_orchid"
+      },
+      {
+        "chance": 0.15,
+        "required_flower": "minecraft:poppy",
+        "mutation_flower": "minecraft:allium"
+      }
+    ],
+    "minecraft:sunflower": [
+      {
+        "chance": 0.05,
+        "required_flower": "minecraft:wither_rose",
+        "mutation_flower": "minecraft:torchflower"
+      }
+    ],
+    "minecraft:blue_orchid": [
+      {
+        "chance": 0.05,
+        "required_flower": "minecraft:wither_rose",
+        "mutation_flower": "minecraft:pitcher_plant"
+      }
+    ]
+  }
+}

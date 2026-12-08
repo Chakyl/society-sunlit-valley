@@ -27,7 +27,7 @@ StartupEvents.registry("item", (e) => {
         "pond_house_five",
         "the_quality_of_the_earth",
         "the_red_and_the_black",
-        "slime_contain_protect",
+        "slime_contain_profit",
         "slouching_towards_artistry",
         "the_spark_also_rises",
         "universal_methods_of_farming",
@@ -130,6 +130,7 @@ StartupEvents.registry("item", (e) => {
             e.create(`society:${crop.item.path}_preserves`)
                 .texture(`society:item/preserves/${crop.item.path}_preserves`)
                 .tag("society:preserve")
+                .tag("society:artisan_product")
                 .food((food) => {
                     food.nutrition(5);
                     food.saturation(1);
@@ -143,6 +144,7 @@ StartupEvents.registry("item", (e) => {
             e.create(`society:${crop.item.path}_preserves`)
                 .texture(`society:item/preserves/${crop.item.path}_preserves`)
                 .tag("society:preserve")
+                .tag("society:artisan_product")
                 .food((food) => {
                     food.nutrition(5);
                     food.saturation(1);
@@ -154,7 +156,8 @@ StartupEvents.registry("item", (e) => {
     global.MUSHROOMS.forEach((crop) => {
         e.create(`society:dried_${crop.item == "nomansland:shelf_mushroom" ? "saddle_mushroom" : crop.item.path}`)
             .texture(`society:item/dried/dried_${crop.item.path}`)
-            .tag("society:dried_product")
+            .tag("society:dehydrated")
+            .tag("society:artisan_product")
             .food((food) => {
                 food.nutrition(9);
                 food.saturation(0.5);
@@ -166,7 +169,8 @@ StartupEvents.registry("item", (e) => {
         if (crop.products.includes("dried")) {
             e.create(`society:dried_${crop.item.path}`)
                 .texture(`society:item/dried/dried_${crop.item.path}`)
-                .tag("society:dried_product")
+                .tag("society:dehydrated")
+                .tag("society:artisan_product")
                 .food((food) => {
                     food.nutrition(9);
                     food.saturation(0.5);
@@ -179,7 +183,8 @@ StartupEvents.registry("item", (e) => {
         if (crop.products.includes("dried")) {
             e.create(`society:dried_${crop.item.path}`)
                 .texture(`society:item/dried/dried_${crop.item.path}`)
-                .tag("society:dried_product")
+                .tag("society:dehydrated")
+                .tag("society:artisan_product")
                 .food((food) => {
                     food.nutrition(9);
                     food.saturation(0.5);
@@ -202,9 +207,17 @@ StartupEvents.registry("item", (e) => {
     });
     // Pristine Gems
     global.MINERALS.forEach((mineral) => {
-        e.create(`society:pristine_${mineral.item.path}`).texture(`society:item/${mineral.geodeType != "base" ? `${mineral.geodeType}_` : ""}geode/${mineral.item.path}`).glow(true).tag("society:pristine");
+        e.create(`society:pristine_${mineral.item.path}`)
+            .texture(`society:item/${mineral.geodeType != "base" ? `${mineral.geodeType}_` : ""}geode/${mineral.item.path}`)
+            .glow(true)
+            .tag("society:pristine")
+            .tag("society:geologist_product");
     });
     global.GEMS.forEach((gem) => {
-        if (gem.item !== "society:prismatic_shard") e.create(`society:pristine_${gem.item.path}`).texture(`${gem.item.namespace}:item/${gem.item.namespace == "society" ? `gems/` : ""}${gem.item.path}`).glow(true).tag("society:pristine");
+        if (gem.item !== "society:prismatic_shard") e.create(`society:pristine_${gem.item.path}`)
+            .texture(`${gem.item.namespace}:item/${gem.item.namespace == "society" ? `gems/` : ""}${gem.item.path}`)
+            .glow(true)
+            .tag("society:pristine")
+            .tag("society:geologist_product");
     });
 });

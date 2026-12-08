@@ -291,6 +291,23 @@ ServerEvents.generateData('after_mods', (e) => {
         "type": "society:bugsnatch_processor",
         "bugs": bugObj
     })
+    let butterflyObj = {}
+    let mothObj = {}
+    global.LONGWINGS.forEach((wing) => {
+        if (wing.type == "butterfly") {
+            butterflyObj[wing.variant] = Math.round((16 - wing.rarity) * 78);
+        } else {
+            mothObj[wing.variant] = Math.round((16 - wing.rarity) * 78);
+        }
+    })
+    data.values["longwings:butterfly"] = global.getSaleData(0, [], {
+        "type": "society:longwings_processor",
+        "variants": butterflyObj
+    });
+    data.values["longwings:moth"] = global.getSaleData(0, [], {
+        "type": "society:longwings_processor",
+        "variants": mothObj
+    });
     // Roe: roundPrice(Math.floor(fish.value / 3) + 16),
     // Aged Roe: roundPrice((Math.floor(fish.value / 3) + 16) * 15)
     global.FISH.forEach((fish) => {
@@ -317,8 +334,9 @@ ServerEvents.recipes((e) => {
         }
     }
 });
-const addClassificationTags = (e, registryArray) => {
+const addClassificationTags = (e, productType, registryArray) => {
     registryArray.forEach((registryItem) => {
+        e.add(`society:${productType}_product`, registryItem.item);
         if (registryItem.classifications) {
             registryItem.classifications.forEach((classific) => {
                 let resolvedTag;
@@ -343,11 +361,34 @@ const addClassificationTags = (e, registryArray) => {
         };
     });
 }
+const addProductTypeTags = (e, productType, registryArray) => {
+    registryArray.forEach((registryItem) => {
+        e.add(`society:${productType}_product`, registryItem.item);
+    });
+}
 ServerEvents.tags('item', (e) => {
     dishes.forEach((dish) => !dish.notDish && e.add('society:dish', dish.dish))
-    addClassificationTags(e, global.CROP_DEFINITIONS);
-    addClassificationTags(e, global.FORAGE_CROPS);
-    addClassificationTags(e, global.MUSHROOMS);
+    addClassificationTags(e, "farmer", global.CROP_DEFINITIONS);
+    addClassificationTags(e, "farmer", global.CROP_DEFINITIONS);
+    addProductTypeTags(e, "farmer", global.MISC_ANIMAL_PRODUCTS);
+    addProductTypeTags(e, "farmer", global.MEAT);
+    addProductTypeTags(e, "farmer", global.MILK);
+    addProductTypeTags(e, "farmer", global.EGGS);
+    addClassificationTags(e, "farmer", global.FORAGE_CROPS);
+    addClassificationTags(e, "farmer", global.MUSHROOMS,);
+    addProductTypeTags(e, "farmer", global.MISC_FORAGING);
+    addProductTypeTags(e, "farmer", global.LOGS);
+    addProductTypeTags(e, "farmer", global.BUGS);
+    addProductTypeTags(e, "farmer", global.LONGWINGS);
+
+    addProductTypeTags(e, "geologist", global.METALS);
+    addProductTypeTags(e, "geologist", global.GEMS);
+    addProductTypeTags(e, "geologist", global.MINERALS);
+    addProductTypeTags(e, "geologist", global.MISC_GEOLOGIST);
+
+    addProductTypeTags(e, "adventurer", global.ARTIFACTS);
+
+    addProductTypeTags(e, "fish", global.FISH);
 })
 
 LootJS.lootTables((e) => {

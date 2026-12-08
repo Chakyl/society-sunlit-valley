@@ -2,3 +2,9 @@
 # Default: 1.0
 # Range: 0.0 ~ 9999999.0
 selling_bin_multiplier = 1.0
+#Selling bins store items and sell them all at the start of each day, sell buttons and auto sell are disabled
+sell_once_a_day = true
+#How many items a selling bin can store, counted in items, not stacks
+# Default: 1728
+# Range: > 0
+storage = 1728

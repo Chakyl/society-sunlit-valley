@@ -1,0 +1,88 @@
+{
+  "itemGroup.selling_bin.selling_bin" : "wd's Selling Bin",
+  "section.selling_bin.bin" : "Bin!",
+  "section.selling_bin.currencies" : "Currencies",
+  "section.selling_bin.sellables" : "Sellables",
+
+  "advancements.selling_bin.first_sale.title" : "First Sale",
+  "advancements.selling_bin.first_sale.description" : "Sell an item in the Selling Bin",
+
+  "selling_bin.configuration.show_price" : "Show Price",
+  "selling_bin.configuration.show_stack_price" : "Show Stack Price",
+  "selling_bin.configuration.only_stack_price" : "Only Stack Price",
+  "selling_bin.configuration.price_currency" : "Price Currency",
+  "selling_bin.configuration.specific_currency" : "Specific Currency",
+  "selling_bin.configuration.show_currency_names" : "Show Currency Names",
+  "selling_bin.configuration.render_items" : "Render Items",
+  "selling_bin.configuration.enum.never" : "Never",
+  "selling_bin.configuration.enum.always" : "Always",
+  "selling_bin.configuration.enum.holding_shift" : "Holding Shift",
+  "selling_bin.configuration.enum.lowest" : "Lowest",
+  "selling_bin.configuration.enum.highest" : "Highest",
+  "selling_bin.configuration.enum.split" : "Split",
+  "selling_bin.configuration.enum.specific" : "Specific",
+  "selling_bin.configuration.enum.value" : "Flat Value",
+  "selling_bin.configuration.selling_in_multiplier" : "Selling Bin Multiplier",
+  "selling_bin.configuration.sell_once_a_day" : "Sell Once A Day",
+  "selling_bin.configuration.storage" : "Storage",
+  "selling_bin.configuration.show_planned_sale" : "Show Planned Sale",
+
+
+  "emi.category.selling_bin.selling_bin_selling" : "Selling Bin",
+  "emi.category.selling_bin.selling_bin_currencies" : "Selling Bin Currencies",
+
+  "gui.selling_bin.selling.empty.0" : "There are no Selling Bin sellable items registered!",
+  "gui.selling_bin.selling.empty.1" : "",
+  "gui.selling_bin.selling.empty.2" : "The Selling Bin does do anything without a datapack.",
+  "gui.selling_bin.selling.empty.3" : "",
+  "gui.selling_bin.selling.empty.4" : "Check the wiki at github.com/wdiscute/Selling-Bin/wiki for premade",
+  "gui.selling_bin.selling.empty.5" : "datapacks you can use, and how to add and customize your own.",
+  "gui.selling_bin.selling.empty.6" : "",
+  "gui.selling_bin.selling.empty.7" : "You can also select one of the premade built-in datapacks",
+  "gui.selling_bin.selling.empty.8" : "during world creation, under the datapack section, same as vanilla,",
+  "gui.selling_bin.selling.empty.9" : "or use /datapack enable XXXXXXXXX",
+
+
+  "gui.selling_bin.currency.empty.0" : "There are no Selling Bin currencies registered!",
+  "gui.selling_bin.currency.empty.1" : "",
+  "gui.selling_bin.currency.empty.2" : "The Selling Bin does do anything without a datapack.",
+  "gui.selling_bin.currency.empty.3" : "",
+  "gui.selling_bin.currency.empty.4" : "Check the wiki at github.com/wdiscute/Selling-Bin/wiki for premade",
+  "gui.selling_bin.currency.empty.5" : "datapacks you can use, and how to add and customize your own.",
+  "gui.selling_bin.currency.empty.6" : "",
+  "gui.selling_bin.currency.empty.7" : "You can also select one of the premade built-in datapacks",
+  "gui.selling_bin.currency.empty.8" : "during world creation, under the datapack section, same as vanilla,",
+  "gui.selling_bin.currency.empty.9" : "or use /datapack enable XXXXXXXXX",
+
+
+  "gui.selling_bin.processor.durability" : "- Price is scaled based on remaining durability.",
+  "gui.selling_bin.processor.food" : "- Price is increased by hunger & saturation.",
+  "gui.selling_bin.processor.enchantments" : "- Price is increased based on the enchantments.",
+  "gui.selling_bin.processor.quality_foods_processor" : "- Price is increased based on the Quality.",
+  "gui.selling_bin.processor.wine_age_processor" : "- Price is increased based on the wine's age.",
+  "gui.selling_bin.processor.beer_quality_processor" : "- Price is increased based on the beers's quality.",
+  "gui.selling_bin.processor.vintage_processor" : "- Price is increased based on the vintage.",
+  "gui.selling_bin.processor.forging_quality_processor" : "- Price is increased based on the forging quality.",
+
+
+  "gui.selling_bin.value" : "●",
+  "gui.selling_bin.flat_value" : "§f●§r %s",
+  "gui.selling_bin.base_price" : "Price:",
+  "gui.selling_bin.processors" : "Processors:",
+  "gui.selling_bin.sell" : "Sell",
+  "gui.selling_bin.sell_all" : "Sell All",
+  "gui.selling_bin.auto_sell" : "Auto-Sell",
+  "gui.selling_bin.storage" : "Stored Items:",
+  "gui.selling_bin.planned_sale" : "Sale Value:",
+  "gui.selling_bin.sell_sound" : "Sell Sound",
+  "gui.selling_bin.currency_selected" : "Currency:",
+  "gui.selling_bin.currencies" : "Stored Currency:",
+  "gui.selling_bin.highest" : "Highest Possible",
+  "gui.selling_bin.card_slot" : "Numismatic Bank Card",
+
+
+  "block.selling_bin.selling_bin" : "Selling Bin",
+
+  "item.minecraft.emerald.plural" : "Emeralds",
+  "block.minecraft.emerald_block.plural" : "Emerald Blocks"
+}

@@ -1,2 +1,19 @@
-#Always shows the selling bin price of the item hovered instead of only when holding shift
-always_show_selling_bin_price = true
+#When to show the selling bin price of the item hovered
+#Allowed Values: NEVER, ALWAYS, HOLDING_SHIFT
+show_price = "ALWAYS"
+#When to show the selling bin price of the whole stack hovered
+#Allowed Values: NEVER, ALWAYS, HOLDING_SHIFT
+show_stack_price = "HOLDING_SHIFT"
+#Shows only the price of the whole stack when the stack price is shown
+only_stack_price = false
+#Which currency prices are shown in, SPLIT shows whole amounts of each currency, like 1 emerald block and 4 emeralds, VALUE shows the flat value with no currency
+#Allowed Values: LOWEST, HIGHEST, SPLIT, SPECIFIC, VALUE
+price_currency = "VALUE"
+#Item id of the currency prices are shown in when Price Currency is SPECIFIC, falls back to the highest if it isn't a currency
+specific_currency = "minecraft:emerald"
+#Shows the currency name next to its icon and amount
+show_currency_names = false
+#Shows how much the stored items will sell for when hovering the arrow
+show_planned_sale = true
+#Renders the items inside selling bins
+render_items = true

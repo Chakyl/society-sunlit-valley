@@ -769,6 +769,8 @@ StartupEvents.registry("item", (e) => {
       .color(0, 0x785246)
       .tag("c:cooked_fishes")
       .tag("society:smoked_fish")
+      .tag("society:fish_product")
+      .tag("society:artisan_product")
       .food((food) => {
         food.nutrition(3);
         food.saturation(2);

@@ -94,6 +94,13 @@
       {
         "type": "puffish_skills:command",
         "data": {
+          "unlock_command": "attribute @s society:farmer_product_mult base set 1.15",
+          "lock_command": "attribute @s society:farmer_product_mult base set 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
           "unlock_command": "kubejs stages add @s tiller",
           "lock_command": "kubejs stages remove @s tiller"
         }

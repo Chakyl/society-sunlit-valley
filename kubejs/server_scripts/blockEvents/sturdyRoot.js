@@ -1,8 +1,5 @@
-const $SoilTilledEvent = Java.loadClass('io.github.chakyl.sunrisegardening.modevents.SoilTilledEvent')
+console.info("[SOCIETY] berryBushBroken.js loaded");
 
-NativeEvents.onEvent($SoilTilledEvent, (e) => {
-    const { blockState, player } = e;
-    if (Math.random() < 0.1 && player.stages.has("farming_lvl_3")) {
-        player.give('society:sturdy_root')
-    }
-})
+BlockEvents.leftClicked("society:berry_bush", (e) => {
+  global.updateBerryBush(e.level, e.block);
+});
