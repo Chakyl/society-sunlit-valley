@@ -1140,7 +1140,7 @@
 				item: { count: 1, id: "artisan_machines:dehydrator" }
 				type: "item"
 			}]
-			x: -15.0d
+			x: -14.0d
 			y: 1.0d
 		}
 		{
@@ -1289,6 +1289,27 @@
 			}]
 			x: -17.0d
 			y: -0.5d
+		}
+		{
+			dependencies: ["3C9A245CFCD5D8E8"]
+			icon: {
+				id: "kaleidoscope_tavern:barrel"
+			}
+			id: "6A5ECF18B3175A2D"
+			tasks: [
+				{
+					id: "442020AC5BC34702"
+					item: { count: 1, id: "kaleidoscope_tavern:barrel" }
+					type: "item"
+				}
+				{
+					id: "110B0F2765A4ACBB"
+					item: { count: 1, id: "kaleidoscope_tavern:pressing_tub" }
+					type: "item"
+				}
+			]
+			x: -16.0d
+			y: 1.0d
 		}
 	]
 }

@@ -4365,50 +4365,50 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "culturaldelights-0.17.8.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/8126/191/culturaldelights-0.17.8.jar",
-                    "id": "8126191",
-                    "parent_id": "574622",
-                    "hashes": {
-                        "sha1": "b3ad3bb769e4d35f13b3e1efec87aeb30222da15",
-                        "md5": "b084eaae001a8b9fe88e6c8e70ff76e9"
-                    },
-                    "required_dependencies": [
-                        "398521"
-                    ],
-                    "size": 261247,
-                    "date_published": "2026-05-22T05:42:11.843Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "culturaldelights-0.17.8.jar",
+                    "file_name": "culturaldelights-1.21.1-0.19.8.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/YttyNOFA/versions/yNIrDVfJ/culturaldelights-0.17.8.jar",
-                    "id": "yNIrDVfJ",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/YttyNOFA/versions/LYCtSz7r/culturaldelights-1.21.1-0.19.8.jar",
+                    "id": "LYCtSz7r",
                     "parent_id": "YttyNOFA",
                     "hashes": {
-                        "sha512": "661a98c822daf15e50267395f41dcb45d1730b6834ee1accb9a67cb37371a4aee5d71606d03891bb17fb6e88940fa2eaf39f2b01a73d4cdd23038ebb76b97f33",
-                        "sha1": "b3ad3bb769e4d35f13b3e1efec87aeb30222da15"
+                        "sha512": "536eef7784cebe6f826cb3fe2542cbf3807ad37ef659bb56d21271fa73b1dd21dfc61cb5f0ce29c4ef9d419f77d8c3b16f031217089a712255ec5aa14f2b8459",
+                        "sha1": "e4f9fbd0476c41999a41b7defd5c4d648bd4b4df"
                     },
                     "required_dependencies": [
                         "R2OftAxM"
                     ],
-                    "size": 261247,
-                    "date_published": "2026-05-22T05:44:07.768542Z"
+                    "size": 1004043,
+                    "date_published": "2026-11-05T09:26:16.044567Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "culturaldelights-1.21.1-0.19.8.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9451/798/culturaldelights-1.21.1-0.19.8.jar",
+                    "id": "9451798",
+                    "parent_id": "574622",
+                    "hashes": {
+                        "sha1": "e4f9fbd0476c41999a41b7defd5c4d648bd4b4df",
+                        "md5": "f1f89ceea9c2b1c1da76631ab379bc57"
+                    },
+                    "required_dependencies": [
+                        "398521"
+                    ],
+                    "size": 1004043,
+                    "date_published": "2026-11-05T09:26:16.693Z"
                 }
             ]
         },

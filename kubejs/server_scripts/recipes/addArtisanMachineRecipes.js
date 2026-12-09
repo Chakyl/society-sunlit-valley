@@ -20,7 +20,20 @@ let basicArtisanMachineRecipe = (e, type, input, output, hours) => {
         processing_hours: hours
     })
 }
+let juiceMap = new Map([
+    ["kaleidoscope_tavern:grape", "kaleidoscope_tavern:grape_juice"],
+    ["kaleidoscope_tavern:green_grape", "kaleidoscope_tavern:green_grape_juice"],
+    ["kaleidoscope_tavern:gold_grape", "kaleidoscope_tavern:gold_grape_juice"],
+    ["kaleidoscope_tavern:ice_grape", "kaleidoscope_tavern:ice_grape_juice"],
+    ["minecraft:sweet_berries", "kaleidoscope_tavern:sweet_berries_juice"],
+    ["minecraft:glow_berries", "kaleidoscope_tavern:glow_berries_juice"],
+    ["society:salmonberry", "society:forage_berry_juice"],
+    ["society:boysenberry", "society:forage_berry_juice"],
+    ["society:cranberry", "society:forage_berry_juice"],
+    ["society:crystalberry", "society:forage_berry_juice"]
+]);
 let wineKegRecipe = (e, input) => {
+    e.remove({ output: input.wine })
     let inputs = []
     for (let index = 0; index < 3; index++) {
         inputs.push({ item: input.item });
@@ -45,6 +58,38 @@ let wineKegRecipe = (e, input) => {
         ingredients: inputs,
         processing_hours: 144
     })
+    let advancedExemptions = [
+        "minecraft:wheat",
+        "society:hops"
+    ]
+    if (!advancedExemptions.includes(input.item)) {
+        let resolvedJuice = juiceMap.get(`${input.item}`);
+        let fluidId = resolvedJuice ? resolvedJuice : "society:" + input.item.path + "_juice";
+
+        e.custom({
+            type: "kaleidoscope_tavern:pressing_tub",
+            fluid: fluidId,
+            ingredient: {
+                item: input.item
+            }
+        });
+        e.custom({
+            type: "kaleidoscope_tavern:barrel",
+            carrier: {
+                item: "kaleidoscope_tavern:empty_bottle"
+            },
+            fluid: fluidId,
+            ingredients: [
+                {
+                    item: input.item
+                }
+            ],
+            result: {
+                count: 1,
+                id: input.wine
+            }
+        });
+    }
 }
 
 let seedMakerRecipe = (e, input) => {

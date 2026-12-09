@@ -76,6 +76,8 @@ ServerEvents.recipes((event) => {
     '@sophisticatedbackpacks',
     '/^sophisticatedstorage:.*upgrade.*/',
     '/^sophisticatedstorage:.*downgrade.*/',
+    '#c:seeds',
+    'kaleidoscope_tavern:barrel',
     "starcatcher:amethyst_hook",
     "starcatcher:shiny_hook",
     "starcatcher:gold_hook",

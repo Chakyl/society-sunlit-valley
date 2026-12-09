@@ -112,6 +112,9 @@ ServerEvents.tags('item', (e) => {
         e.add("society:keg_product", ingredient)
     });
     e.add('species:fossil_stand', 'species:fossil_stand');
+    e.add('c:seeds', 'etcetera:cotton_seeds')
+    e.remove('c:seeds', 'vintagedelight:peanut');
+    e.remove('c:seeds', 'vintagedelight:magic_peanut')
 })
 
 ServerEvents.tags('block', (e) => {

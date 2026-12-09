@@ -423,7 +423,13 @@ ServerEvents.recipes((e) => {
     r: "society:oak_resin",
     F: "meadow:fire_log",
   });
-
+  e.shaped('kaleidoscope_tavern:barrel', ["FoF", "IbI", "FfF"], {
+    b: "artisan_machines:wine_keg",
+    I: "minecraft:gold_block",
+    f: "society:battery",
+    o: "minecraft:netherite_ingot",
+    F: "society:hardwood",
+  });
   // Jade
   e.shaped("artisan_machines:aging_cask", ["jjj", "pbp", "SpS"], {
     b: "artisan_machines:wine_keg",
