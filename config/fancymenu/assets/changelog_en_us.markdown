@@ -1,6 +1,6 @@
 ^^^
 ## Future Forever
-### v4.2.2
+### v4.2.3
 ^^^
 ---
 - Added Spear to Guild
