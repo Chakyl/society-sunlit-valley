@@ -36,7 +36,7 @@
 //     menuJson.item = dish.item;
 //     menuJson.category = categoryOverride || category;
 //     menuJson.price = finalizedPrice;
-//     menuJson.product_type = productType;
+//     menuJson.mult_attribute = productType;
 //     menuJson.flavors = [];
 //     menuJson.themes = [];
 //     if (bottleDrink.includes(dish.item)) menuJson.bottle_drink = true;

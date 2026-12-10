@@ -1,14 +1,11 @@
 ^^^
 ## Future Forever
-### v4.2.2
+### v4.2.3
 ^^^
 ---
-- Added Spear to Guild
-- Fixed Copper tools/armor not being removed
-- Fixed spears not being upgradable
-- Fixed Blackfish quest
-- Removed Ember's Text API due to targeted removal of verison off CurseForge
-- Updated zh_cn translation (Thanks Thirace!)
+- Fixed world loading time being excessive
+- Fixed Cozy Cafe not taking into account shipping bin multipliers and Brine and Punishment
+- Fixed Copper trapdoor/bar recipe conflict
 
 # 4.2.0
 - Added and integrated backport content from MC updates: Copper Age, Mounts of Mayhem, and Wilderness Bound
@@ -41,3 +38,11 @@
 - Fixed Zombie Horse spawning above ground
 - Fixed Lost Bowtie missing lang string
 - Fixed Pouffe recipe conflict
+
+# 4.2.2
+- Added Spear to Guild
+- Fixed Copper tools/armor not being removed
+- Fixed spears not being upgradable
+- Fixed Blackfish quest
+- Removed Ember's Text API due to targeted removal of verison off CurseForge
+- Updated zh_cn translation (Thanks Thirace!)
