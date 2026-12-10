@@ -333,7 +333,18 @@ LootJS.modifiers((e) => {
     });
 
   // Removed
-  global.removedItems.forEach((item) => {
-    e.addLootTableModifier(/.*/).removeLoot(item);
-  })
+  [
+    "minecraft:copper_spear",
+    "minecraft:copper_shovel",
+    "minecraft:copper_pickaxe",
+    "minecraft:copper_axe",
+    "minecraft:copper_hoe",
+    "minecraft:copper_sword",
+    "minecraft:copper_boots",
+    "minecraft:copper_helmet",
+    "minecraft:copper_chestplate",
+    "minecraft:copper_leggings"].forEach((item) => {
+      e.addLootTableModifier(/.*/).removeLoot(item);
+    })
+
 });
