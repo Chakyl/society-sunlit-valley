@@ -1,5 +1,5 @@
 {
-  "base_chance": 6,
+  "base_chance": 10,
   "catch_info": {
     "fish_bucket": {
       "identifier": "starcatcher:starcaught_bucket"
@@ -72,11 +72,11 @@
       "type": "starcatcher:daytime_restriction",
       "ranges": [
         {
-          "max": 12700,
-          "min": 0
+          "max": 24000,
+          "min": 12700
         }
       ],
-      "translation_override": "gui.guide.day"
+      "translation_override": "gui.guide.night"
     },
     {
       "type": "starcatcher:fluid",

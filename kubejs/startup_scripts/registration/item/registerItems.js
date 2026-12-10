@@ -466,6 +466,7 @@ StartupEvents.registry("item", (e) => {
   ].forEach((item) => {
     e.create(`society:${item}`)
       .texture(`society:item/milk/${item}`)
+        .tag(`society:${item.includes("large") ? "large" : "small"}_milk`)
       .food((food) => {
         food.nutrition(item.includes("large") ? 5 : 1);
         food.saturation(1);

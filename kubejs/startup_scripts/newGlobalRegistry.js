@@ -121,7 +121,8 @@ global.MUSHROOMS = [
     { item: "cluttered:fly_agaric", value: 140, classifications: ["forage_crop", "mushroom"] },
 ]
 global.MISC_FOOD = [
-    { item: "minecraft:sugar", value: 4 }
+    { item: "minecraft:sugar", value: 4 },
+    { item: "society:oil", value: 64 }
 ]
 global.EGGS = [
     // Eggs
@@ -680,9 +681,6 @@ global.getSaleData = (value, processors, customProcessor) => {
                 "quality_food:gold": 1.5,
                 "quality_food:iron": 1.25
             }
-        },
-        {
-            "type": "society:product_type_processor"
         }
     ]
     if (processors.includes("wine")) {

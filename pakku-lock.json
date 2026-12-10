@@ -3275,7 +3275,7 @@
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "cozycafe-2.6-1.21.1.jar",
+                    "file_name": "cozycafe-2.10-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3283,18 +3283,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9764/299/cozycafe-2.6-1.21.1.jar",
-                    "id": "9764299",
+                    "url": "https://edge.forgecdn.net/files/10021/785/cozycafe-2.10-1.21.1.jar",
+                    "id": "10021785",
                     "parent_id": "1590319",
                     "hashes": {
-                        "sha1": "221f0cc31ff3f177af47d0551d4e038f1824523e",
-                        "md5": "3a3fe7a4ca6bbba1312a8afe3aebe69e"
+                        "sha1": "0330bb104059515de4ddfa31e2277553fc5042c9",
+                        "md5": "70556fc93b9ad2ca186aee3663fe8b54"
                     },
-                    "required_dependencies": [
-                        "283644"
-                    ],
-                    "size": 500339,
-                    "date_published": "2026-11-23T00:56:15.993Z"
+                    "required_dependencies": [],
+                    "size": 513487,
+                    "date_published": "2026-12-03T21:32:30.010Z"
                 }
             ]
         },
@@ -7657,31 +7655,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "gallery-1.21.1-2.0.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8159/692/gallery-1.21.1-2.0.1.jar",
-                    "id": "8159692",
-                    "parent_id": "1173553",
-                    "hashes": {
-                        "sha1": "e5facb54dccd46c75c938a599f2f9da1ef39f19e",
-                        "md5": "e03b496bd0e7da29d23feef74e1a6269"
-                    },
-                    "required_dependencies": [
-                        "382216"
-                    ],
-                    "size": 391516,
-                    "date_published": "2026-05-28T14:00:00.960Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "gallery-1.21.1-2.0.1.jar",
+                    "file_name": "gallery-1.21.1-2.0.2.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -7689,18 +7664,41 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/EOA6vv83/versions/HzOpAks9/gallery-1.21.1-2.0.1.jar",
-                    "id": "HzOpAks9",
+                    "url": "https://cdn.modrinth.com/data/EOA6vv83/versions/a6K1hmkR/gallery-1.21.1-2.0.2.jar",
+                    "id": "a6K1hmkR",
                     "parent_id": "EOA6vv83",
                     "hashes": {
-                        "sha512": "a7a4c8943cb936db53bd385a6aade02b9bc023cf405aac1aab8a829f0019680c3a359de35ba9d9e5b28cd2466e7010caea58823b43262a95eb684686e0aa7b92",
-                        "sha1": "e5facb54dccd46c75c938a599f2f9da1ef39f19e"
+                        "sha512": "5216581f375b0499f937a29dc459e0776f76805730478190d7d6456fca0355602e5bfbd12636b065f190e4b67a42865165a03ad62158142c231bdc66c16587c5",
+                        "sha1": "ef1d47dfdd7ab1bb300a552da2822df926f5a1a0"
                     },
                     "required_dependencies": [
                         "VsM5EDoI"
                     ],
-                    "size": 391516,
-                    "date_published": "2026-05-28T14:00:01.124805Z"
+                    "size": 378027,
+                    "date_published": "2026-12-09T01:44:10.026278Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "gallery-1.21.1-2.0.2.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10153/688/gallery-1.21.1-2.0.2.jar",
+                    "id": "10153688",
+                    "parent_id": "1173553",
+                    "hashes": {
+                        "sha1": "ef1d47dfdd7ab1bb300a552da2822df926f5a1a0",
+                        "md5": "1f47498991fae66cd9f460f41362e022"
+                    },
+                    "required_dependencies": [
+                        "382216"
+                    ],
+                    "size": 378027,
+                    "date_published": "2026-12-09T01:44:10.273Z"
                 }
             ]
         },
@@ -12995,29 +12993,29 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "quality_food-1.21.1-2.4.5.jar",
+                    "file_name": "quality_food-1.21.1-2.4.6.jar",
                     "mc_versions": [
-                        "1.21",
-                        "1.21.1"
+                        "1.21.1",
+                        "1.21"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Ahdn1OE0/versions/fBMB1cPc/quality_food-1.21.1-2.4.5.jar",
-                    "id": "fBMB1cPc",
+                    "url": "https://cdn.modrinth.com/data/Ahdn1OE0/versions/2PuYwet3/quality_food-1.21.1-2.4.6.jar",
+                    "id": "2PuYwet3",
                     "parent_id": "Ahdn1OE0",
                     "hashes": {
-                        "sha512": "5f38f26a1eb78d1f74b9e7b07a376034356f486ddde02fc58b8f4130fbcea810b44e5f593fb4c96f504e51514cf4d60fd2e5d8c11199f3bfad78eb5e04d5a3ff",
-                        "sha1": "eb602a9e170df18c590c7c40cc434ac82999ccb7"
+                        "sha512": "f29b34c565ea3334d0dcae624febc154b9b187cb6b7ee49842c346cd441151e332decafc6c5c8387b85b58f5374676afa2bd1f7a9fdb62c7f31e3865f9a5cb00",
+                        "sha1": "40b0746d666f0155b780cef86629a160a42dde32"
                     },
                     "required_dependencies": [],
-                    "size": 259146,
-                    "date_published": "2026-10-17T08:20:51.488554Z"
+                    "size": 259387,
+                    "date_published": "2026-12-07T10:55:58.479816Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "quality_food-1.21.1-2.4.5.jar",
+                    "file_name": "quality_food-1.21.1-2.4.6.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -13026,16 +13024,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9220/311/quality_food-1.21.1-2.4.5.jar",
-                    "id": "9220311",
+                    "url": "https://edge.forgecdn.net/files/10109/907/quality_food-1.21.1-2.4.6.jar",
+                    "id": "10109907",
                     "parent_id": "973932",
                     "hashes": {
-                        "sha1": "eb602a9e170df18c590c7c40cc434ac82999ccb7",
-                        "md5": "1187938589bd714c32a061faacd4b9d8"
+                        "sha1": "40b0746d666f0155b780cef86629a160a42dde32",
+                        "md5": "0dfb254c9e60e0ed2ba94fcf3b8984c1"
                     },
                     "required_dependencies": [],
-                    "size": 259146,
-                    "date_published": "2026-10-17T08:20:32.313Z"
+                    "size": 259387,
+                    "date_published": "2026-12-07T10:55:32.907Z"
                 }
             ]
         },
@@ -15422,7 +15420,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "starcatcher-4.2-NEOFORGE-1.21.1.jar",
+                    "file_name": "starcatcher-4.4-NEOFORGE-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15430,20 +15428,24 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/9LV9ULJi/starcatcher-4.2-NEOFORGE-1.21.1.jar",
-                    "id": "9LV9ULJi",
+                    "url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/RUmcTvmP/starcatcher-4.4-NEOFORGE-1.21.1.jar",
+                    "id": "RUmcTvmP",
                     "parent_id": "h2jXvxNR",
                     "hashes": {
-                        "sha512": "6e27c8bf5a6cc04e36c399d57a152327c0ba757a5dc84ca7f489a2147695902323dcfe9110ee83345e41c05c5ee4257841cce279c8698e00e9aaf0e068c8ce1c",
-                        "sha1": "fc333f8f6e33f7fb4b38b84fc5c22bad08f241d0"
+                        "sha512": "30f9dd7b0072df00de4f05d225d50ab33b6f28190d2641726c238a76ae528734c5dbb9667aa562d7c517d39b1e7846255b25e6e71d407d244d3802ae41d62587",
+                        "sha1": "160a6fd24a4dac04a9185efeb261cd8846895dcc"
                     },
-                    "required_dependencies": [],
-                    "size": 5149249,
-                    "date_published": "2026-12-01T19:18:36.405800Z"
+                    "required_dependencies": [
+                        "L95W3cqk",
+                        "niDbB1Li",
+                        "K0NYarUG"
+                    ],
+                    "size": 5157031,
+                    "date_published": "2026-12-02T21:18:23.987454Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "starcatcher-4.2-NEOFORGE-1.21.1.jar",
+                    "file_name": "starcatcher-4.4-NEOFORGE-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15451,20 +15453,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9954/81/starcatcher-4.2-NEOFORGE-1.21.1.jar",
-                    "id": "9954081",
+                    "url": "https://edge.forgecdn.net/files/9977/788/starcatcher-4.4-NEOFORGE-1.21.1.jar",
+                    "id": "9977788",
                     "parent_id": "1357603",
                     "hashes": {
-                        "sha1": "fc333f8f6e33f7fb4b38b84fc5c22bad08f241d0",
-                        "md5": "96aad2a97e41f93402eb6c7ff213253d"
+                        "sha1": "160a6fd24a4dac04a9185efeb261cd8846895dcc",
+                        "md5": "9b3db31bdfd46bdad3768dd8c681b087"
                     },
                     "required_dependencies": [
-                        "1537163",
+                        "1483881",
                         "1370245",
-                        "1483881"
+                        "1537163"
                     ],
-                    "size": 5149249,
-                    "date_published": "2026-12-01T19:18:09.200Z"
+                    "size": 5157031,
+                    "date_published": "2026-12-02T21:18:27.143Z"
                 }
             ]
         },
@@ -15486,8 +15488,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "starcatcher_delight-3.2-NEOFORGE-1.21.1.jar",
+                    "type": "modrinth",
+                    "file_name": "starcatcher_delight-4.0-NEOFORGE-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15495,41 +15497,39 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8895/891/starcatcher_delight-3.2-NEOFORGE-1.21.1.jar",
-                    "id": "8895891",
+                    "url": "https://cdn.modrinth.com/data/NCXwQVxD/versions/OZ6csWct/starcatcher_delight-4.0-NEOFORGE-1.21.1.jar",
+                    "id": "OZ6csWct",
+                    "parent_id": "NCXwQVxD",
+                    "hashes": {
+                        "sha512": "9e1b7100fba1fac7ecd0b41cc00578ef3d4ab22a8feb339c5cb9a94ef2b0943998ee03442d03720ec49f7aad2c4a489f1e9affc827e8ad22f1c16189dcce6b10",
+                        "sha1": "6e36d26624e4523ef97c004731b1a05b6afda64b"
+                    },
+                    "required_dependencies": [],
+                    "size": 943331,
+                    "date_published": "2026-12-09T01:29:30.622228Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "starcatcher_delight-4.0-NEOFORGE-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10153/548/starcatcher_delight-4.0-NEOFORGE-1.21.1.jar",
+                    "id": "10153548",
                     "parent_id": "1450970",
                     "hashes": {
-                        "sha1": "6e7fe7101f1012bf3e0b769d2f910627b14d3c86",
-                        "md5": "a2139e9c1d4e1421c0514ffd18bb0320"
+                        "sha1": "6e36d26624e4523ef97c004731b1a05b6afda64b",
+                        "md5": "8304b1d001c79f8a2e154c673e564cd2"
                     },
                     "required_dependencies": [
                         "1357603"
                     ],
-                    "size": 936624,
-                    "date_published": "2026-09-16T14:31:28.440Z"
-                },
-                {
-                    "type": "modrinth",
-                    "file_name": "starcatcher_delight-3.2-NEOFORGE-1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/NCXwQVxD/versions/xPr0G0XR/starcatcher_delight-3.2-NEOFORGE-1.21.1.jar",
-                    "id": "xPr0G0XR",
-                    "parent_id": "NCXwQVxD",
-                    "hashes": {
-                        "sha512": "96321d31a5e507e07f48c2384bbb214e45b71eb7584a659d2b8ef96669daf9d6cc1c6a6df91b743c71b8b9cc233274cf9811ce67e9ae7ee8429a20d39243c39d",
-                        "sha1": "6e7fe7101f1012bf3e0b769d2f910627b14d3c86"
-                    },
-                    "required_dependencies": [
-                        "h2jXvxNR"
-                    ],
-                    "size": 936624,
-                    "date_published": "2026-09-16T14:34:00.921851Z"
+                    "size": 943331,
+                    "date_published": "2026-12-09T01:29:41.253Z"
                 }
             ]
         },
@@ -15755,31 +15755,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "sunrisegardening-1.2.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9544/178/sunrisegardening-1.2.jar",
-                    "id": "9544178",
-                    "parent_id": "1782557",
-                    "hashes": {
-                        "sha1": "8dbf358cabf6e2fd62492c99c0be195238a26268",
-                        "md5": "311b842132240729639b16a134db40ff"
-                    },
-                    "required_dependencies": [
-                        "291874"
-                    ],
-                    "size": 206301,
-                    "date_published": "2026-11-10T16:37:13.330Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "sunrisegardening-1.2.jar",
+                    "file_name": "sunrisegardening-1.5.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15787,19 +15764,42 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/l5h99wH2/versions/ZOCjeg2C/sunrisegardening-1.2.jar",
-                    "id": "ZOCjeg2C",
+                    "url": "https://cdn.modrinth.com/data/l5h99wH2/versions/RFq5Ehbj/sunrisegardening-1.5.jar",
+                    "id": "RFq5Ehbj",
                     "parent_id": "l5h99wH2",
                     "hashes": {
-                        "sha512": "7fac1e6ce148f13b8f4bb58794012403ba5e027a713c7b3e41a62957447a251b2570792c6410fb96bfbcc6e5b62a39411f7ee91e37cc86fee55c5c55fa56b2b4",
-                        "sha1": "8dbf358cabf6e2fd62492c99c0be195238a26268"
+                        "sha512": "c83db1090c9780e55275262bb448fb271a688d921628b6548c9ef4f384209f95b456624d91ab8671c73cd8e9c673c0b291427530c51f97e5ced62649ceb8e538",
+                        "sha1": "65cd857160c574e27ae39f2a1749ece162e0fb51"
                     },
                     "required_dependencies": [
                         "e0bNACJD",
                         "Oeb74GyG"
                     ],
-                    "size": 206301,
-                    "date_published": "2026-11-10T16:38:02.008454Z"
+                    "size": 208144,
+                    "date_published": "2026-12-09T03:54:25.509627Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "sunrisegardening-1.5.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/10155/322/sunrisegardening-1.5.jar",
+                    "id": "10155322",
+                    "parent_id": "1782557",
+                    "hashes": {
+                        "sha1": "65cd857160c574e27ae39f2a1749ece162e0fb51",
+                        "md5": "73fb80690dd2a023664202d9f926a9d8"
+                    },
+                    "required_dependencies": [
+                        "291874"
+                    ],
+                    "size": 208144,
+                    "date_published": "2026-12-09T03:54:38.393Z"
                 }
             ]
         },

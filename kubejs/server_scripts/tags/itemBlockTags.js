@@ -174,6 +174,7 @@ ServerEvents.tags('block', (e) => {
     rawLogs.forEach((log) => {
         e.add("society:raw_logs", log);
     });
+    
     // [
     // ].forEach((gate) => {
     //     e.add("minecraft:fences", gate);
