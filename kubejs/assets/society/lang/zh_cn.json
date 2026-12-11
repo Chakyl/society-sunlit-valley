@@ -1,5 +1,6 @@
 {
   "modpack.current_language_code": "zh_cn",
+
   "itemGroup.society": "社会",
   "itemGroup.society.creative_tab": "社会",
 
@@ -38,6 +39,8 @@
   "curios.identifier.chat_color": "聊天颜色",
   "curios.identifier.bank_meter": "银行余额计",
   "curios.identifier.fish_radar": "雷达",
+  "curios.identifier.radar": "雷达",
+  "curios.identifier.face": "面具",
 
   "entity.minecraft.villager.meadow.hermit": "动力机械师",
   "entity.minecraft.villager.hermit": "动力机械师",
@@ -316,7 +319,7 @@
   "society.shipping_bin.debt_paid": "§7还清了 §f●§6 %s§7 块钱的债...",
   "society.shipping_bin.debt_paid_note.title": "还款收据",
   "society.shipping_bin.debt_paid_note": " 阳光谷医院\n\n%s, 你卖货赚的钱已经自动拿去抵债啦！\n\n总欠款 %s，这次还了 %s 块。",
-  "society.shipping_bin.goods_sold": "%s卖了 ● %s 块钱的货",
+  "society.shipping_bin.goods_sold": "%s§7卖了 §f●§6 %s§7 块钱的货",
   "society.shipping_bin.full": "你的出货箱塞得太满了，没能顺利卖掉这批货...",
   "society.compacting_drawer.quality_item": "带品质的好东西无法塞进压缩抽屉里",
   "society.bone_meal.weak": "无法用骨粉催熟它...",
@@ -957,6 +960,7 @@
   "society.trofers.crafts_room": "工坊奖杯",
   "society.trofers.fish_tank": "鱼缸奖杯",
   "society.trofers.abandoned_farm": "荒废农场奖杯",
+  "society.trofers.cobble_berries": "方可梦树果收藏奖杯",
   "society.trofers.crops": "农作物收藏奖杯",
   "society.trofers.fish": "鱼类收藏奖杯",
   "society.trofers.minerals": "矿产收藏奖杯",
@@ -2079,6 +2083,7 @@
   "item.society.yellow_sheet": "黄布",
   "item.society.yucca_preserves": "丝兰果酱",
   "item.society.zucchini_preserves": "西葫芦果酱",
+
   "tooltip.society.adventuring_mastery": "冒险精通奖励",
   "tooltip.society.farming_mastery": "耕种精通奖励",
   "tooltip.society.fishing_mastery": "钓鱼精通奖励",
@@ -2091,5 +2096,4 @@
 
   "item.society.dish_soap_bucket": "洗洁精桶",
   "item.society.dried_shelf_mushroom": "层孔菇干"
-
 }
