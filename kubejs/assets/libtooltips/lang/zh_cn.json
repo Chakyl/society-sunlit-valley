@@ -1,4 +1,27 @@
 {
   "tooltip.libtooltips.generic.shift_down": "§8按 [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§8] ⏫",
-  "tooltip.libtooltips.generic.shift_up": "§8按 [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§8] ⏬"
+  "tooltip.libtooltips.generic.shift_up": "§8按 [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§8] ⏬",
+  "tooltip.libtooltips.generic.empty" : "",
+
+  "key.category.libtooltips.libtooltips": "LibTooltips",
+  "key.libtooltips.expand": "展开工具提示",
+
+  "libtooltips.configuration.enable_tooltips" : "启用工具提示",
+  "libtooltips.configuration.line_before" : "前置空行",
+  "libtooltips.configuration.line_before.tooltip" : "在描述之前、[shift] 之后添加一个空行",
+  "libtooltips.configuration.line_after" : "后置空行",
+  "libtooltips.configuration.line_after.tooltip" : "在描述之后添加一个空行",
+  "libtooltips.configuration.default_color" : "描述颜色",
+  "libtooltips.configuration.default_color.tooltip" : "工具提示要使用哪种颜色作为基础色。取值为整数形式的颜色（可使用在线取色器）",
+  "libtooltips.configuration.title" : "LibTooltips 配置",
+
+  "tooltip.namespace.path.0" : "多么花哨的 <ltrgb>rgb 彩虹</ltrgb> 工具提示！",
+  "tooltip.namespace.path.1" : "而且你看，它甚至还支持多行，哇",
+  "tooltip.namespace.path.2" : "为避免与其他文本处理 API 不兼容，",
+  "tooltip.namespace.path.3" : "建议标签使用非通用的名称，例如用 'ltrgb' 而不是 'rgb'",
+  "tooltip.namespace.path.4" : "hide",
+  "tooltip.namespace.path.5" : "将某一行设为 'hide' 后，其余各行将不再显示。",
+  "tooltip.namespace.path.6" : "当某些语言的译文行数少于默认值时，这一功能很有用。",
+
+  "tooltip.always.namespace.path.0" : "此工具提示将始终显示！"
 }

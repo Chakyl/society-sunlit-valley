@@ -1,0 +1,21 @@
+{
+  "armorstatues.dataSync.failure": "无法修改盔甲架数据：%s",
+  "armorstatues.dataSync.failure.noArmorStand": "没有有效的盔甲架",
+  "armorstatues.dataSync.failure.noPermission": "没有权限",
+  "armorstatues.dataSync.failure.notFinished": "队列未清空",
+  "armorstatues.dataSync.failure.outOfRange": "超出范围",
+  "armorstatues.dataSync.finished": "已完成发送排队的盔甲架数据",
+  "armorstatues.screen.vanillaTweaks.checkTarget": "检查盔甲架目标",
+  "armorstatues.screen.vanillaTweaks.checkTarget.description": "高亮玩家三格范围内最近、且将被调整的盔甲架。由于数据包的工作方式，它不一定是打开此菜单的盔甲架。",
+  "armorstatues.screen.vanillaTweaks.lock": "锁定",
+  "armorstatues.screen.vanillaTweaks.lock.description": "锁定盔甲架后，将无法通过此菜单修改它，也无法与装备槽交互。",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndHead": "交换主手与头盔",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndHead.description": "在主手与头盔装备槽之间交换物品。",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndOffhand": "交换主手与副手",
+  "armorstatues.screen.vanillaTweaks.swapMainhandAndOffhand.description": "在主手与副手装备槽之间交换物品。",
+  "armorstatues.screen.vanillaTweaks.toolRack": "对齐为工具架",
+  "armorstatues.screen.vanillaTweaks.toolRack.description": "将盔甲架与其上方墙面的绊线钩对齐，使盔甲架手持的工具看起来像是挂在墙上。同时会锁定盔甲架，并禁用除主手外的所有槽位。",
+  "armorstatues.screen.vanillaTweaks.triggerSent": "已发送！",
+  "armorstatues.screen.vanillaTweaks.unlock": "解锁",
+  "armorstatues.screen.vanillaTweaks.unlock.description": "解锁盔甲架会还原此前锁定操作所做的调整。"
+}
