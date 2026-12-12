@@ -1,0 +1,37 @@
+{
+	"forage": [
+		{
+			"chance": 1,
+			"hearts_required": 2,
+			"quality": true,
+			"item": [
+				{
+					"count": 8,
+					"id": "atmospheric:currant"
+				}
+			]
+		},
+		{
+			"chance": 0.65,
+			"hearts_required": 4,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "orchard:cherry"
+				}
+			]
+		},
+		{
+			"chance": 0.1,
+			"hearts_required": 10,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "society:mossberry"
+				}
+			]
+		}
+	]
+}

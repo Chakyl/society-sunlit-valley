@@ -1,0 +1,37 @@
+{
+	"forage": [
+		{
+			"chance": 0.25,
+			"hearts_required": 5,
+			"quality": true,
+			"item": [
+				{
+					"count": 2,
+					"id": "minecraft:turtle_egg"
+				}
+			]
+		},
+		{
+			"chance": 0.1,
+			"hearts_required": 9,
+			"quality": null,
+			"item": [
+				{
+					"count": 1,
+					"id": "crittersandcompanions:dragonfly_wing"
+				}
+			]
+		},
+		{
+			"chance": 0.12,
+			"hearts_required": 10,
+			"quality": true,
+			"item": [
+				{
+					"count": 3,
+					"id": "orchard:starfruit"
+				}
+			]
+		}
+	]
+}

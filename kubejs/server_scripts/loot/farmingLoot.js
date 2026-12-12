@@ -17,7 +17,7 @@ const cropCollectorDenied = [
   "orchard:lemon",
   "orchard:passionfruit",
 ];
-let cropBlocks = global.CROP_DEFINITIONS.map((item) => item.cropBlock);
+let cropBlocks = global.CROP_DEFINITIONS.filter((item) => item.cropBlock !== undefined).map((item) => item.cropBlock);
 const checkMaxGrown = (destroyedBlock) => {
   return destroyedBlock.blockState.block.isMaxAge(destroyedBlock.blockState);
 };
@@ -47,6 +47,7 @@ const randomBetween = (min, max) => Math.floor(Math.random() * (max - min + 1)) 
 
 
 LootJS.modifiers((e) => {
+  console.log(cropBlocks)
   e.addBlockModifier(cropBlocks)
     .removeLoot("#c:seeds");
 

@@ -1,0 +1,20 @@
+{
+	"milk": {
+		"small": "society:goat_milk",
+		"large": "society:large_goat_milk",
+		"cooldown": 1
+	},
+	"forage": [
+		{
+			"chance": 0.15,
+			"hearts_required": 5,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "windswept:frozen_branch"
+				}
+			]
+		}
+	]
+}

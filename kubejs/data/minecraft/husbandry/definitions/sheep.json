@@ -1,0 +1,20 @@
+{
+	"milk": {
+		"small": "society:sheep_milk",
+		"large": "society:large_sheep_milk",
+		"cooldown": 2
+	},
+	"forage": [
+		{
+			"chance": 0.5,
+			"hearts_required": 4,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "society:fine_wool"
+				}
+			]
+		}
+	]
+}

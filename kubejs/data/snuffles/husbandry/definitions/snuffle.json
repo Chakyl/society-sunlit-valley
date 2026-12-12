@@ -1,0 +1,26 @@
+{
+	"forage": [
+		{
+			"chance": 0.5,
+			"hearts_required": 4,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "society:fine_wool"
+				}
+			]
+		},
+		{
+			"chance": 0.2,
+			"hearts_required": 7,
+			"quality": null,
+			"item": [
+				{
+					"count": 4,
+					"id": "species:frozen_hair"
+				}
+			]
+		}
+	]
+}

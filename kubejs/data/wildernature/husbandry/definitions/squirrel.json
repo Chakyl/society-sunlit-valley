@@ -1,0 +1,38 @@
+{
+	"forage": [
+		{
+			"chance": 0.25,
+			"hearts_required": 6,
+			"quality": true,
+			"item": [
+				{
+					"count": 4,
+					"id": "orchard:hazelnut"
+				}
+			]
+		},
+		{
+			"chance": 1,
+			"hearts_required": 2,
+			"quality": true,
+			"item": [
+				{
+					"count": 16,
+					"id": "society:salmonberry"
+				},
+				{
+					"count": 16,
+					"id": "society:boysenberry"
+				},
+				{
+					"count": 16,
+					"id": "society:cranberry"
+				},
+				{
+					"count": 16,
+					"id": "society:crystalberry"
+				}
+			]
+		}
+	]
+}

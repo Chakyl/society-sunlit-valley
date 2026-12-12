@@ -1,0 +1,26 @@
+{
+	"forage": [
+		{
+			"chance": 1,
+			"hearts_required": 6,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "society:fine_wool"
+				}
+			]
+		},
+		{
+			"chance": 0.01,
+			"hearts_required": 1,
+			"quality": null,
+			"item": [
+				{
+					"count": 1,
+					"id": "society:no_name_for_the_sheep"
+				}
+			]
+		}
+	]
+}

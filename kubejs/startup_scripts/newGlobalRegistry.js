@@ -44,7 +44,7 @@ global.CROP_DEFINITIONS = [
 
     { item: "society:ancient_fruit", storageBlock: "society:ancient_fruit_crate", dropCount: 1, growDays: 30, regrowDays: 7, seasons: ["spring", "summer", "autumn"], customMult: 2, products: ["preserves", "wine", "dried"], classifications: ["fruit"], cropBlock: "society:ancient_fruit", seed: "society:ancient_fruit_seeds" },
 
-    { item: "minecraft:cocoa_beans", storageBlock: "quark:cocoa_beans_sack", dropCount: 1, growDays: 7, seasons: ["summer"], products: [], classifications: ["fruit"], cropBlock: "" },
+    { item: "minecraft:cocoa_beans", storageBlock: "quark:cocoa_beans_sack", dropCount: 1, growDays: 7, seasons: ["summer"], products: [], classifications: ["fruit"] },
     { item: "kaleidoscope_tavern:grape", dropCount: 1, growDays: 7, regrowDays: 5, products: ["preserves", "wine", "dried"], seasons: ["autumn"], wine: "kaleidoscope_tavern:wine", classifications: ["fruit", "grape"] },
     { item: "kaleidoscope_tavern:green_grape", dropCount: 1, growDays: 7, regrowDays: 5, products: ["preserves", "wine", "dried"], seasons: ["autumn"], wine: "kaleidoscope_tavern:sauvignon_blanc_dry_white", classifications: ["fruit", "grape"] },
     { item: "kaleidoscope_tavern:gold_grape", dropCount: 1, growDays: 7, regrowDays: 5, products: ["preserves", "wine", "dried"], seasons: ["summer"], wine: "kaleidoscope_tavern:honey_wine", classifications: ["fruit", "grape"] },

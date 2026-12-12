@@ -1,0 +1,56 @@
+{
+	"forage": [
+		{
+			"chance": 0.3,
+			"hearts_required": 1,
+			"quality": null,
+			"item": [
+				{
+					"count": 8,
+					"id": "society:sap"
+				}
+			]
+		},
+		{
+			"chance": 0.1,
+			"hearts_required": 5,
+			"quality": true,
+			"item": [
+				{
+					"count": 4,
+					"id": "nomansland:frog_leg"
+				}
+			]
+		},
+		{
+			"chance": 0.05,
+			"hearts_required": 7,
+			"quality": null,
+			"item": [
+				{
+					"count": 1,
+					"id": "society:ribbit_gadget"
+				}
+			]
+		},
+		{
+			"chance": 0.25,
+			"hearts_required": 5,
+			"quality": null,
+			"item": [
+				{
+					"count": 8,
+					"id": "minecraft:ochre_froglight"
+				},
+				{
+					"count": 8,
+					"id": "minecraft:verdant_froglight"
+				},
+				{
+					"count": 8,
+					"id": "minecraft:pearlescent_froglight"
+				}
+			]
+		}
+	]
+}
