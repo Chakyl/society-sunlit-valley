@@ -355,13 +355,13 @@
 				id: "6511454F8CEE31D1"
 				item: {
 					count: 1
-					id: "society:animal_feed"
+					id: "husbandry:feed"
 				}
 				type: "item"
 			}]
 			tasks: [{
 				id: "64A0EB754F93BA1D"
-				item: { count: 1, id: "society:animal_feed" }
+				item: { count: 1, id: "husbandry:feed" }
 				type: "item"
 			}]
 			x: -1.5d
@@ -387,7 +387,7 @@
 					id: "6D01FAFFF7815F65"
 					item: {
 						count: 1
-						id: "society:candied_animal_feed"
+						id: "husbandry:candied_feed"
 					}
 					type: "item"
 				}
@@ -473,7 +473,7 @@
 				}
 				{
 					id: "5E7664509E4DA64D"
-					item: { count: 1, id: "society:milk_pail" }
+					item: { count: 1, id: "husbandry:milk_pail" }
 					type: "item"
 				}
 			]
@@ -634,7 +634,7 @@
 				id: "0039C84CEA76F6E1"
 				item: {
 					count: 1
-					id: "society:candied_animal_feed"
+					id: "husbandry:candied_feed"
 				}
 				type: "item"
 			}]

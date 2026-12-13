@@ -321,7 +321,7 @@ ServerEvents.recipes((e) => {
   });
   // Sparkstone
   // e.shaped("society:auto_grabber", ["lal", "bfb", "nsn"], {
-  //   f: "society:animal_feed",
+  //   f: "husbandry:feed",
   //   a: "numismatics:ancient_coin",
   //   n: "minecraft:netherite_ingot",
   //   b: "society:battery",

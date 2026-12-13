@@ -1,0 +1,335 @@
+{
+  "husbandry_lvl_1": {
+    "title": {"translate": "society_skills.husbandry.husbandry_lvl_1"},
+    "description": {"translate": "society_skills.husbandry.husbandry_lvl_1.description"},
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "society:placeholder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s husbandry_lvl_1",
+          "lock_command": "kubejs stages remove @s husbandry_lvl_1"
+        }
+      }
+    ]
+  },
+  "husbandry_lvl_2": {
+    "title": {"translate": "society_skills.husbandry.husbandry_lvl_2"},
+    "description": {"translate": "society_skills.husbandry.husbandry_lvl_2.description"},
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wildernature:minisheep_spawn_egg"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s husbandry_lvl_2",
+          "lock_command": "kubejs stages remove @s husbandry_lvl_2"
+        }
+      }
+    ]
+  },
+  "husbandry_lvl_3": {
+    "title": {"translate": "society_skills.husbandry.husbandry_lvl_3"},
+    "description": {"translate": "society_skills.husbandry.husbandry_lvl_3.description"},
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "husbandry:feed"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s husbandry_lvl_3",
+          "lock_command": "kubejs stages remove @s husbandry_lvl_3"
+        }
+      }
+    ]
+  },
+  "husbandry_lvl_4": {
+    "title": {"translate": "society_skills.husbandry.husbandry_lvl_4"},
+    "description": {"translate": "society_skills.husbandry.husbandry_lvl_4.description"},
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "society:magic_shears"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s husbandry_lvl_4",
+          "lock_command": "kubejs stages remove @s husbandry_lvl_4"
+        }
+      }
+    ]
+  },
+  "coopmaster": {
+    "title": {"translate": "society_skills.husbandry.coopmaster"},
+    "description": {"translate": "society_skills.husbandry.coopmaster.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "etcetera:rubber_chicken"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s coopmaster",
+          "lock_command": "kubejs stages remove @s coopmaster"
+        }
+      }
+    ]
+  },
+  "shepherd": {
+    "title": {"translate": "society_skills.husbandry.shepherd"},
+    "description": {"translate": "society_skills.husbandry.shepherd.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wildernature:thick_leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s shepherd",
+          "lock_command": "kubejs stages remove @s shepherd"
+        }
+      }
+    ]
+  },
+  "husbandry_lvl_6": {
+    "title": {"translate": "society_skills.husbandry.husbandry_lvl_6"},
+    "description": {"translate": "society_skills.husbandry.husbandry_lvl_6.description"},
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "society:shiny_beads"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s husbandry_lvl_6",
+          "lock_command": "kubejs stages remove @s husbandry_lvl_6"
+        }
+      }
+    ]
+  },
+  "fowlraiser": {
+    "title": {"translate": "society_skills.husbandry.fowlraiser"},
+    "description": {"translate": "society_skills.husbandry.fowlraiser.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "society:large_egg"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s fowlraiser",
+          "lock_command": "kubejs stages remove @s fowlraiser"
+        }
+      }
+    ]
+  },
+  "milk_maid": {
+    "title": {"translate": "society_skills.husbandry.milk_maid"},
+    "description": {"translate": "society_skills.husbandry.milk_maid.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "society:large_milk"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s milk_maid",
+          "lock_command": "kubejs stages remove @s milk_maid"
+        }
+      }
+    ]
+  },
+  "husbandry_lvl_8": {
+    "title": {"translate": "society_skills.husbandry.husbandry_lvl_8"},
+    "description": {"translate": "society_skills.husbandry.husbandry_lvl_8.description"},
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "wildernature:lion_spawn_egg"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s husbandry_lvl_8",
+          "lock_command": "kubejs stages remove @s husbandry_lvl_8"
+        }
+      }
+    ]
+  },
+  "husbandry_lvl_9": {
+    "title": {"translate": "society_skills.husbandry.husbandry_lvl_9"},
+    "description": {"translate": "society_skills.husbandry.husbandry_lvl_9.description"},
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "society:miracle_potion"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s husbandry_lvl_9",
+          "lock_command": "kubejs stages remove @s husbandry_lvl_9"
+        }
+      }
+    ]
+  },
+  "golden_goose": {
+    "title": {"translate": "society_skills.husbandry.golden_goose"},
+    "description": {"translate": "society_skills.husbandry.golden_goose.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "society:golden_mayonnaise"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s golden_goose",
+          "lock_command": "kubejs stages remove @s golden_goose"
+        }
+      }
+    ]
+  },
+  "critter_catcher": {
+    "title": {"translate": "society_skills.husbandry.critter_catcher"},
+    "description": {"translate": "society_skills.husbandry.critter_catcher.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "crittersandcompanions:acorn"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s critter_catcher",
+          "lock_command": "kubejs stages remove @s critter_catcher"
+        }
+      }
+    ]
+  },
+  "fungal_friend": {
+    "title": {"translate": "society_skills.husbandry.fungal_friend"},
+    "description": {"translate": "society_skills.husbandry.fungal_friend.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "society:truffle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s fungal_friend",
+          "lock_command": "kubejs stages remove @s fungal_friend"
+        }
+      }
+    ]
+  },
+  "grand_couturier": {
+    "title": {"translate": "society_skills.husbandry.grand_couturier"},
+    "description": {"translate": "society_skills.husbandry.grand_couturier.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "society:merino_wool"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s grand_couturier",
+          "lock_command": "kubejs stages remove @s grand_couturier"
+        }
+      }
+    ]
+  }
+}

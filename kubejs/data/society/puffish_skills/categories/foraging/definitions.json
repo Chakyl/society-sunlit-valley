@@ -147,6 +147,12 @@
   "mycologist": {
     "title": {"translate": "society_skills.foraging.mycologist"},
     "description": {"translate": "society_skills.foraging.mycologist.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
     "icon": {
       "type": "item",
       "data": {
@@ -166,6 +172,12 @@
   "dendrologist": {
     "title": {"translate": "society_skills.foraging.dendrologist"},
     "description": {"translate": "society_skills.foraging.dendrologist.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
     "icon": {
       "type": "item",
       "data": {

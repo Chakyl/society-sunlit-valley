@@ -12,17 +12,6 @@
 			]
 		},
 		{
-			"chance": 0.1,
-			"hearts_required": 5,
-			"quality": true,
-			"item": [
-				{
-					"count": 4,
-					"id": "nomansland:frog_leg"
-				}
-			]
-		},
-		{
 			"chance": 0.05,
 			"hearts_required": 7,
 			"quality": null,
@@ -41,6 +30,10 @@
 				{
 					"count": 8,
 					"id": "minecraft:ochre_froglight"
+				},
+				{
+					"count": 8,
+					"id": "nomansland:vermilion_froglight"
 				},
 				{
 					"count": 8,

@@ -147,6 +147,12 @@
   "mineralogist": {
     "title": {"translate": "society_skills.mining.mineralogist"},
     "description": {"translate": "society_skills.mining.mineralogist.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
     "icon": {
       "type": "item",
       "data": {
@@ -166,6 +172,12 @@
   "silver_spoon": {
     "title": {"translate": "society_skills.mining.silver_spoon"},
     "description": {"translate": "society_skills.mining.silver_spoon.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
     "icon": {
       "type": "item",
       "data": {

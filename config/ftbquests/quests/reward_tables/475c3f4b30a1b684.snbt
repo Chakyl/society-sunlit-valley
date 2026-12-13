@@ -1,0 +1,10 @@
+{
+	id: "475C3F4B30A1B684"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{ id: "3CE8FAC2FBEBE1E8", item: { components: { "minecraft:custom_data": { blueprint_name: "librarian_basic", free_build: 1b, remaining_uses: 1b, visualizeBuild: 0b }, "minecraft:custom_name": "{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.basic_librarian\"}", "minecraft:damage": 0, "minecraft:lore": ["{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.basic_librarian.author\"}"] }, count: 1, id: "portable_blueprints:worn_blueprint" } }
+		{ id: "3546FB68CF85C631", item: { components: { "minecraft:custom_data": { blueprint_name: "librarian_pineconetown", free_build: 1b, remaining_uses: 1b, visualizeBuild: 0b }, "minecraft:custom_name": "{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.pineconetown_librarian\"}", "minecraft:damage": 0, "minecraft:lore": ["{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.pineconetown_librarian.author\"}"] }, count: 1, id: "portable_blueprints:worn_blueprint" } }
+		{ id: "1662E6C7E0267294", item: { components: { "minecraft:custom_data": { altezza: 0, blueprint_name: "librarian_rural", buildAnyway: 0b, free_build: 1b, lunghezzaX: 0, lunghezzaZ: 0, mirrorX: 0b, mirrorY: 0b, mirrorZ: 0b, nome: "librarian_rural", owner: "worn", owner_name: "Unknown", remaining_uses: 1b, rotateValue: 0s, skipObstructionBlock: 0b, visualizeBuild: 0b, wasHolding: 0b, worn_set: 1b }, "minecraft:custom_name": "{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.rural_librarian\"}", "minecraft:damage": 0, "minecraft:lore": ["{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.rural_librarian.author\"}"] }, count: 1, id: "portable_blueprints:worn_blueprint" } }
+	]
+}

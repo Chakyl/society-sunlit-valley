@@ -2,6 +2,7 @@
 give_guide = false
 #Enables/disables the ability to bonemeal block for worms.
 enable_worms = false
+#Enables/disables the fishing minigame
 enable_minigame = true
 #Enables/disables fishes caught being unlocked for all online team members.
 #Offline players won't be awarded the entry.
@@ -53,8 +54,8 @@ fish_percentile_size_max_scale = 1.5
 # Range: 0.0 ~ 100.0
 fish_percentile_size_min_scale = 0.5
 #Sets the maximum number of fishes the tackle box can store in its 'infinite slot'
-# Default: 900
-# Range: 0 ~ 999
+# Default: 99999
+# Range: 0 ~ 99999
 max_tackle_box_fish_storage = 900
 #Award rod & guide the first time a player fishes with a vanilla fishing rod
 give_rod = true
@@ -78,3 +79,5 @@ single_golden_catch = true
 # Default: 20
 # Range: 0 ~ 12000
 aquarium_fish_movement_cooldown = 20
+#Disables the vanilla rod, it can still be used for crafting
+disable_vanilla_rod = true

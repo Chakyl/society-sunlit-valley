@@ -154,6 +154,12 @@
   "tree_whisperer": {
     "title": {"translate": "society_skills.farming.tree_whisperer"},
     "description": {"translate": "society_skills.farming.tree_whisperer.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
     "icon": {
       "type": "item",
       "data": {
@@ -173,6 +179,12 @@
   "sticky_crops": {
     "title": {"translate": "society_skills.farming.sticky_crops"},
     "description": {"translate": "society_skills.farming.sticky_crops.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
     "icon": {
       "type": "item",
       "data": {

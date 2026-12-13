@@ -43,13 +43,6 @@
       "translation_override": "dimension.minecraft.overworld"
     },
     {
-      "type": "starcatcher:biome",
-      "biomes": [
-        "#starcatcher:is_river"
-      ],
-      "blacklist": []
-    },
-    {
       "type": "starcatcher:elevation_restriction",
       "max_y": 2147483647,
       "min_y": 50,

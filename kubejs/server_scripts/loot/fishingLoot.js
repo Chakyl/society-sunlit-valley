@@ -1,21 +1,33 @@
 
-const addOceanite = (e, block, chance, min, max) => {
+const addCrateStageLoot = (e, block, chance, min, max) => {
     e.addBlockModifier(block)
         .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
         .randomChance(chance)
         .hasAnyStage("fishing_lvl_3")
         .addLoot(LootEntry.of("plentifulponds:oceanite").limitCount(min, max));
+
+    e.addBlockModifier(block)
+        .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
+        .randomChance(chance)
+        .hasAnyStage("meteorologist")
+        .addLoot(LootEntry.of("starcatcher:meteorological_bait").limitCount(min * 2, max * 2));
+
+    e.addBlockModifier(block)
+        .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
+        .randomChance(chance)
+        .hasAnyStage("jelly_roller")
+        .addLoot(LootEntry.of("starcatcher:murkwater_bait").limitCount(min * 2, max * 2));
 }
 LootJS.modifiers((e) => {
-    addOceanite(e, 'society:wooden_fishing_crate', 0.15, 1, 2);
-    addOceanite(e, 'society:mossy_fishing_crate', 0.2, 2, 3);
-    addOceanite(e, 'society:treasure_fishing_crate', 0.2, 2, 4);
+    addCrateStageLoot(e, 'society:wooden_fishing_crate', 0.15, 1, 2);
+    addCrateStageLoot(e, 'society:mossy_fishing_crate', 0.2, 2, 3);
+    addCrateStageLoot(e, 'society:treasure_fishing_crate', 0.2, 2, 4);
     e.addBlockModifier('society:treasure_fishing_crate')
         .matchTool(ItemFilter.hasEnchantment("minecraft:silk_touch").negate())
         .randomChance(0.05)
         .hasAnyStage("fishing_lvl_3")
         .addLoot("plentifulponds:oceanite_cluster");
-    addOceanite(e, 'society:armored_fishing_crate', 0.15, 1, 2);
+    addCrateStageLoot(e, 'society:armored_fishing_crate', 0.15, 1, 2);
 
     e.addTableModifier(LootType.FISHING)
         .hasAnyStage("fishing_lvl_6")

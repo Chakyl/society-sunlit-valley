@@ -31,6 +31,9 @@ const cowMilk = { sm: "society:milk", lg: "society:large_milk" };
 const sheepMilk = { sm: "society:sheep_milk", lg: "society:large_sheep_milk" };
 global.husbandryForagingDefinitions = [
     { animal: "minecraft:cow", milk: { cooldown: 1, milk: cowMilk } },
+    { animal: "apple_cows:apple_cow", milk: { cooldown: 1, milk: cowMilk } },
+    { animal: "apple_cows:golden_apple_cow", milk: { cooldown: 2, milk: { sm: "society:amethyst_milk", lg: "society:large_amethyst_milk" } } },
+    { animal: "apple_cows:enchanted_golden_apple_cow", milk: { cooldown: 1, milk: { sm: "society:amethyst_milk", lg: "society:large_amethyst_milk" } } },
     // TODO: Warped
     { animal: "meadow:wooly_cow", milk: { cooldown: 1, milk: cowMilk } },
     { animal: "minecraft:pig", forages: truffleForage },
@@ -132,7 +135,7 @@ global.husbandryForagingDefinitions = [
     },
     {
         animal: "buzzier_bees:moobloom",
-        milk: { cooldown: 1, milk: { sm: "society:amethyst_milk", lg: "society:large_amethyst_milk" } },
+        milk: { cooldown: 2, milk: { sm: "society:amethyst_milk", lg: "society:large_amethyst_milk" } },
         // forages: [
         //   {
         //     item: "betterarcheology:growth_totem",
@@ -242,6 +245,13 @@ global.husbandryForagingDefinitions = [
         animal: "wildernature:squirrel",
         forages: [
             {
+                item: "crittersandcompanions:acorn",
+                countMult: 4,
+                chance: 1,
+                minHearts: 1,
+                hasQuality: true,
+            },
+            {
                 item: "orchard:hazelnut",
                 countMult: 4,
                 chance: 0.25,
@@ -306,7 +316,7 @@ global.husbandryForagingDefinitions = [
                 countMult: 8,
                 chance: 0.3,
                 minHearts: 1,
-            },  
+            },
             {
                 item: "society:ribbit_gadget",
                 countMult: 1,
@@ -381,7 +391,7 @@ global.husbandryForagingDefinitions = [
         ],
     },
     {
-        animal: "autumnity:turkey",
+        animal: "wildernature:turkey",
         forages: [
             {
                 item: "society:large_turkey_egg",
@@ -595,8 +605,10 @@ global.husbandryForagingDefinitions = [
     },
     {
         animal: "meadow:water_buffalo",
-        cooldown: 1,
-        milk: { sm: "society:buffalo_milk", lg: "society:large_buffalo_milk" },
+        milk: {
+            cooldown: 1,
+            milk: { sm: "society:buffalo_milk", lg: "society:large_buffalo_milk" },
+        }
     },
     {
         animal: "wildernature:bison",

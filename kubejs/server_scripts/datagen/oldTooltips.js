@@ -151,7 +151,7 @@
 //     Text.translatable("item.society.truffle.description").gray()
 //   );
 //   tooltip.add(
-//     "society:milk_pail",
+//     "husbandry:milk_pail",
 //     Text.translatable("item.society.milk_pail.description").gray()
 //   );
 //   tooltip.add(
@@ -171,11 +171,11 @@
 //     Text.translatable("item.society.animal_feed.description").gray()
 //   );
 //   tooltip.add(
-//     "society:candied_animal_feed",
+//     "husbandry:candied_feed",
 //     Text.translatable("item.society.animal_feed.description").gray()
 //   );
 //   tooltip.add(
-//     "society:candied_animal_feed",
+//     "husbandry:candied_feed",
 //     Text.translatable("item.society.candied_animal_feed.description").green()
 //   );
 //   tooltip.add(

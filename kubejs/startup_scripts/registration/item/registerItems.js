@@ -373,11 +373,9 @@ StartupEvents.registry("item", (e) => {
 
   // Husbandry
   [
-    "animal_feed",
     "mana_feed",
-    "candied_animal_feed",
-    "milk_pail",
     "friendship_necklace",
+    "shiny_beads",
     "fine_wool",
     "truffle",
     "truffle_oil",

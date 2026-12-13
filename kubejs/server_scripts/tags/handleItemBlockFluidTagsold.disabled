@@ -528,7 +528,7 @@ ServerEvents.tags("item", (e) => {
   });
   [
     "society:animal_feed",
-    "society:candied_animal_feed",
+    "husbandry:candied_feed",
     "society:mana_feed",
   ].forEach((item) => e.add("society:animal_feed", item));
   [

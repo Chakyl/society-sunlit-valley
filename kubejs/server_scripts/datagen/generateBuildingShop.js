@@ -13,7 +13,7 @@ const farmBuildingTypes = [
 const villagerfarmBuildingTypes = [
     { type: "carpenter", price: 2, name: "Carpenter", catalyst: "sawmill:sawmill" },
     { type: "blacksmith", price: 2, name: "Blacksmith", catalyst: "minecraft:anvil" },
-    { type: "shepherd", price: 2, name: "Shepherd", catalyst: "society:feeding_trough" },
+    { type: "shepherd", price: 2, name: "Shepherd", catalyst: 'artisan_machines:cheese_press' },
     { type: "market", price: 2, name: "Market", catalyst: "minecraft:composter" },
     { type: "fisher", price: 2, name: "Fisher", catalyst: "starcatcher:tackle_box" },
     { type: "banker", price: 3, name: "Banker", catalyst: "numismatics:bank_terminal" },

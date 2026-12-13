@@ -44,14 +44,10 @@
     },
     {
       "type": "starcatcher:biome",
-      "biomes": [],
-      "blacklist": [
-        "#starcatcher:is_ocean",
-        "#starcatcher:is_river",
-        "#starcatcher:is_beach"
+      "biomes": [
+        "#starcatcher:is_river"
       ],
-      "hover_translation": "gui.guide.lakes.hover",
-      "translation_override": "gui.guide.lakes"
+      "blacklist": []
     },
     {
       "type": "starcatcher:elevation_restriction",

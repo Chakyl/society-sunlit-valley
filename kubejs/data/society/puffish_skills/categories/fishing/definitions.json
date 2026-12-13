@@ -144,21 +144,52 @@
       }
     ]
   },
-  "fishing_lvl_7": {
-    "title": {"translate": "society_skills.fishing.fishing_lvl_7"},
-    "description": {"translate": "society_skills.fishing.fishing_lvl_7.description"},
+  "meteorologist": {
+    "title": {"translate": "society_skills.fishing.meteorologist"},
+    "description": {"translate": "society_skills.fishing.meteorologist.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
     "icon": {
       "type": "item",
       "data": {
-        "item": "starcatcher:glowing_bobber"
+        "item": "starcatcher:meteorological_bait"
       }
     },
     "rewards": [
       {
         "type": "puffish_skills:command",
         "data": {
-          "unlock_command": "kubejs stages add @s fishing_lvl_7",
-          "lock_command": "kubejs stages remove @s fishing_lvl_7"
+          "unlock_command": "kubejs stages add @s meteorologist",
+          "lock_command": "kubejs stages remove @s meteorologist"
+        }
+      }
+    ]
+  },
+  "jelly_roller": {
+    "title": {"translate": "society_skills.fishing.jelly_roller"},
+    "description": {"translate": "society_skills.fishing.jelly_roller.description"},
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "starcatcher:murkwater_bait"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "kubejs stages add @s jelly_roller",
+          "lock_command": "kubejs stages remove @s jelly_roller"
         }
       }
     ]

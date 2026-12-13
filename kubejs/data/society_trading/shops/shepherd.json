@@ -18,7 +18,7 @@
   "trades": [
     {
       "offer": {
-        "id": "society:animal_feed",
+        "id": "husbandry:feed",
         "count": 1
       },
       "request": {
@@ -30,20 +30,7 @@
     },
     {
       "offer": {
-        "id": "patchouli:guide_book",
-        "count": 1,
-        "nbt": "{\"patchouli:book\":\"patchouli:almanac\"}"
-      },
-      "request": {
-        "id": "numismatics:cog",
-        "count": 1
-      },
-      "numismatics_cost": 64,
-      "trade_id": "shepherd_guide_book_for_cog"
-    },
-    {
-      "offer": {
-        "id": "society:feeding_trough",
+        "id": "society:placeholder",
         "count": 1
       },
       "request": {
@@ -67,7 +54,7 @@
     },
     {
       "offer": {
-        "id": "moblassos:diamond_lasso",
+        "id": "society:placeholder",
         "count": 1
       },
       "request": {
@@ -79,7 +66,7 @@
     },
     {
       "offer": {
-        "id": "society:milk_pail",
+        "id": "husbandry:milk_pail",
         "count": 1
       },
       "request": {
