@@ -588,14 +588,24 @@ StartupEvents.registry("block", (e) => {
         .requiresTool(false)
         .parentModel("society:block/kubejs/fantasy_catalog")
         .displayName("♡ §eFantasy Catalog");
-    const createFishingCrate = (type) => {
+    const createWoodFishingCrate = (type) => {
         e.create(`society:${type}_fishing_crate`)
             .soundType("wood")
             .tagBlock("minecraft:mineable/axe")
             .texture(`society:block/fishing_crates/${type}`)
             .tagBlock("society:fishing_crate");
     };
-    ["wooden", "mossy", "treasure", "armored"].forEach((crateType) => {
-        createFishingCrate(crateType);
+    const createMetalFishingCrate = (type) => {
+        e.create(`society:${type}_fishing_crate`)
+            .soundType("metal")
+            .tagBlock("minecraft:mineable/pickaxe")
+            .texture(`society:block/fishing_crates/${type}`)
+            .tagBlock("society:fishing_crate");
+    };
+    ["wooden", "mossy", "treasure"].forEach((crateType) => {
+        createWoodFishingCrate(crateType);
+    })
+    ["armored"].forEach((crateType) => {
+        createMetalFishingCrate(crateType);
     })
 });

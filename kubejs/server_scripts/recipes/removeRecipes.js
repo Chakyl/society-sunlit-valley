@@ -67,13 +67,12 @@ ServerEvents.recipes((event) => {
     "minecraft:netherite_brush_smithing",
     "sophisticatedbackpacks:backpack",
     "sophisticatedbackpacks:iron_backpack",
-    
   ];
 
   const removedInputs = [];
 
   const removedOutputs = [
-    '@sophisticatedbackpacks',
+    '/^sophisticatedbackpacks:.*upgrade.*/',
     '/^sophisticatedstorage:.*upgrade.*/',
     '/^sophisticatedstorage:.*downgrade.*/',
     '#c:seeds',

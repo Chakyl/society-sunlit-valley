@@ -1,0 +1,28 @@
+{
+  "type": "sophisticatedbackpacks:backpack_upgrade",
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedbackpacks:iron_backpack"
+    }
+  ],
+  "key": {
+    "B": {
+      "item": "sophisticatedbackpacks:copper_backpack"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    },
+    "c": {
+      "item": "society:iron_upgrade_smithing_template"
+    }
+  },
+  "pattern": [
+    "cIc",
+    "cBc",
+    "ccc"
+  ],
+  "result": {
+    "id": "sophisticatedbackpacks:iron_backpack"
+  }
+}
