@@ -28,6 +28,7 @@ const cowMilk = { sm: "society:milk", lg: "society:large_milk" };
 
 const sheepMilk = { sm: "society:sheep_milk", lg: "society:large_sheep_milk" };
 let types = [];
+let milkable = [];
 [
     { animal: "minecraft:cow", milk: { cooldown: 1, milk: cowMilk } },
     { animal: "apple_cows:apple_cow", milk: { cooldown: 1, milk: cowMilk } },
@@ -626,6 +627,7 @@ let types = [];
 ].forEach((entry) => {
     let data = {}
     if (entry.milk) {
+        milkable.push(entry.animal);
         data.milk = {};
         data.milk.small = entry.milk.milk.sm
         data.milk.large = entry.milk.milk.lg
@@ -660,6 +662,7 @@ let types = [];
     JsonIO.write(`kubejs/data/${entry.animal.split(":")[0]}/husbandry/definitions/${entry.animal.split(":")[1]}.json`, data);
 });
 
+JsonIO.write(`kubejs/data/husbandry/tags/entity_type/husbandry_animal/milkable.json`, { values: milkable });
 JsonIO.write(`kubejs/data/husbandry/tags/entity_type/husbandry_animal.json`, { values: types });
 // global.petGifts = [
 //   { animal: "buzzier_bees:grizzly_bear", gifts: ["society:beemonican_seal"] },
