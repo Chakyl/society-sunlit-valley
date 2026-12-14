@@ -1,5 +1,3 @@
-console.info("[SOCIETY] husbandryDefinitions.js loaded");
-
 const truffleForage = [
     {
         item: "society:truffle",
@@ -29,7 +27,8 @@ const fineWoolForage = [
 const cowMilk = { sm: "society:milk", lg: "society:large_milk" };
 
 const sheepMilk = { sm: "society:sheep_milk", lg: "society:large_sheep_milk" };
-global.husbandryForagingDefinitions = [
+let types = [];
+[
     { animal: "minecraft:cow", milk: { cooldown: 1, milk: cowMilk } },
     { animal: "apple_cows:apple_cow", milk: { cooldown: 1, milk: cowMilk } },
     { animal: "apple_cows:golden_apple_cow", milk: { cooldown: 2, milk: { sm: "society:amethyst_milk", lg: "society:large_amethyst_milk" } } },
@@ -657,10 +656,11 @@ global.husbandryForagingDefinitions = [
             data.forage.push(indiForage)
         })
     }
+    types.push(entry.animal);
     JsonIO.write(`kubejs/data/${entry.animal.split(":")[0]}/husbandry/definitions/${entry.animal.split(":")[1]}.json`, data);
 });
 
-
+JsonIO.write(`kubejs/data/husbandry/tags/entity_type/husbandry_animal.json`, { values: types });
 // global.petGifts = [
 //   { animal: "buzzier_bees:grizzly_bear", gifts: ["society:beemonican_seal"] },
 //   {

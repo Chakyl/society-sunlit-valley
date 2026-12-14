@@ -604,8 +604,8 @@ StartupEvents.registry("block", (e) => {
     };
     ["wooden", "mossy", "treasure"].forEach((crateType) => {
         createWoodFishingCrate(crateType);
-    })
+    });
     ["armored"].forEach((crateType) => {
         createMetalFishingCrate(crateType);
-    })
+    });
 });
