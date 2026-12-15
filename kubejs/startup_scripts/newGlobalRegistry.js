@@ -35,7 +35,7 @@ global.CROP_DEFINITIONS = [
     { item: "minecraft:sweet_berries", storageBlock: "berry_good:sweet_berry_basket", dropCount: [2, 3], growDays: 3, regrowDays: 1, seasons: ["spring"], reeseedable: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:sweet_berry_wine", classifications: ["fruit", "berry"], cropBlock: "minecraft:sweet_berry_bush", seed: "berry_good:sweet_berry_pips" },
 
     { item: "minecraft:melon", brokenBlock: "minecraft:melon_slice", dropCount: 1, growDays: 7, seasons: ["summer"], lootOnly: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:watermelon_juice", classifications: ["fruit"], cropBlock: "minecraft:melon_stem", seed: "minecraft:melon_seeds" },
-    { item: "society:blueberry", storageBlock: "society:blueberry_crate", dropCount: [3, 4], growDays: 13, regrowDays: 4, seasons: ["summer"], products: ["preserves", "wine", "dried"], classifications: ["fruit"], cropBlock: "society:blueberry", seed: "society:blueberry_seeds" },
+    { item: "society:blueberry", storageBlock: "society:blueberry_crate", dropCount: [3, 4], growDays: 13, regrowDays: 10, seasons: ["summer"], products: ["preserves", "wine", "dried"], classifications: ["fruit"], cropBlock: "society:blueberry", seed: "society:blueberry_seeds" },
 
     { item: "society:cranberry", storageBlock: "society:cranberry_crate", dropCount: [2, 3], growDays: 7, regrowDays: 5, seasons: ["autumn"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:carignan", classifications: ["fruit", "berry", "forage_crop"], cropBlock: "society:cranberry", seed: "society:cranberry_seeds" },
     { item: "vintagedelight:gearo_berry", storageBlock: "vintagedelight:gearo_berry_bag", dropCount: [2, 3], growDays: 7, regrowDays: 5, seasons: ["autumn"], products: ["preserves", "wine", "dried"], classifications: ["fruit", "berry"], cropBlock: "vintagedelight:gearo_berry_bush" },
@@ -70,7 +70,7 @@ global.CROP_DEFINITIONS = [
 
     { item: "minecraft:wheat", storageBlock: "minecraft:hay_block", dropCount: 1, growDays: 5, seasons: ["summer", "autumn"], products: ["wine"], wine: "kaleidoscope_tavern:whiskey", classifications: ["grain"], cropBlock: "minecraft:wheat", seed: "minecraft:wheat_seeds" },
     { item: "farmersdelight:rice", storageBlock: "farmersdelight:rice_bag", dropCount: 1, growDays: 6, regrowDays: 3, seasons: ["summer", "autumn"], reeseedable: true, products: [], classifications: ["grain"], cropBlock: "farmersdelight:rice", seed: "farmersdelight:rice" },
-    { item: "supplementaries:flax", storageBlock: "supplementaries:flax_block", dropCount: 3, growDays: 8, regrowDays: 4, seasons: ["spring", "summer", "autumn"], reeseedable: true, products: [], classifications: ["industrial"], cropBlock: "supplementaries:flax", seeds: "supplementaries:flax_seeds" },
+    { item: "supplementaries:flax", storageBlock: "supplementaries:flax_block", dropCount: 3, growDays: 8, regrowDays: 4, lootOnly: true, seasons: ["spring", "summer", "autumn"], reeseedable: true, products: [], classifications: ["industrial"], cropBlock: "supplementaries:flax", seeds: "supplementaries:flax_seeds" },
     { item: "society:hops", storageBlock: "", dropCount: 3, growDays: 10, regrowDays: 1, seasons: ["summer", "autumn"], reeseedable: true, products: ["wine"], classifications: ["industrial"], cropBlock: "society:hops", seeds: "society:hops_seeds" },
     { item: "society:tubabacco_leaf", storageBlock: "society:tubabacco_leaf_block", dropCount: 1, growDays: 15, regrowDays: 5, seasons: ["spring", "winter"], yearTwo: true, products: [], classifications: ["industrial"], cropBlock: "society:tubabacco_leaf", seed: "society:tubabacco_leaf_seeds" },
     { item: "herbalbrews:rooibos_leaf", storageBlock: "herbalbrews:rooibos_leaf_block", dropCount: 1, growDays: 6, regrowDays: 3, seasons: ["summer"], reeseedable: true, lootOnly: true, products: [], classifications: ["industrial"], cropBlock: "herbalbrews:rooibos_plant" },
@@ -224,6 +224,20 @@ global.MISC_FORAGING = [
     { item: "crittersandcompanions:silk", value: 128 },
     { item: "crittersandcompanions:dragonfly_wing", value: 2200 },
 ]
+global.MISC_ARTISAN = [
+  { item: "society:battery", value: 400 },
+  { item: "society:canvas", value: 80 },
+  { item: "society:merino_wool", value: 4096 },
+  { item: "society:oak_resin", value: 128 },
+  { item: "society:pine_tar", value: 128 },
+  { item: "society:maple_syrup", value: 192 },
+  { item: "society:mystic_syrup", value: 1000 },
+  { item: "society:truffle_oil", value: 1536 },
+  { item: "society:oil", value: 112 },
+  { item: "society:flax_oil", value: 248 },
+  { item: "society:coconut_oil", value: 64 },
+];
+
 /**
  *  Logs
  * 
@@ -672,6 +686,7 @@ global.FISH = [
     { item: "starcatcher:suneater", value: 448 },
     { item: "starcatcher:lightning_bass", value: 112 },
 ];
+
 global.getSaleData = (value, processors, customProcessor) => {
     let resolvedProcessors = [
         {

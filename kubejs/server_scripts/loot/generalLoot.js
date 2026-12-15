@@ -265,7 +265,7 @@ LootJS.modifiers((e) => {
     e.addTableModifier(LootType.CHEST)
         .hasAnyStage("husbandry_mastery")
         .pool((p) => {
-            // p.addEntry(LootEntry.of("society:plushie_capsule").randomChance(0.1));
+            // p.addEntry(LootEntry.of("society:placeholder").randomChance(0.1));
             p.addEntry(LootEntry.of("society:animal_cracker").randomChance(0.05));
         });
 });

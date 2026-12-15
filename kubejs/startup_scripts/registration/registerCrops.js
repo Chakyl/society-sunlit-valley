@@ -90,23 +90,16 @@ StartupEvents.registry("block", (e) => {
     });
 
   e.create("society:blueberry", "crop")
-    .age(14, (builder) => {
+    .age(7, (builder) => {
       builder
         .shape(0, 0, 0, 0, 16, 4, 16)
         .shape(1, 0, 0, 0, 16, 6, 16)
         .shape(2, 0, 0, 0, 16, 6, 16)
-        .shape(3, 0, 0, 0, 16, 6, 16)
-        .shape(4, 0, 0, 0, 16, 6, 16)
-        .shape(5, 0, 0, 0, 16, 12, 16)
-        .shape(6, 0, 0, 0, 16, 12, 16)
-        .shape(7, 0, 0, 0, 16, 12, 16)
-        .shape(8, 0, 0, 0, 16, 12, 16)
-        .shape(9, 0, 0, 0, 16, 16, 16)
-        .shape(10, 0, 0, 0, 16, 16, 16)
-        .shape(11, 0, 0, 0, 16, 16, 16)
-        .shape(12, 0, 0, 0, 16, 16, 16)
-        .shape(13, 0, 0, 0, 16, 16, 16)
-        .shape(14, 0, 0, 0, 16, 20, 16);
+        .shape(3, 0, 0, 0, 16, 12, 16)
+        .shape(4, 0, 0, 0, 16, 12, 16)
+        .shape(5, 0, 0, 0, 16, 16, 16)
+        .shape(6, 0, 0, 0, 16, 16, 16)
+        .shape(7, 0, 0, 0, 16, 20, 16);
     })
     .survive((state, level, pos) => global.surviveCheck(level, pos))
     // .dropSeed(false)
@@ -119,16 +112,14 @@ StartupEvents.registry("block", (e) => {
     });
     
   e.create("society:cranberry", "crop")
-    .age(7, (builder) => {
+    .age(5, (builder) => {
       builder
         .shape(0, 0, 0, 0, 16, 4, 16)
         .shape(1, 0, 0, 0, 16, 6, 16)
         .shape(2, 0, 0, 0, 16, 6, 16)
         .shape(3, 0, 0, 0, 16, 12, 16)
         .shape(4, 0, 0, 0, 16, 12, 16)
-        .shape(5, 0, 0, 0, 16, 12, 16)
-        .shape(6, 0, 0, 0, 16, 12, 16)
-        .shape(7, 0, 0, 0, 16, 16, 16)
+        .shape(5, 0, 0, 0, 16, 16, 16)
     })
     .survive((state, level, pos) => global.surviveCheck(level, pos))
     // .dropSeed(false)

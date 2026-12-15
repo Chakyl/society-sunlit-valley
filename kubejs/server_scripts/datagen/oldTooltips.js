@@ -388,7 +388,7 @@
 //     Text.of(" ").green().append(Text.translatable("desc.sereneseasons.spring"))
 //   );
 //   tooltip.add(
-//     "society:plushie_capsule",
+//     "society:placeholder",
 //     Text.translatable("tooltip.society.right_click_open").gray()
 //   );
 

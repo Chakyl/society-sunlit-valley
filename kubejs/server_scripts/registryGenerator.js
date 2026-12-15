@@ -326,8 +326,14 @@ ServerEvents.generateData('after_mods', (e) => {
     global.MEAT.forEach((meat) => {
         data.values[meat.item] = global.getSaleData(meat.value, [])
     })
+    global.MISC_ANIMAL_PRODUCTS.forEach((product) => {
+        data.values[product.item] = global.getSaleData(product.value, [])
+    })
     global.MISC_FORAGING.forEach((forage) => {
         data.values[forage.item] = global.getSaleData(forage.value, [])
+    })
+    global.MISC_ARTISAN.forEach((product) => {
+        data.values[product.item] = global.getSaleData(product.value, [])
     })
     global.LOGS.forEach((log) => {
         data.values[log.item] = global.getSaleData(log.value, [])
@@ -490,6 +496,9 @@ ServerEvents.tags('item', (e) => {
     addProductTypeTags(e, "geologist", global.GEMS);
     addProductTypeTags(e, "geologist", global.MINERALS);
     addProductTypeTags(e, "geologist", global.MISC_GEOLOGIST);
+
+
+    addProductTypeTags(e, "artisan", global.MISC_ARTISAN);
 
     addProductTypeTags(e, "adventurer", global.ARTIFACTS);
 

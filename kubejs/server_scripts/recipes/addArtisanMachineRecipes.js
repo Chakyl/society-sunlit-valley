@@ -1,5 +1,11 @@
 console.info("[SOCIETY] addToolRecipes.js loaded");
-
+const preserveQualityUpgrade = [
+    {
+        type: "artisan_machines:preserve_quality",
+        excluded_inputs: [],
+        excluded_outputs: []
+    }
+];
 let basicArtisanMachineRecipe = (e, type, input, output, hours) => {
     let inputs = []
     for (let index = 0; index < input.count; index++) {
@@ -13,7 +19,7 @@ let basicArtisanMachineRecipe = (e, type, input, output, hours) => {
         chanced_results: [
             {
                 chance: 1.0,
-                stack: output
+                stacks: output
             }
         ],
         ingredients: inputs,
@@ -46,7 +52,7 @@ let wineKegRecipe = (e, input) => {
         chanced_results: [
             {
                 chance: 1.0,
-                stack: {
+                stacks: {
                     identifier: input.wine,
                     data_components_patch: {
                         "kaleidoscope_tavern:brew_level": 3
@@ -93,7 +99,7 @@ let wineKegRecipe = (e, input) => {
 }
 
 let seedMakerRecipe = (e, input) => {
-    let output = [{ chance: 1.0, stack: { identifier: input.seed, count: input.item == "society:ancient_fruit" ? 1 : 3 } }];
+    let output = [{ chance: 1.0, stacks: { identifier: input.seed, count: input.item == "society:ancient_fruit" ? 1 : 3 } }];
     let inputs = [{ item: input.item }]
     e.custom({
         type: 'artisan_machines:seed_maker',
@@ -111,10 +117,11 @@ let fishSmokerRecipe = (e, input, output) => {
         type: "artisan_machines:fish_smoker",
         rank: 0,
         required_upgrades: [],
+        upgrades: preserveQualityUpgrade,
         chanced_results: [
             {
                 chance: 1.0,
-                stack: {
+                stacks: {
                     identifier: output,
                     count: 1
                 }
@@ -133,7 +140,7 @@ let baitMakerRecipe = (e, input) => {
         chanced_results: [
             {
                 chance: 1.0,
-                stack: {
+                stacks: {
                     identifier: "starcatcher:targeted_bait",
                     count: 1,
                     data_components_patch: {
@@ -153,10 +160,11 @@ let mayoMachineRecipe = (e, input, output) => {
         type: "artisan_machines:mayonnaise_machine",
         rank: 0,
         required_upgrades: [],
+        upgrades: preserveQualityUpgrade,
         chanced_results: [
             {
                 chance: 1.0,
-                stack: {
+                stacks: {
                     identifier: output,
                     count: 1
                 }
@@ -172,10 +180,11 @@ let cheesePressRecipe = (e, input, output) => {
         type: 'artisan_machines:cheese_press',
         rank: 0,
         required_upgrades: [],
+        upgrades: preserveQualityUpgrade,
         chanced_results: [
             {
                 chance: 1.0,
-                stack: {
+                stacks: {
                     identifier: output,
                     count: 1
                 }
@@ -186,7 +195,7 @@ let cheesePressRecipe = (e, input, output) => {
     })
 }
 let preservesJarRecipe = (e, input) => {
-    let output = [{ chance: 1.0, stack: { identifier: `society:${input.item.path}_preserves`, count: 1 } }];
+    let output = [{ chance: 1.0, stacks: { identifier: `society:${input.item.path}_preserves`, count: 1 } }];
     let inputs = []
     inputs.push({ item: input.item });
     e.custom({
@@ -220,7 +229,7 @@ const artisanBulkGenerators = (e, crop) => {
             wineKegRecipe(e, crop)
         }
         if (crop.products.includes("dried")) {
-            basicArtisanMachineRecipe(e, "artisan_machines:dehydrator", { id: crop.item, count: 5 }, { identifier: `society:dried_${crop.item.path}`, count: 1 }, 144)
+            basicArtisanMachineRecipe(e, "artisan_machines:dehydrator", { id: crop.item, count: 5 }, { identifier: `society:dried_${crop.item.path}`, count: 1 }, 24)
         }
         if (crop.seed) {
             seedMakerRecipe(e, crop)
@@ -294,7 +303,7 @@ ServerEvents.recipes((e) => {
             rank: 0,
             required_upgrades: [],
             chanced_results: [
-                { chance: 1.0, stack: { identifier: crystal.item, count: 2 } }
+                { chance: 1.0, stacks: { identifier: crystal.item, count: 2 } }
             ],
             ingredients: [{ item: crystal.item }],
             processing_hours: crystal.time * 24
@@ -308,8 +317,8 @@ ServerEvents.recipes((e) => {
                 }
             ],
             chanced_results: [
-                { chance: 0.1, stack: { identifier: `society:pristine_${crystal.item.split(":")[1]}`, count: 1 } },
-                { chance: 1.0, stack: { identifier: crystal.item, count: 2 } }
+                { chance: 0.1, stacks: { identifier: `society:pristine_${crystal.item.split(":")[1]}`, count: 1 } },
+                { chance: 1.0, stacks: { identifier: crystal.item, count: 2 } }
             ],
             ingredients: [{ item: crystal.item }],
             processing_hours: crystal.time * 24
@@ -347,7 +356,7 @@ ServerEvents.recipes((e) => {
             chanced_results: [
                 {
                     chance: 1.0,
-                    stack: {
+                    stacks: {
                         identifier: ingredient,
                         data_components_patch: {
                             "kaleidoscope_tavern:brew_level": 6
@@ -371,7 +380,7 @@ ServerEvents.recipes((e) => {
             chanced_results: [
                 {
                     chance: 1.0,
-                    stack: {
+                    stacks: {
                         identifier: ingredient,
                         data_components_patch: {
                             "quality_food:quality": {
@@ -431,8 +440,8 @@ ServerEvents.recipes((e) => {
         let doubledOutputs = []
         recipe.output.forEach((out) => {
             let itemStack = Item.of(out);
-            outputs.push({ chance: 1, stack: { identifier: itemStack.id, count: itemStack.count } })
-            doubledOutputs.push({ chance: 1, stack: { identifier: itemStack.id, count: itemStack.count * (recipe.multExempt ? 1 : 2) } })
+            outputs.push({ chance: 1, stacks: { identifier: itemStack.id, count: itemStack.count } })
+            doubledOutputs.push({ chance: 1, stacks: { identifier: itemStack.id, count: itemStack.count * (recipe.multExempt ? 1 : 2) } })
         })
         e.custom({
             type: "artisan_machines:recycling_machine",
@@ -466,12 +475,13 @@ ServerEvents.recipes((e) => {
         let outputs = []
         recipe.output.forEach((out) => {
             let itemStack = Item.of(out);
-            outputs.push({ chance: 1, stack: { identifier: itemStack.id, count: itemStack.count } })
+            outputs.push({ chance: 1, stacks: { identifier: itemStack.id, count: itemStack.count } })
         })
         e.custom({
             type: "artisan_machines:oil_maker",
             rank: 0,
             required_upgrades: [],
+            upgrades: preserveQualityUpgrade,
             chanced_results: outputs,
             ingredients: [{ item: recipe.input }],
             processing_hours: 24
@@ -492,7 +502,7 @@ ServerEvents.recipes((e) => {
         }
         recipe.output.forEach((out) => {
             let itemStack = Item.of(out);
-            outputs.push({ chance: 1, stack: { identifier: itemStack.id, count: itemStack.count } })
+            outputs.push({ chance: 1, stacks: { identifier: itemStack.id, count: itemStack.count } })
         })
         e.custom({
             type: "artisan_machines:loom",
@@ -512,12 +522,13 @@ ServerEvents.recipes((e) => {
         else inputs.push({ item: recipe.input });
         recipe.output.forEach((out) => {
             let itemStack = Item.of(out);
-            outputs.push({ chance: 1, stack: { identifier: itemStack.id, count: itemStack.count } })
+            outputs.push({ chance: 1, stacks: { identifier: itemStack.id, count: itemStack.count } })
         })
         e.custom({
             type: "artisan_machines:espresso_machine",
             rank: 0,
             required_upgrades: [],
+            upgrades: preserveQualityUpgrade,
             chanced_results: outputs,
             ingredients: inputs,
             processing_hours: 4
@@ -545,7 +556,7 @@ ServerEvents.recipes((e) => {
         chanced_results: [
             {
                 chance: 1.0,
-                stack: {
+                stacks: {
                     identifier: "starcatcher:seeking_worm"
                 }
             }

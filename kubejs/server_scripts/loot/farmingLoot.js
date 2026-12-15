@@ -26,7 +26,7 @@ const checkMaxGrown = (destroyedBlock) => {
 //   .hasAnyStage("husbandry_mastery")
 //   .apply((c) => {
 //     if (checkMaxGrownWithChance(c.destroyedBlock, 0.005)) {
-//       c.addLoot("society:plushie_capsule");
+//       c.addLoot("society:placeholder");
 //     }
 //   });
 // e.addBlockModifier(cropBlocks)

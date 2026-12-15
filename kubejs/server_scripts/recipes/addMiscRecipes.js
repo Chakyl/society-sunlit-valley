@@ -5,6 +5,7 @@ ServerEvents.recipes((e) => {
   // e.shapeless(Item.of('minecraft:sugar', 1, '{quality_food:{quality:1}}'), ["minecraft:sugar_cane"])
   e.shapeless('farmersdelight:raw_pasta', ['veggiesdelight:potato_noodle', 'veggiesdelight:potato_noodle', 'veggiesdelight:potato_noodle'])
   e.shapeless("minecraft:feather", ['untitledduckmod:duck_feather'])
+  e.shapeless("8x minecraft:rooted_dirt", ['8x minecraft:dirt', "society:sturdy_root"])
   // e.shaped("atmospheric:blood_orange", ["mmm", "mom", "mmm"], {
   //   o: "atmospheric:orange",
   //   m: "farm_and_charm:minced_beef",
@@ -454,7 +455,7 @@ ServerEvents.recipes((e) => {
   //   P: "create:precision_mechanism",
   // });
   e.shapeless("society:furniture_box", ["4x #society:loot_furniture"]);
-  // e.shapeless("society:plushie_capsule", ["4x #society:plushies"]);
+  // e.shapeless("society:placeholder", ["4x #society:plushies"]);
 
   // Catalog Dupes
   e.shaped("2x society:tanuki_catalog", ["CCC", "CcC", "CCC"], {
@@ -643,7 +644,7 @@ ServerEvents.recipes((e) => {
   //   c: "society:charging_rod",
   // });
 
-  // e.shaped("society:gnome", [" h ", "iti", " s "], {
+  // e.shaped("whimsy_deco:gnome", [" h ", "iti", " s "], {
   //   t: "artisan_machines:tiny_gnome",
   //   i: "species:ichor_bottle",
   //   h: "simplehats:gnome",
@@ -807,4 +808,12 @@ ServerEvents.recipes((e) => {
     ],
     "results": [{ "id": "vintagedelight:honey_roasted_peanut" }]
   });
+  // Copper Hook
+  e.shapeless('starcatcher:exposed_copper_hook', ['starcatcher:copper_hook', "minecraft:water_bucket"]);
+  e.shapeless('starcatcher:weathered_copper_hook', ['starcatcher:exposed_copper_hook', "minecraft:water_bucket"]);
+  e.shapeless('starcatcher:oxidised_copper_hook', ['starcatcher:weathered_copper_hook', "minecraft:water_bucket"]);
+
+  e.shapeless('starcatcher:copper_hook', ['starcatcher:exposed_copper_hook', "#minecraft:axes"]).damageIngredient('#minecraft:axes');
+  e.shapeless('starcatcher:exposed_copper_hook', ['starcatcher:weathered_copper_hook', "#minecraft:axes"]).damageIngredient('#minecraft:axes');
+  e.shapeless('starcatcher:weathered_copper_hook', ['starcatcher:oxidised_copper_hook', "#minecraft:axes"]).damageIngredient('#minecraft:axes');
 });

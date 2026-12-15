@@ -94,6 +94,13 @@
       {
         "type": "puffish_skills:command",
         "data": {
+          "unlock_command": "attribute @s society:fish_product_mult base set 1.2",
+          "lock_command": "attribute @s society:fish_product_mult base set 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
           "unlock_command": "kubejs stages add @s fly_fisher",
           "lock_command": "kubejs stages remove @s fly_fisher"
         }
@@ -251,15 +258,22 @@
       {
         "type": "puffish_skills:command",
         "data": {
+          "unlock_command": "attribute @s society:fish_product_mult base set 1.5",
+          "lock_command": "attribute @s society:fish_product_mult base set 1"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
           "unlock_command": "kubejs stages add @s angler",
           "lock_command": "kubejs stages remove @s angler"
         }
       }
     ]
   },
-  "prismatic_bounty": {
-    "title": {"translate": "society_skills.fishing.prismatic_bounty"},
-    "description": {"translate": "society_skills.fishing.prismatic_bounty.description"},
+  "crate_fiend": {
+    "title": {"translate": "society_skills.fishing.crate_fiend"},
+    "description": {"translate": "society_skills.fishing.crate_fiend.description"},
     "frame": {
       "type": "advancement",
       "data": {
@@ -276,8 +290,8 @@
       {
         "type": "puffish_skills:command",
         "data": {
-          "unlock_command": "kubejs stages add @s prismatic_bounty",
-          "lock_command": "kubejs stages remove @s prismatic_bounty"
+          "unlock_command": "kubejs stages add @s crate_fiend",
+          "lock_command": "kubejs stages remove @s crate_fiend"
         }
       }
     ]

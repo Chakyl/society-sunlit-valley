@@ -106,6 +106,43 @@ const blockLootTables = [
                 ]
             }
         ]
+    },
+    {
+        block: 'society:treasure_fishing_crate',
+        pools: [
+            {
+                rolls: [1, 3],
+                entries: [
+                    { item: "society:hardwood", weight: 12, count: [3, 4] },
+                    { item: "society:furniture_box", weight: 12, count: [1, 2] },
+                    { item: "starcatcher:sculk_bait", weight: 10, count: [8, 16] },
+                    { item: "starcatcher:seeking_worm", weight: 5, count: [4, 16] },
+                    { item: "starcatcher:legendary_bait", weight: 3, count: [4, 8] },
+                    { item: "minecraft:diamond", weight: 10, count: [1, 2] },
+                    { item: "starcatcher:almighty_worm", weight: 5, count: [2, 4] },
+                    { item: "starcatcher_delight:honey_taiyaki", weight: 2, count: [1, 2] },
+                    { item: "society:aquamarine", weight: 2, count: [1, 2] },
+                    { item: "society:wet_weekly", weight: 4, count: 1 },
+                    { item: "numismatics:crown", weight: 12, count: [3, 5] },
+                    { item: "minecraft:golden_apple", weight: 10, count: 1 },
+                    { item: "society:aquamarine", weight: 2, count: [1, 2] }
+                ]
+            },
+            {
+                rolls: [0, 1],
+                entries: [
+                    { item: "artisan_machines:fish_smoker", weight: 6, count: 1 },
+                    { item: "minecraft:sniffer_egg", weight: 6, count: 1 },
+                    { item: "unusualfishmod:ripper_tooth", weight: 6, count: 1 },
+                    { item: "starcatcher:pearl", weight: 4, count: [1, 2] },
+                    { item: "society:pristine_aquamarine", weight: 6, count: 1},
+                    { item: "society:pristine_emerald", weight: 5, count: 1 },
+                    { item: "society:pristine_diamond", weight: 3, count: 1 },
+                    { item: "society:artifact_trove", weight: 2, count: 1},
+                    { item: "society:sunlit_pearl", weight: 1, count: 1},
+                ]
+            }
+        ]
     }
 ]
 for (const entry of blockLootTables) {
@@ -126,9 +163,8 @@ const generalLootTables = [
                 rolls: [1, 1],
                 entries:
                     [
-                        { item: "society:furniture_box", weight: 4, count: [1, 2] },
                         { item: "society:wooden_fishing_crate", weight: 6, count: 1 },
-                        { item: 'minecraft:nautilus_shell', weight: 4, count: [1, 2] },
+                        { item: 'minecraft:nautilus_shell', weight: 2, count: [1, 2] },
                         { item: "society:aquamarine", weight: 2, count: 1 },
                     ]
             }
@@ -143,10 +179,26 @@ const generalLootTables = [
                 rolls: [1, 1],
                 entries:
                     [
-                        { item: "society:furniture_box", weight: 4, count: [1, 2] },
                         { item: "society:mossy_fishing_crate", weight: 7, count: 1 },
                         { item: "society:wooden_fishing_crate", weight: 3, count: 1 },
-                        { item: 'minecraft:nautilus_shell', weight: 4, count: [1, 2] },
+                        { item: 'minecraft:nautilus_shell', weight: 2, count: [1, 2] },
+                        { item: "society:aquamarine", weight: 2, count: 1 },
+                    ]
+            }
+        ]
+    },
+    {
+        type: "minecraft:fishing",
+        namespace: 'society',
+        path: "gameplay/fishing/rare_fishing",
+        pools: [
+            {
+                rolls: [1, 1],
+                entries:
+                    [
+                        { item: "society:mossy_fishing_crate", weight: 4, count: 1 },
+                        { item: "society:treasure_fishing_crate", weight: 3, count: 1 },
+                        { item: 'minecraft:heart_of_the_sea', weight: 2, count: 1 },
                         { item: "society:aquamarine", weight: 2, count: 1 },
                     ]
             }

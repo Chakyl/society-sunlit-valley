@@ -140,10 +140,6 @@ global.relics = [
 */
 global.crops = [
 ];
-// Animal Products
-global.animalProducts = [
-];
-
 /**
  * Preserves
  * Formula: Ingredient * 20
@@ -186,78 +182,10 @@ global.mushrooms.forEach((shroom) => {
  * Mayo: (egg with floor of 8)  * 2
  */
 global.artisanGoods = [
-  { item: "society:battery", value: 400 },
-  { item: "society:canvas", value: 80 },
-  { item: "society:merino_wool", value: 4096 },
-  { item: "botania:mana_string", value: 384 },
-  { item: "botania:manaweave_cloth", value: 6144 },
-  { item: "society:mayonnaise", value: 16 },
-  { item: "society:duck_mayonnaise", value: 16 },
-  { item: "society:goose_mayonnaise", value: 32 },
-  { item: "society:turkey_mayonnaise", value: 64 },
-  { item: "society:galliraptor_mayonnaise", value: 400 },
-  { item: "society:parrot_mayonnaise", value: 128 },
-  { item: "society:turtle_mayonnaise", value: 256 },
-  { item: "society:sniffer_mayonnaise", value: 384 },
-  { item: "society:petrified_mayonnaise", value: 512 },
-  { item: "society:supreme_mayonnaise", value: 9999 },
-  { item: "society:golden_mayonnaise", value: 6144 },
-  { item: "society:dragon_mayonnaise", value: 6144 },
-  { item: "society:large_mayonnaise", value: 64 },
-  { item: "society:large_duck_mayonnaise", value: 96 },
-  { item: "society:large_goose_mayonnaise", value: 128 },
-  { item: "society:large_turkey_mayonnaise", value: 192 },
-  { item: "society:large_galliraptor_mayonnaise", value: 1200 },
-  { item: "society:birt_mayonnaise", value: 24 },
-  { item: "society:wraptor_mayonnaise", value: 80 },
-  { item: "society:springling_mayonnaise", value: 256 },
-  { item: "society:penguin_mayonnaise", value: 384 },
-  { item: "society:flamingo_mayonnaise", value: 600 },
-  { item: "society:cruncher_mayonnaise", value: 1024 },
-  { item: "society:oak_resin", value: 128 },
-  { item: "society:maple_syrup", value: 192 },
-  { item: "society:mystic_syrup", value: 1000 },
-  { item: "society:pine_tar", value: 128 },
-  { item: "society:aged_cheese_block", value: 288 },
-  { item: "society:aged_goat_cheese_block", value: 1728 },
-  { item: "society:aged_warped_cheese_block", value: 1728 },
-  { item: "society:aged_buffalo_cheese_block", value: 1152 },
-  { item: "society:aged_sheep_cheese_block", value: 144 },
-  { item: "society:aged_grain_cheese_block", value: 396 },
-  { item: "society:aged_amethyst_cheese_block", value: 1920 },
-  { item: "society:aged_tribull_cheese_wheel", value: 3456 },
-  { item: "society:double_aged_cheese_block", value: 864 },
-  { item: "society:double_aged_goat_cheese_block", value: 5184 },
-  { item: "society:double_aged_warped_cheese_block", value: 5184 },
-  { item: "society:double_aged_buffalo_cheese_block", value: 3456 },
-  { item: "society:double_aged_sheep_cheese_block", value: 432 },
-  { item: "society:double_aged_grain_cheese_block", value: 1188 },
-  { item: "society:double_aged_amethyst_cheese_block", value: 5760 },
-  { item: "society:double_aged_tribull_cheese_wheel", value: 10368 },
-  { item: "society:truffle_oil", value: 1536 },
-  { item: "society:oil", value: 112 },
-  { item: "society:coconut_oil", value: 64 },
 ];
 
 // Formula: milk x 2
 const cheeses = [
-  // Values shouldn't be multiplied for balance
-  { item: "meadow:piece_of_sheep_cheese", value: 12 },
-  { item: "meadow:sheep_cheese_block", value: 48 },
-  { item: "meadow:piece_of_cheese", value: 24 },
-  { item: "meadow:cheese_block", value: 96 },
-  { item: "meadow:piece_of_grain_cheese", value: 33 },
-  { item: "meadow:grain_cheese_block", value: 132 },
-  { item: "meadow:piece_of_buffalo_cheese", value: 96 },
-  { item: "meadow:buffalo_cheese_block", value: 384 },
-  { item: "meadow:piece_of_goat_cheese", value: 144 },
-  { item: "meadow:goat_cheese_block", value: 576 },
-  { item: "meadow:piece_of_warped_cheese", value: 144 },
-  { item: "meadow:warped_cheese_block", value: 576 },
-  { item: "meadow:piece_of_amethyst_cheese", value: 160 },
-  { item: "meadow:amethyst_cheese_block", value: 640 },
-  { item: "farmlife:tribull_cheese_wedge", value: 288 },
-  { item: "farmlife:tribull_cheese_wheel", value: 1152 },
 ];
 cheeses.forEach((recipe) => {
   global.artisanGoods.push({

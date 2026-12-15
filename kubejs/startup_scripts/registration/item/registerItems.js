@@ -113,7 +113,7 @@ StartupEvents.registry("item", (e) => {
   });
   e.create("society:bouquet_bag").texture("society:item/bouquet_bag");
   e.create("society:scavenged_food_bag").texture("wildernature:item/loot_bag");
-  // e.create("society:plushie_capsule").modelJson({
+  // e.create("society:placeholder").modelJson({
   //   format_version: "1.21.6",
   //   credit: "Made with Blockbench",
   //   textures: {
