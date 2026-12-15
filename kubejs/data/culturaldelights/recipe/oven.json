@@ -1,0 +1,27 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "group": "bark",
+  "pattern": [
+    "BBB",
+    "BfB",
+    "SiS"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:bricks"
+    },
+    "S": {
+      "item": "minecraft:stone_bricks"
+    },
+    "f": {
+      "item": "nomansland:resin"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "culturaldelights:oven"
+  }
+}

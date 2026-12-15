@@ -94,8 +94,8 @@
       {
         "type": "puffish_skills:command",
         "data": {
-          "unlock_command": "attribute @s society:farmer_product_mult base set 1.2",
-          "lock_command": "attribute @s society:farmer_product_mult base set 1"
+          "unlock_command": "addprocessor @s tiller",
+          "lock_command": "removeprocessor @s tiller"
         }
       },
       {
@@ -126,8 +126,8 @@
       {
         "type": "puffish_skills:command",
         "data": {
-          "unlock_command": "attribute @s society:artisan_product_mult base set 1.15",
-          "lock_command": "attribute @s society:artisan_product_mult base set 1"
+          "unlock_command": "addprocessor @s artisan",
+          "lock_command": "removeprocessor @s artisan"
         }
       },
       {
@@ -315,8 +315,14 @@
       {
         "type": "puffish_skills:command",
         "data": {
-          "unlock_command": "attribute @s society:artisan_product_mult base set 1.5",
-          "lock_command": "attribute @s society:artisan_product_mult base set 1"
+          "unlock_command": "addprocessor @s artful_tycoon",
+          "lock_command": "removeprocessor @s artful_tycoon"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "removeprocessor @s artisan"
         }
       },
       {

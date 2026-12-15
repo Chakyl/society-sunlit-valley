@@ -113,7 +113,16 @@ ServerEvents.recipes((event) => {
     "starcatcher:legendary_bait",
     "starcatcher:meteorological_bait",
     'starcatcher:targeted_bait',
-    'starcatcher:starcatcher_rod'
+    'starcatcher:starcatcher_rod',
+    'meadow:cheesecake_slice',
+    'meadow:cheese_tart_slice',
+    'meadow:sheep_cheese_slice',
+    'meadow:grain_cheese_slice',
+    'meadow:cheese_slice',
+    'meadow:amethyst_cheese_slice',
+    'meadow:warped_cheese_slice',
+    'meadow:buffalo_cheese_slice',
+    'meadow:goat_cheese_slice'
   ]
 
   const removedMods = []

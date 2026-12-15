@@ -13,8 +13,8 @@
 
 
 ServerEvents.recipes((e) => {
-    const cuttingRecipe = (input, output) => {
-        e.custom({
+    const cuttingRecipe = (type, input, output, count) => {
+        let baseRecipe = {
             type: "farmersdelight:cutting",
             ingredients: [
                 {
@@ -24,15 +24,15 @@ ServerEvents.recipes((e) => {
             result: [
                 {
                     item: {
-                        count: 1,
+                        count: count ? count : 11,
                         id: output
                     }
                 }
-            ],
-            sound: {
-                sound_id: "minecraft:item.axe.strip"
-            },
-            tool: [
+            ]
+        }
+        if (type == "chopping") {
+            baseRecipe.sound = { sound_id: "minecraft:item.axe.strip" };
+            baseRecipe.tool = [
                 {
                     type: "farmersdelight:item_ability",
                     action: "axe_strip"
@@ -40,10 +40,31 @@ ServerEvents.recipes((e) => {
                 {
                     tag: "minecraft:axes"
                 }
+            ];
+        } else if (type == "cutting") {
+            baseRecipe.tool = [
+                {
+                    "type": "farmersdelight:item_ability",
+                    "action": "knife_dig"
+                },
+                {
+                    "tag": "c:tools/knife"
+                }
             ]
-        })
+        }
+        e.custom(baseRecipe);
     }
-    cuttingRecipe('minecraft:mangrove_roots', "society:sturdy_root")
-    cuttingRecipe('minecraft:muddy_mangrove_roots', "society:sturdy_root")
-    cuttingRecipe('minecraft:rooted_dirt', "society:sturdy_root")
+    cuttingRecipe("chopping", 'minecraft:mangrove_roots', "society:sturdy_root")
+    cuttingRecipe("chopping", 'minecraft:muddy_mangrove_roots', "society:sturdy_root")
+    cuttingRecipe("chopping", 'minecraft:rooted_dirt', "society:sturdy_root")
+
+    cuttingRecipe("cutting", 'meadow:cheesecake', 'meadow:cheesecake_slice', 4);
+    cuttingRecipe("cutting", 'meadow:cheese_tart', 'meadow:cheese_tart_slice', 4);
+    cuttingRecipe("cutting", 'meadow:sheep_cheese_wheel', 'meadow:sheep_cheese_slice', 4);
+    cuttingRecipe("cutting", 'meadow:grain_cheese_wheel', 'meadow:grain_cheese_slice', 4);
+    cuttingRecipe("cutting", 'meadow:cheese_wheel', 'meadow:cheese_slice', 4);
+    cuttingRecipe("cutting", 'meadow:amethyst_cheese_wheel', 'meadow:amethyst_cheese_slice', 4);
+    cuttingRecipe("cutting", 'meadow:warped_cheese_wheel', 'meadow:warped_cheese_slice', 4);
+    cuttingRecipe("cutting", 'meadow:buffalo_cheese_wheel', 'meadow:buffalo_cheese_slice', 4);
+    cuttingRecipe("cutting", 'meadow:goat_cheese_wheel', 'meadow:goat_cheese_slice', 4);
 });

@@ -94,8 +94,8 @@
       {
         "type": "puffish_skills:command",
         "data": {
-          "unlock_command": "attribute @s society:fish_product_mult base set 1.2",
-          "lock_command": "attribute @s society:fish_product_mult base set 1"
+          "unlock_command": "addprocessor @s fly_fisher",
+          "lock_command": "removeprocessor @s fly_fisher"
         }
       },
       {
@@ -258,8 +258,14 @@
       {
         "type": "puffish_skills:command",
         "data": {
-          "unlock_command": "attribute @s society:fish_product_mult base set 1.5",
-          "lock_command": "attribute @s society:fish_product_mult base set 1"
+          "unlock_command": "addprocessor @s angler",
+          "lock_command": "removeprocessor @s angler"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "removeprocessor @s fly_fisher"
         }
       },
       {
