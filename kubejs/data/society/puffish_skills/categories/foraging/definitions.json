@@ -163,6 +163,13 @@
       {
         "type": "puffish_skills:command",
         "data": {
+          "unlock_command": "addprocessor @s mycologist",
+          "lock_command": "removeprocessor @s mycologist"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
           "unlock_command": "kubejs stages add @s mycologist",
           "lock_command": "kubejs stages remove @s mycologist"
         }
@@ -204,6 +211,13 @@
       }
     },
     "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "addprocessor @s bug_catcher",
+          "lock_command": "removeprocessor @s bug_catcher"
+        }
+      },
       {
         "type": "puffish_skills:command",
         "data": {

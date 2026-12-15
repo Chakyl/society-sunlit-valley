@@ -69,6 +69,13 @@
       {
         "type": "puffish_skills:command",
         "data": {
+          "unlock_command": "addprocessor @s modest_miner",
+          "lock_command": "removeprocessor @s modest_miner"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
           "unlock_command": "attribute @s society:geologist_product_mult base set 1.2",
           "lock_command": "attribute @s society:geologist_product_mult base set 1"
         }
@@ -330,6 +337,19 @@
       }
     },
     "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "addprocessor @s mining_tycoon",
+          "lock_command": "removeprocessor @s mining_tycoon"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "removeprocessor @s modest_miner"
+        }
+      },
       {
         "type": "puffish_skills:command",
         "data": {

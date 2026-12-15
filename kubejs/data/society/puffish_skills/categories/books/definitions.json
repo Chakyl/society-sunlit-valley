@@ -77,6 +77,13 @@
       {
         "type": "puffish_skills:command",
         "data": {
+          "unlock_command": "addprocessor @s brine_and_punishment",
+          "lock_command": "removeprocessor @s brine_and_punishment"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
           "unlock_command": "kubejs stages add @s brine_and_punishment",
           "lock_command": "kubejs stages remove @s brine_and_punishment"
         }
@@ -95,6 +102,13 @@
       }
     },
     "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "addprocessor @s bluegigi_meridian",
+          "lock_command": "removeprocessor @s bluegigi_meridian"
+        }
+      },
       {
         "type": "puffish_skills:command",
         "data": {
@@ -379,6 +393,13 @@
       {
         "type": "puffish_skills:command",
         "data": {
+          "unlock_command": "addprocessor @s phenomenology_of_treasure",
+          "lock_command": "removeprocessor @s phenomenology_of_treasure"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
           "unlock_command": "kubejs stages add @s phenomenology_of_treasure",
           "lock_command": "kubejs stages remove @s phenomenology_of_treasure"
         }
@@ -523,6 +544,13 @@
       }
     },
     "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "addprocessor @s the_metamorphosize",
+          "lock_command": "removeprocessor @s the_metamorphosize"
+        }
+      },
       {
         "type": "puffish_skills:command",
         "data": {

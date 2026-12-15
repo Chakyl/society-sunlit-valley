@@ -10,8 +10,8 @@
   },
   "difficulty": {
     "decay": 1.0,
-    "hp": 100,
-    "missPenalty": 20,
+    "hp": 75,
+    "missPenalty": 5,
     "modifiers": [
       {
         "type": "starcatcher:burn_on_miss",
@@ -20,7 +20,7 @@
         "ramp_time": 10
       }
     ],
-    "speed": 10,
+    "speed": 7,
     "sweetspots": [
       {
         "color_as_int": -15732736,
@@ -34,12 +34,12 @@
       },
       {
         "color_as_int": -15732736,
-        "hitbox_size_in_pixels": 15,
+        "hitbox_size_in_pixels": 22,
         "is_flip": false,
         "moving_rate": 1.0,
-        "reward": 20,
+        "reward": 15,
         "sweetspot_type": "starcatcher:normal",
-        "texture_path": "starcatcher:textures/gui/minigame/spots/thin.png",
+        "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
         "vanishing_rate": 0.0
       }
     ]

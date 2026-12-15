@@ -31,6 +31,20 @@
     },
     {
       "offer": {
+        "id": "society:home_marker"
+      },
+      "request": {
+        "id": "meadow:fire_log",
+        "count": 1
+      },
+      "stage_required": "invited_market",
+      "unlock_description": {
+        "translate": "jei.society_trading.invited_market"
+      },
+      "trade_id": "village_management_home_marker"
+    },
+    {
+      "offer": {
         "id": "furniture:blueprints"
       },
       "request": {
