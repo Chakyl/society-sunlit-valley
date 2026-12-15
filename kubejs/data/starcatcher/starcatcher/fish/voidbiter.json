@@ -1,5 +1,5 @@
 {
-  "base_chance": 5,
+  "base_chance": 0,
   "catch_info": {
     "fish_bucket": {
       "identifier": "starcatcher:starcaught_bucket"
@@ -13,9 +13,6 @@
     "hp": 500,
     "missPenalty": 30,
     "modifiers": [
-      {
-        "type": "starcatcher:teleport"
-      },
       {
         "type": "starcatcher:burn_on_miss",
         "extra_speed": 10,
@@ -163,8 +160,16 @@
   "restrictions": [
     {
       "type": "starcatcher:dimension",
-      "dimension_entry": "the_end",
-      "translation_override": "dimension.minecraft.the_end"
+      "dimension_entry": "overworld",
+      "translation_override": "dimension.minecraft.overworld"
+    },
+    {
+      "type": "starcatcher:biome",
+      "biomes": [
+        "#starcatcher:is_ocean",
+        "#starcatcher:is_beach"
+      ],
+      "blacklist": []
     },
     {
       "type": "starcatcher:elevation_restriction",

@@ -1,5 +1,5 @@
 {
-  "base_chance": 5,
+  "base_chance": 0,
   "catch_info": {
     "fish_bucket": {
       "identifier": "starcatcher:starcaught_lava_bucket"
@@ -10,57 +10,39 @@
   },
   "difficulty": {
     "decay": 1.0,
-    "hp": 100,
+    "hp": 2000,
     "missPenalty": 20,
     "modifiers": [
       {
-        "type": "starcatcher:teleport"
+        "type": "starcatcher:burn_on_miss",
+        "extra_speed": 20,
+        "length": 40,
+        "ramp_time": 10
       }
     ],
     "speed": 10,
-    "sweetspots": [
-      {
-        "color_as_int": -15732736,
-        "hitbox_size_in_pixels": 22,
-        "is_flip": false,
-        "moving_rate": 1.0,
-        "reward": 15,
-        "sweetspot_type": "starcatcher:normal",
-        "texture_path": "starcatcher:textures/gui/minigame/spots/normal.png",
-        "vanishing_rate": 0.0
-      },
-      {
-        "color_as_int": -15732736,
-        "hitbox_size_in_pixels": 15,
-        "is_flip": false,
-        "moving_rate": 1.0,
-        "reward": 20,
-        "sweetspot_type": "starcatcher:normal",
-        "texture_path": "starcatcher:textures/gui/minigame/spots/thin.png",
-        "vanishing_rate": 0.0
-      }
-    ]
+    "sweetspots": []
   },
   "has_guide_entry": true,
-  "rarity": "rare",
+  "rarity": "legendary",
   "restrictions": [
     {
       "type": "starcatcher:dimension",
-      "dimension_entry": "the_end",
-      "translation_override": "dimension.minecraft.the_end"
-    },
-    {
-      "type": "starcatcher:elevation_restriction",
-      "max_y": 2147483647,
-      "min_y": 50,
-      "translation_override": "gui.guide.elevation.surface"
+      "dimension_entry": "society:sunlit_lands",
+      "translation_override": "dimension.society.sunlit_lands"
     },
     {
       "type": "starcatcher:fluid",
       "fluids": [
-        "minecraft:water"
+        "minecraft:lava"
       ],
-      "translation_override": "fluid.starcatcher.water"
+      "translation_override": "fluid.starcatcher.lava"
+    },
+    {
+      "type": "starcatcher:bait",
+      "baits": {
+        "starcatcher:legendary_bait": 50
+      }
     }
   ],
   "size_and_weight": {
@@ -75,7 +57,7 @@
     "buttons": "starcatcher:textures/gui/minigame/buttons.png",
     "handle": "starcatcher:textures/gui/minigame/handle.png",
     "rod": "starcatcher:textures/gui/minigame/rod.png",
-    "tank": "starcatcher:textures/gui/minigame/tanks/surface.png",
+    "tank": "starcatcher:textures/gui/minigame/tanks/lava_overworld.png",
     "treasure": "starcatcher:textures/gui/minigame/treasure.png",
     "wheels": "starcatcher:textures/gui/minigame/wheels.png"
   }

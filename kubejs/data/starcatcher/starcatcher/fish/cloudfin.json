@@ -1,5 +1,5 @@
 {
-  "base_chance": 5,
+  "base_chance": 0,
   "catch_info": {
     "fish_bucket": {
       "identifier": "starcatcher:starcaught_bucket"
@@ -13,9 +13,6 @@
     "hp": 5000,
     "missPenalty": -10,
     "modifiers": [
-      {
-        "type": "starcatcher:teleport"
-      },
       {
         "type": "starcatcher:pull_down"
       },
@@ -79,32 +76,8 @@
   "restrictions": [
     {
       "type": "starcatcher:dimension",
-      "dimension_entry": "the_end",
-      "translation_override": "dimension.minecraft.the_end"
-    },
-    {
-      "type": "starcatcher:dimension",
-      "dimension_entry": "overworld",
-      "translation_override": "dimension.minecraft.overworld"
-    },
-    {
-      "type": "starcatcher:elevation_restriction",
-      "max_y": 2147483647,
-      "min_y": 50,
-      "translation_override": "gui.guide.elevation.surface"
-    },
-    {
-      "type": "starcatcher:elevation_restriction",
-      "max_y": 2147483647,
-      "min_y": 200,
-      "translation_override": "gui.guide.elevation.skies"
-    },
-    {
-      "type": "starcatcher:fluid",
-      "fluids": [
-        "minecraft:water"
-      ],
-      "translation_override": "fluid.starcatcher.water"
+      "dimension_entry": "society:sunlit_lands",
+      "translation_override": "dimension.society.sunlit_lands"
     },
     {
       "type": "starcatcher:fluid",
