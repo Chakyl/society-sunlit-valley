@@ -2,6 +2,17 @@
 	"forage": [
 		{
 			"chance": 1,
+			"hearts_required": 1,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "wildernature:turkey_egg"
+				}
+			]
+		},
+		{
+			"chance": 1,
 			"hearts_required": 4,
 			"quality": true,
 			"item": [

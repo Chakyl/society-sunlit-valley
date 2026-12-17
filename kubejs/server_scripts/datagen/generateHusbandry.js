@@ -358,6 +358,13 @@ let milkable = [];
         animal: "minecraft:chicken",
         forages: [
             {
+                item: "minecraft:egg",
+                countMult: 1,
+                chance: 1,
+                minHearts: 1,
+                hasQuality: true,
+            },
+            {
                 item: "society:large_egg",
                 countMult: 1,
                 chance: 1,
@@ -369,6 +376,13 @@ let milkable = [];
     {
         animal: "untitledduckmod:duck",
         forages: [
+            {
+                item: "untitledduckmod:duck_egg",
+                countMult: 1,
+                chance: 1,
+                minHearts: 1,
+                hasQuality: true,
+            },
             {
                 item: "society:large_duck_egg",
                 countMult: 1,
@@ -382,6 +396,13 @@ let milkable = [];
         animal: "untitledduckmod:goose",
         forages: [
             {
+                item: "untitledduckmod:goose_egg",
+                countMult: 1,
+                chance: 1,
+                minHearts: 1,
+                hasQuality: true,
+            },
+            {
                 item: "society:large_goose_egg",
                 countMult: 1,
                 chance: 1,
@@ -393,6 +414,13 @@ let milkable = [];
     {
         animal: "wildernature:turkey",
         forages: [
+            {
+                item: "wildernature:turkey_egg",
+                countMult: 1,
+                chance: 1,
+                minHearts: 1,
+                hasQuality: true,
+            },
             {
                 item: "society:large_turkey_egg",
                 countMult: 1,
