@@ -208,7 +208,7 @@
         "count": 1
       },
       "numismatics_cost": 64,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },
@@ -230,7 +230,7 @@
         "count": 2
       },
       "numismatics_cost": 32,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },
@@ -366,7 +366,7 @@
         "count": 1
       },
       "numismatics_cost": 64,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },
@@ -472,7 +472,7 @@
         "mid_winter",
         "late_winter"
       ],
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "stage_override": "universal_methods_of_farming",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
@@ -489,7 +489,7 @@
         "count": 1
       },
       "numismatics_cost": 64,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },
@@ -511,7 +511,7 @@
         "count": 1
       },
       "numismatics_cost": 512,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },
@@ -570,7 +570,7 @@
         "count": 1
       },
       "numismatics_cost": 512,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },
@@ -605,7 +605,7 @@
     },
     {
       "offer": {
-        "id": "fruittreemod:banana_sapling",
+        "id": "orchard:banana_sapling",
         "count": 1
       },
       "request": {
@@ -654,7 +654,7 @@
         "mid_spring",
         "late_spring"
       ],
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "stage_override": "universal_methods_of_farming",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
@@ -671,10 +671,6 @@
         "count": 1
       },
       "numismatics_cost": 512,
-      "stage_required": "master_cultivator_unlocked",
-      "unlock_description": {
-        "translate": "jei.society_trading.advanced_crops_unlocked"
-      },
       "seasons_required": [
         "early_autumn",
         "mid_autumn",
@@ -693,7 +689,7 @@
         "count": 4
       },
       "numismatics_cost": 16384,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },
@@ -719,7 +715,7 @@
         "count": 4
       },
       "numismatics_cost": 18432,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },
@@ -745,7 +741,7 @@
         "count": 6
       },
       "numismatics_cost": 27648,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },
@@ -759,7 +755,7 @@
     },
     {
       "offer": {
-        "id": "fruittreemod:dragon_fruit_sapling",
+        "id": "orchard:dragon_fruit_sapling",
         "count": 1
       },
       "request": {
@@ -771,7 +767,7 @@
         "count": 4
       },
       "numismatics_cost": 43008,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },
@@ -797,7 +793,7 @@
         "count": 4
       },
       "numismatics_cost": 81920,
-      "stage_required": "master_cultivator_unlocked",
+      "stage_required": "advanced_crops_unlocked",
       "unlock_description": {
         "translate": "jei.society_trading.advanced_crops_unlocked"
       },

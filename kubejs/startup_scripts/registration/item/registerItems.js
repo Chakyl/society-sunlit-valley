@@ -787,15 +787,4 @@ StartupEvents.registry("item", (e) => {
   e.create("society:redstone_component");
   e.create("society:advanced_redstone_component");
 
-  [
-    "banana",
-    "dragon_fruit",
-    "passion_fruit"
-  ].forEach((fruit) => {
-
-    e.create(`fruittreemod:${fruit}`)
-    e.create(`fruittreemod:${fruit}_sapling`)
-  });
-  e.create(`fruittreemod:apple_sapling`)
-
 });

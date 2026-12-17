@@ -228,8 +228,8 @@ const calculatePrice = (cropDefinition) => {
         if (singleHarvest) value *= 1.1;
         else value *= 1.05;
     }
-    if (yearTwo) value *= 1.1;
-    if (lootOnly) value *= 1.2;
+    if (yearTwo) value *= 1.15;
+    if (lootOnly) value *= 1.25;
     if (customMult) value *= customMult;
     if (brokenBlock) value = Math.floor(value / 9) * 9;
     return Math.round(value);

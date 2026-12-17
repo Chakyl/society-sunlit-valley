@@ -237,25 +237,6 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["572D70993411EA53"]
-			id: "473D0A5E8D57CD4B"
-			rewards: [{
-				id: "7B09ACE2B2FC8F17"
-				item: {
-					count: 1
-					id: "tanukidecor:brown_mushroom_log_stool"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "61B4AD88E3217CF2"
-				item: { count: 1, id: "farmersdelight:rich_soil" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: -2.0d
-		}
-		{
 			dependencies: ["0F176FBF01ABB774"]
 			id: "79C92AEDE15E7E6D"
 			rewards: [{
@@ -455,46 +436,6 @@
 			}]
 			x: 1.0d
 			y: -2.5d
-		}
-		{
-			dependencies: [
-				"51772B6C1CD5DD1E"
-				"473D0A5E8D57CD4B"
-			]
-			id: "0C5EB5F66FB04A29"
-			rewards: [{
-				id: "59AF65650E1BB645"
-				item: {
-					count: 1
-					id: "artisan_machines:cordycep"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "1096A414E32EC541"
-				item: { components: { "ftbquests:missing_item": "society:mushroom_log" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: 7.5d
-			y: -3.0d
-		}
-		{
-			id: "51772B6C1CD5DD1E"
-			rewards: [{
-				id: "03E0A5A2565799B6"
-				item: {
-					count: 1
-					id: "society:mossberry_stew"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "424BBA830B722735"
-				item: { count: 1, id: "society:mossberry" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: -3.0d
 		}
 		{
 			dependencies: ["66E1AC55824DF1D9"]

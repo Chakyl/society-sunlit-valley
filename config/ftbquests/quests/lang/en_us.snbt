@@ -323,6 +323,7 @@
 		""
 		"In general, cooked meals are worth &61.2x-2x the sum of their ingredients&r! Complex dishes (ones with many ingredients) have an additional boost to their value as well."
 	]
+	quest.122BB9885C33C85F.quest_subtitle: "Requires Farming Level 3"
 	quest.122BB9885C33C85F.title: "Getting Cooking"
 	quest.1254F6F99ABB36D5.quest_subtitle: "Craftable Slime Heart"
 	quest.12716A71DB8FB7B8.quest_desc: [
@@ -412,6 +413,7 @@
 		""
 		"Having many run in the background is worth the investment."
 	]
+	quest.166D3A381C5C9A8F.quest_subtitle: "Requires Farming Level 3"
 	quest.17064AEF4212B5FF.quest_desc: [
 		"You've done absolutely everything there is to offer in &6Society: Sunlit Valley&r. Your farm is the envy of all your neighbors for miles."
 		""
@@ -581,7 +583,7 @@
 	quest.2193ACEC05CC5B07.quest_subtitle: "Mass block placement"
 	quest.2193ACEC05CC5B07.title: "Building Wands"
 	quest.21B07E7D0C412FFA.quest_desc: [
-		"Your shoddy &6Bamboo&r isn't the best way to fish. Leveling up your fishing skill will allow you to purchase or obtain other types of rods with their own benefits."
+		"Your shoddy &6Humble Rod&r isn't the best way to fish. Leveling up your fishing skill will allow you to purchase or obtain other types of rods with their own benefits."
 		""
 		"Upgrade your rod as soon as you're able to."
 	]
@@ -673,6 +675,7 @@
 		""
 		"The first one will need to be bought from a &6Market&r, but more can be crafted using &6Raisins&r."
 	]
+	quest.25569C0D687E6FA5.quest_subtitle: "Requires Farming Level 6"
 	quest.25677844C218103A.quest_desc: [
 		"The day after you reach the maximum level in all of your skill trees, you unlock &6Mastery&r."
 		""
@@ -702,9 +705,9 @@
 	]
 	quest.262E7E71CF6AD26A.quest_subtitle: "&6Market after first year"
 	quest.26315E4AC203348C.quest_desc: [
-		"The fish you'll catch depends on a few factors: &aSeason&r, &6Location&r &aWeather&r, &6Time&r, and &6Water type&r."
+		"The fish you'll catch depends on a few factors: &aSeason&r, &6Location&r, &aWeather&r, &6Time&r, and &6Water type&r."
 		""
-		"Each of the four &aseasons&r have their own fish. Each &6location&r (Ocean, River, Lake) has its own set of fish that depends on weather or if its night and day."
+		"Each of the four &aseasons&r have their own fish. Each &6location&r (Ocean, River, Lake, Underground) has its own set of fish that depends on weather or if its night and day."
 		""
 		"Finally, some fish can only be caught in special places like underground. There may also be a way to upgrade your rod to do some lava fishing as well..."
 	]
@@ -766,6 +769,7 @@
 		""
 		"The type of tree tapped will determine how many days it will take to complete as well as the output."
 	]
+	quest.2B3BEC36F6C0F6BE.quest_subtitle: "Requires Foraging Level 3"
 	quest.2B3BEC36F6C0F6BE.title: "Tapping Wood"
 	quest.2B6877708A709B5C.quest_desc: [
 		"Welcome to &l&6Society: Sunlit Valley&r!"
@@ -856,6 +860,12 @@
 	]
 	quest.3211E60DF860BE29.quest_subtitle: "Package Logistics"
 	quest.321F14C492AF6793.quest_subtitle: "Craftable Slime Heart"
+	quest.327A1D1FC0BFA7C5.quest_desc: [
+		"&6Flowers&r are a specialization of foraging. In order to harvest flowers from the world, you'll need a pair of shears."
+		""
+		"&6Flower Beds&r allow you to breed flowers."
+	]
+	quest.327A1D1FC0BFA7C5.quest_subtitle: "WIP"
 	quest.3291A30C1D1B009D.quest_desc: [
 		"The one thing that stands between you and mining wealth is the &6Skull Cavern Teleporter&r."
 		""
@@ -1033,11 +1043,10 @@
 		""
 		"This process is lengthy, but much more profitable per-fruit than preserving."
 	]
+	quest.3C9A245CFCD5D8E8.quest_subtitle: "Requires Farming Level 9"
 	quest.3CF0897E67574877.quest_desc: ["The &6Shepherd&r can get you started with animals on your farm, selling &6Animal Feed&r as well as spawn crates of some basic farm animals."]
 	quest.3D324E99DF28D224.quest_desc: [
 		"Farm animals require love and attention! They can be pet once a day with an added bonus if you feed them by hand."
-		""
-		"Cramped conditions where more than 6 or so animals are walled in or packed together will make them lose happiness."
 		""
 		"Right click a farm animal with an empty hand to see their affection."
 	]
@@ -1134,6 +1143,13 @@
 		""
 		"The maximums of enchantments that are in the skill tree has been lowered!"
 	]
+	quest.4188F14D8C3E55BD.quest_desc: [
+		"There are two main ways to use crops you obtain from your farm, cook them or process them into &6Artisan Goods&r."
+		""
+		"Cooking is the simplest and quickest option, and in most cases the quality of your ingredients will transfer to the finished product. "
+		""
+		"&6Artisan goods&r are significantly more valuable, and can take multiple days to make. In most cases they do not transfer quality to the finished product."
+	]
 	quest.4188F14D8C3E55BD.title: "Crop Processing"
 	quest.41C453E806763C4F.quest_desc: [
 		"The &6Trader&r villager sells machine upgrades for various farm goods. These upgrades add special effects when applied to the machine."
@@ -1150,7 +1166,7 @@
 	]
 	quest.41FD632FA78AFB49.title: "Harnessing Fire"
 	quest.429FEBEC239B975F.quest_desc: [""]
-	quest.429FEBEC239B975F.quest_subtitle: "Welcoming Haruna"
+	quest.429FEBEC239B975F.quest_subtitle: "Requires iniviting Fisher"
 	quest.429FEBEC239B975F.title: "Fishing"
 	quest.42A10CEE57513522.quest_desc: [
 		"Signs can be used to fast travel provided a well made path is between them."
@@ -1425,12 +1441,13 @@
 		"Once crafted, they can be duplicated using a cheaper recipe."
 	]
 	quest.51772B6C1CD5DD1E.quest_desc: [
-		"&6Mossberries&r are the jewels of &6Autumn&r!"
+		"&6Mossberries&r are the jewels of trees!"
 		""
-		"They rarely grow on trees and drop when chopped. "
+		"They rarely grow on trees and drop when chopped, provided you have a high enough foraging skill."
 		""
-		"Unlike other berries, they cannot be farmed like crops. "
+		"Unlike other berries, they cannot be farmed in crop form."
 	]
+	quest.51772B6C1CD5DD1E.quest_subtitle: "Requires Foraging Level 6"
 	quest.51772B6C1CD5DD1E.title: "Autumn Tree Berry"
 	quest.51CCE1E8F9C7560A.quest_subtitle: "Not counted in Completionist Banner"
 	quest.523925A720130B12.quest_desc: [
@@ -1509,6 +1526,7 @@
 		""
 		"They can also be right clicked with a stick to add support for decoration."
 	]
+	quest.54B618CF0AB9DC20.quest_subtitle: "Requires Farming level 3"
 	quest.54B6F31A66A23AD4.quest_desc: [
 		"The blueprinting system used for the Building Shop can also be used to make your own blueprints!"
 		""
@@ -1544,7 +1562,6 @@
 	]
 	quest.55D658B5939D9DEB.title: "Wireless Access"
 	quest.55F17BB945CA5BB2.quest_desc: ["The &6Guild&r will help you on your adventures, selling tools to navigate around the world better."]
-	quest.55FAFBCDEDDA41A5.quest_desc: ["&6Treated Logs&r can be made by right clicking Oak Resin onto any Log in world."]
 	quest.562817C23134A26D.quest_desc: [
 		"The &6Magic Mirror&r teleports you to your spawn point provided it is in range."
 		""
@@ -1656,26 +1673,26 @@
 		""
 		"&oIf you look at the recipe in JEI using the Slime icon, you may find hints on where some types may be hiding.&r"
 	]
+	quest.5C9C7A5A88613109.quest_subtitle: "Requires Husbandry level 4"
 	quest.5C9C7A5A88613109.title: "Slime Stealing"
 	quest.5D6623B36EC39685.quest_subtitle: "Not counted in Completionist Banner"
+	quest.5D932E6F86701136.quest_desc: [
+		"Foraging is the act of gathering materials from the world around you. "
+		""
+		"Most commonly this is &6chopping trees&r, or harvesting &6forage bushes&r you might find scattered throughout the world."
+		""
+		"Foraging is a crucial aspect of progression which ties into all the other skills.  "
+	]
+	quest.5D932E6F86701136.title: "Foraged Goods"
 	quest.5D95CBE19118EAD4.quest_subtitle: "Not counted in Completionist Banner"
 	quest.5DC5934528067300.quest_desc: [
 		"Fish are a fast and valuable way to make money early on while waiting for crops to grow."
 		""
-		"Your first rod will come from the &6Fisher&r, who otherwise sell saquatic and fishing related supplies."
+		"Your first rod will come from the &6Fisher&r, who otherwise sells aquatic and fishing related supplies."
 	]
 	quest.5DC5934528067300.quest_subtitle: "Welcoming Haruna"
 	quest.5E89F151176083E6.quest_desc: ["The &6Extendo-Grip&r uses air to extend your reach for both placing, breaking, and attacking."]
 	quest.5E89F151176083E6.quest_subtitle: "Extending Reach"
-	quest.5ED3EF9577AB5D57.quest_desc: [
-		"There are two main ways to use crops you obtain from your farm, cook them or process them into &6Artisan Goods&r."
-		""
-		"Cooking is the simplest and quickest option, and in most cases the quality of your ingredients will transfer to the finished product. "
-		""
-		"&6Artisan goods&r are significantly more valuable, and can take multiple days to make. In most cases they do not transfer quality to the finished product."
-	]
-	quest.5ED3EF9577AB5D57.quest_subtitle: "How to cook your crops"
-	quest.5ED3EF9577AB5D57.title: "Artisan Goods vs Meals"
 	quest.5FB57C45A25D41F0.quest_desc: [
 		"Sunlit Valley is a more peaceful oriented modpack! This means:"
 		""
@@ -1738,6 +1755,13 @@
 		"- &6#cozycafe:dessert&r"
 	]
 	quest.62129A6009E60E0F.title: "Finding Menu Items"
+	quest.62A037A5804BB95D.quest_desc: [
+		"&6Hardwood&r is a more sturdy and older form of wood."
+		""
+		"It is used in high quantities for several types of farming materials, and is difficult to obtain renewably."
+	]
+	quest.62A037A5804BB95D.quest_subtitle: "Requires Iron+ Axe"
+	quest.62A037A5804BB95D.title: "Sturdy Trees"
 	quest.62CB7BAB9BBB4030.quest_desc: [
 		"During exploration you may have come across a &6Slime Heart&r. These are precious items that can be used to begin Slime Incubating!"
 		""
@@ -1986,8 +2010,8 @@
 	quest.6EBAA004C1A50E98.quest_desc: ["Completeting the Abandoned Farm gives you a &3Petal Apothecary&r. This is your entry point into Botania, a magical automation mod that will help with certain tasks around the farm."]
 	quest.6EBAA004C1A50E98.quest_subtitle: "Reward: Petal Apothecary (Botania)"
 	quest.6EBAA004C1A50E98.title: "Abandoned Farm Completed!"
-	quest.6EEBD017839FF628.quest_desc: [""]
-	quest.6EEBD017839FF628.quest_subtitle: "Welcoming Maria"
+	quest.6EEBD017839FF628.quest_desc: ["Animals work a little differently than you might be used to. They require more time and energy to raise, but can be a very profitable part of your farm."]
+	quest.6EEBD017839FF628.quest_subtitle: "Requires iniviting Shepherd"
 	quest.6EEBD017839FF628.title: "Raising Farm Animals"
 	quest.6F3F87DBBBE86A28.title: "Winter Bundle"
 	quest.6F3FC6227213B886.quest_desc: [
@@ -2004,8 +2028,8 @@
 		""
 		"While they will never be the most profitable part of your farm, building a sanctuary for these creatures will provide you with unique benefits."
 	]
-	quest.6F8709C925DE7237.quest_subtitle: "Butterflies and Moths"
-	quest.6F8709C925DE7237.title: "Catching Longwings"
+	quest.6F8709C925DE7237.quest_subtitle: "Requires Foraging Level 1"
+	quest.6F8709C925DE7237.title: "Catching Longwings \\& Bugs"
 	quest.6FDA9C1E5D681CDA.quest_desc: ["&eElectrum Armor&r increases the speed of the user by a significant amount, making them ideal for long range travel. "]
 	quest.6FDA9C1E5D681CDA.quest_subtitle: "Requires Create or Botania"
 	quest.6FDA9C1E5D681CDA.title: "Electrum Armor"
@@ -2288,9 +2312,11 @@
 	task.03CB0C77931D1C07.title: "Any Sharestone"
 	task.0570B72A57438956.title: "Spawn in"
 	task.06F99A1BA55E885E.title: "Invited the Market villager"
+	task.0715F178AE60E49C.title: "Invite the Shepherd"
 	task.071758A047AA8A61.title: "Understood!"
 	task.072C2039D178F97E.title: "Click to complete!"
 	task.09B79BA0E1E2F6AA.title: "Achieve perfection"
+	task.09BA64B76DFF6517.title: "Any Forage Crop"
 	task.0A12C2A9D0646C09.title: "Pantry complete"
 	task.0A266FA5E2FD2103.title: "Any Diamond tool"
 	task.0AD01E5BA4169E25.title: "Unlock Mining Mastery"
@@ -2320,7 +2346,6 @@
 	task.2313FD2F31AC09D4.title: "Find all Frozen Geode minerals"
 	task.238260076624C9BF.title: "Find a Trial Chamber"
 	task.243D36F88B4D14A6.title: "Guild"
-	task.2535B0A23A9A9D48.title: "Any egg"
 	task.261A61CC96B6691E.title: "Cooking collection complete"
 	task.2712211EC08C9471.title: "Any Electrum tool"
 	task.278FC13CCE8B9572.title: "Enable FTB Chunks Map"
@@ -2330,11 +2355,11 @@
 	task.2B09ED928759E57E.title: "Brews collection complete"
 	task.2B67A83CE639308D.title: "Obtain all wines"
 	task.2C02508B4ADC5EF3.title: "Crop collection completed"
-	task.2E87112873365470.title: "Invited the Shepherd villager"
 	task.2F6745B71CE2EE40.title: "Fish collection completed"
 	task.30CB90A24037FCC0.title: "Collect all artifacts"
 	task.31BD8DCF91D1BE89.title: "Any Small Ship"
 	task.31D755B4F7304289.title: "Abandoned Farm complete"
+	task.32427446D5109D23.title: "Any #society:small_milk"
 	task.3289EF10C786A325.title: "Invited the Banker villager"
 	task.33563F224C8ECB6C.title: "Obtain all Teas and Cofees"
 	task.353FE24F7CEA054C.title: "Any Holographic Rail"
@@ -2351,7 +2376,6 @@
 	task.3E0453D9C60A9B8C.title: "Any Diamond armor"
 	task.3FC3ED0587D07BE7.title: "Any Copycat"
 	task.3FE67ED6D7C3F44B.title: "Unlock Skill Mastery"
-	task.41E4A7710122FD0C.title: "Unknown type: questsadditions:break"
 	task.4239A35022824728.title: "Unknown type: questsadditions:break"
 	task.429E9537297CFBE7.title: "Any cart linker"
 	task.43DD84D56E2DAB2B.title: "Collect all Slimes"
@@ -2394,6 +2418,7 @@
 	task.60760AF29A6A1954.title: "Unlock Adventuring Mastery"
 	task.60BC53B1056204F0.title: "Complete Farm And Charm collection"
 	task.62E5A962C8F9D3E3.title: "Invited the Librarian"
+	task.62F04AB01CEA2E04.title: "Any #c:eggs"
 	task.62FF92E353562969.title: "Visit a Summer Biome"
 	task.6311F3FAC9E5755D.title: "Choice Item"
 	task.635264953BC47F21.title: "Any #starcatcher:bobbers"
@@ -2410,7 +2435,6 @@
 	task.67FE1BE1B3199D1B.title: "Any Upgrade"
 	task.6918CC5C12ED241A.title: "Collect all Butterflies and Moths"
 	task.698D277805B25AE9.title: "Choice Item"
-	task.69F396F4D539C274.title: "Any milk"
 	task.6A27CD5DC00C628C.title: "Mechanical Crafter Crafts"
 	task.6C184749905BE27F.title: "Any Item Pipe"
 	task.6C4037AEDF0532A8.title: "Understood!"
@@ -2434,6 +2458,7 @@
 	task.758CB1E07F9ABB8B.title: "Invited the Shepherd"
 	task.765B171872302421.title: "Complete all Candlelight Dishes"
 	task.77941199A5AAA562.title: "Invited the Carpenter villager"
+	task.78153D53B7B6BE8A.title: "Any Crop"
 	task.787836F003705C9D.title: "Understood'"
 	task.7972CE0709D02D49.title: "Any Wood tool"
 	task.7A14BED1889FDFC6.title: "Any Preserve"

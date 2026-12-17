@@ -71,7 +71,7 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["195AA8CAAF252F1E"]
+			dependencies: ["1CEABBD06473F6C8"]
 			id: "54B618CF0AB9DC20"
 			rewards: [{
 				id: "05D8DB298A7C0CAD"
@@ -86,8 +86,8 @@
 				item: { count: 1, id: "sunrisegardening:iron_sprinkler" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 0.0d
+			x: 8.5d
+			y: 1.0d
 		}
 		{
 			icon: {
@@ -158,85 +158,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1CEABBD06473F6C8"]
-			id: "2B3BEC36F6C0F6BE"
-			rewards: [{
-				id: "57966AF49AC4F71A"
-				item: {
-					count: 1
-					id: "artisan_machines:tapper"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "3262007CD5BF67DB"
-				item: { count: 1, id: "artisan_machines:tapper" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["230E02067CBC21CF"]
-			hide_until_deps_complete: true
-			id: "057A1891E5864EBF"
-			rewards: [{
-				id: "583CFC509D133F3C"
-				item: {
-					count: 1
-					id: "artisan_machines:seed_maker"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "59178A269F43D99D"
-				item: { count: 1, id: "artisan_machines:seed_maker" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["2B3BEC36F6C0F6BE"]
-			hide_until_deps_complete: true
-			id: "230E02067CBC21CF"
-			rewards: [{
-				id: "5D513DA30D642A58"
-				item: {
-					count: 1
-					id: "numismatics:cog"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "5B9B4D6F2511B274"
-				item: { count: 1, id: "society:pine_tar" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["2B3BEC36F6C0F6BE"]
-			hide_until_deps_visible: true
-			id: "7B2EB2B56F155E49"
-			rewards: [{
-				id: "1FB60E6724AEDA99"
-				item: {
-					count: 1
-					id: "numismatics:cog"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "67281BAB0DA7E1A1"
-				item: { count: 1, id: "society:oak_resin" }
-				type: "item"
-			}]
-			x: 10.5d
-			y: 1.5d
-		}
-		{
 			dependencies: ["5B6FD08D6063D6AA"]
 			hide_until_deps_complete: true
 			icon: {
@@ -291,27 +212,6 @@
 			}]
 			x: 10.5d
 			y: -1.5d
-		}
-		{
-			dependencies: ["7B2EB2B56F155E49"]
-			hide_until_deps_complete: true
-			id: "55FAFBCDEDDA41A5"
-			rewards: [{
-				count: 4
-				id: "3349CB2354B1F004"
-				item: {
-					count: 1
-					id: "society:treated_log"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "278E85BC7DAFE5A4"
-				item: { count: 1, id: "society:treated_log" }
-				type: "item"
-			}]
-			x: 10.5d
-			y: 3.0d
 		}
 		{
 			dependencies: ["6ADD884F3FFE5D42"]
@@ -381,7 +281,7 @@
 				item: { count: 1, id: "dew_drop_watering_cans:iron_watering_can" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 5.5d
 			y: 0.0d
 		}
 		{
@@ -411,7 +311,7 @@
 					type: "item"
 				}
 			]
-			x: 13.5d
+			x: 12.0d
 			y: 1.0d
 		}
 		{
@@ -433,7 +333,7 @@
 					type: "item"
 				}
 			]
-			x: 13.5d
+			x: 12.0d
 			y: 2.5d
 		}
 		{
@@ -462,7 +362,7 @@
 				item: { components: { "ae2:stored_energy": 1600000.0d }, count: 1, id: "ae2:wireless_crafting_terminal" }
 				type: "item"
 			}]
-			x: 15.0d
+			x: 13.0d
 			y: 2.0d
 		}
 		{
@@ -581,7 +481,7 @@
 					type: "gamestage"
 				}
 			]
-			x: 12.5d
+			x: 12.0d
 			y: -0.5d
 		}
 		{
@@ -685,8 +585,8 @@
 					type: "gamestage"
 				}
 			]
-			x: 12.5d
-			y: -2.5d
+			x: 12.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["195AA8CAAF252F1E"]

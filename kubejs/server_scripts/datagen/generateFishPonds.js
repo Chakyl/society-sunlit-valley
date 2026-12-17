@@ -3052,7 +3052,7 @@
 //                 {
 //                     population: 5,
 //                     requestedItems: [
-//                         { item: "fruittreemod:bananaitem", count: 32 },
+//                         { item: "orchard:bananaitem", count: 32 },
 //                         { item: "society:espresso", count: 4 },
 //                         { item: "unusualfishmod:cooked_unusual_fillet", count: 32 },
 //                     ],
