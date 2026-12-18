@@ -109,6 +109,11 @@
         "id": "numismatics:sun",
         "count": 2
       },
+      
+      "stage_required": "husbandry_lvl_4",
+      "unlock_description": {
+        "translate": "jei.society_trading.husbandry_lvl_4"
+      },
       "numismatics_cost": 8192,
       "trade_id": "slime_vac_for_sun"
     },
@@ -120,6 +125,10 @@
       "request": {
         "id": "numismatics:crown",
         "count": 6
+      },
+      "stage_required": "husbandry_lvl_4",
+      "unlock_description": {
+        "translate": "jei.society_trading.husbandry_lvl_4"
       },
       "numismatics_cost": 3072,
       "trade_id": "shepherd_magic_shears_for_crown"

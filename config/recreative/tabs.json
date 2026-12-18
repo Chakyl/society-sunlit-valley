@@ -69,7 +69,6 @@
       "autowork:autowork_tab",
       "splendid_slimes:tab",
       "bugsnatch:tab",
-      "culturaldelights:culturaldelights_tab",
       "species:species_trinkets",
       "simplemagnets:simplemagnets",
       "selling_bin:selling_bin",
@@ -101,6 +100,7 @@
     "add_items": [],
     "order": [
       "society:farming",
+      "society:foraging",
       "society:fishing",
       "society:dishes",
       "minecraft:food_and_drinks",
@@ -163,7 +163,6 @@
       "minecraft:functional_blocks",
       "minecraft:tools_and_utilities",
       "autowork:autowork_tab",
-      "culturaldelights:culturaldelights_tab",
       "simplemagnets:simplemagnets",
       "selling_bin:selling_bin",
       "bots_lib:dewdrop_tab",
@@ -194,8 +193,7 @@
       "bugsnatch:tab",
       "onlyhammersandexcavators:onlyhammersandexcavators",
       "species:species",
-      "species:species_trinkets",
-      "ether_aquatic:tab"
+      "species:species_trinkets"
     ]
   },
   {
@@ -220,7 +218,11 @@
     "icon": "veggiesdelight:stuffed_bellpeppers_block",
     "remove_items": [],
     "add_items": [
+      "farmersdelight:cutting_board",
+      "farmersdelight:stove",
       "farmersdelight:cooking_pot",
+      "farmersdelight:skillet",
+      "culturaldelights:oven",
       "herbalbrews:tea_kettle",
       "herbalbrews:copper_tea_kettle",
       "#society:dish"
@@ -318,13 +320,13 @@
       "starcatcher:sandtail",
       "starcatcher:sporefish",
       "starcatcher:wintery_pike",
-      "culturaldelights:squid", 
-      "starcatcher:pale_carp", 
+      "culturaldelights:squid",
+      "starcatcher:pale_carp",
       "starcatcher:driftfin",
-      "starcatcher:coggill", 
-      "starcatcher:valve", 
-      "starcatcher:mechanical_brass_snail", 
-      "starcatcher:mechanical_snail", 
+      "starcatcher:coggill",
+      "starcatcher:valve",
+      "starcatcher:mechanical_brass_snail",
+      "starcatcher:mechanical_snail",
       "starcatcher:pipehead",
       "unusualfishmod:raw_aero_mono",
       "unusualfishmod:raw_duality_damselfish",
@@ -388,6 +390,25 @@
       "#society:dried_product",
       "#society:pickle",
       "#society:keg_product"
+    ],
+    "order": []
+  },
+  {
+    "action": "custom_tab",
+    "tab": [
+      "society:foraging"
+    ],
+    "name": "Foraging",
+    "icon": "society:crabapple",
+    "remove_items": [],
+    "add_items": [
+      "#society:raw_logs",
+      "#minecraft:saplings",
+      "#society:forage_crop",
+      "longwings:catching_net",
+      "longwings:butterfly",
+      "longwings:moth",
+      "bugsnatch:bug"
     ],
     "order": []
   },

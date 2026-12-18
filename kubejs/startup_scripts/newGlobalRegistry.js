@@ -122,7 +122,6 @@ global.MUSHROOMS = [
 ]
 global.MISC_FOOD = [
     { item: "minecraft:sugar", value: 4 },
-    { item: "society:oil", value: 64 }
 ]
 global.EGGS = [
     // Eggs

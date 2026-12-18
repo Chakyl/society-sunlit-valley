@@ -41,9 +41,9 @@ const rawLogs = [
     "cluttered:red_mushroom_log",
     "minecraft:warped_stem",
     "minecraft:crimson_stem",
-    'nomansland:pine_log', 
-    'nomansland:maple_log', 
-    'nomansland:walnut_log', 
+    'nomansland:pine_log',
+    'nomansland:maple_log',
+    'nomansland:walnut_log',
     'nomansland:willow_log'
 ];
 ServerEvents.tags('item', (e) => {
@@ -112,9 +112,14 @@ ServerEvents.tags('item', (e) => {
         e.add("society:keg_product", ingredient)
     });
     e.add('species:fossil_stand', 'species:fossil_stand');
-    e.add('c:seeds', 'etcetera:cotton_seeds')
-    e.remove('c:seeds', 'vintagedelight:peanut');
-    e.remove('c:seeds', 'vintagedelight:magic_peanut')
+    e.add('c:seeds', 'etcetera:cotton_seeds');
+    // So many seed tags
+    ['minecraft:carrot', 'minecraft:potato', 'vintagedelight:peanut', 'vintagedelight:magic_peanut', 'farmersdelight:onion', 'veggiesdelight:sweet_potato', 'culturaldelights:avocado_pit'].forEach((seed) => {
+        e.remove('quark:seed_pouch_holdable', seed);
+        e.remove('c:seeds', seed);
+        e.remove('minecraft:villager_plantable_seeds', seed);
+        e.remove('tconstruct:seeds', seed);
+    });
 })
 
 ServerEvents.tags('block', (e) => {
@@ -174,7 +179,7 @@ ServerEvents.tags('block', (e) => {
     rawLogs.forEach((log) => {
         e.add("society:raw_logs", log);
     });
-    
+
     // [
     // ].forEach((gate) => {
     //     e.add("minecraft:fences", gate);
