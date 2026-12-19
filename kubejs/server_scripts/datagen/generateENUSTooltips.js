@@ -228,6 +228,8 @@ const miscTooltips = [
     { item: "society:rain_totem", tooltips: ["Right click to summon drops of water that fall from the sky (rain)"] },
     { item: "society:dry_totem", tooltips: ["Right click to summon clear skies by sucking up all the rain"] },
     { item: "society:thunder_totem", tooltips: ["Right click to summon a thunderstorm from its anger"] },
+    { item: "husbandry:coop_manager", tooltips: ["Gives a coop animals like Chickens and Rabbits a place to live.", "Increasing the maximum affection of assigned animals to 10." ] },
+    { item: "husbandry:barn_manager", tooltips: ["Gives a barn animals like Cows and Sheep a place to live.", "Increasing the maximum affection of assigned animals to 10."  ] },
 ];
 
 generateStandardTooltips(miscTooltips)

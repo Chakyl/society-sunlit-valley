@@ -37,8 +37,44 @@
         "id": "numismatics:sun",
         "count": 1
       },
+      "stage_required": "husbandry_lvl_1",
+      "unlock_description": {
+        "translate": "jei.society_trading.husbandry_lvl_1"
+      },
       "numismatics_cost": 4096,
       "trade_id": "shepherd_feeding_trough_for_bevel"
+    },
+    {
+      "offer": {
+        "id": "husbandry:barn_manager",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 3
+      },
+      "stage_required": "husbandry_lvl_2",
+      "unlock_description": {
+        "translate": "jei.society_trading.husbandry_lvl_2"
+      },
+      "numismatics_cost": 12288,
+      "trade_id": "shepherd_barn_manager"
+    },
+    {
+      "offer": {
+        "id": "husbandry:coop_manager",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "stage_required": "husbandry_lvl_2",
+      "unlock_description": {
+        "translate": "jei.society_trading.husbandry_lvl_2"
+      },
+      "numismatics_cost": 8192,
+      "trade_id": "shepherd_coop_manager"
     },
     {
       "offer": {
@@ -109,7 +145,6 @@
         "id": "numismatics:sun",
         "count": 2
       },
-      
       "stage_required": "husbandry_lvl_4",
       "unlock_description": {
         "translate": "jei.society_trading.husbandry_lvl_4"

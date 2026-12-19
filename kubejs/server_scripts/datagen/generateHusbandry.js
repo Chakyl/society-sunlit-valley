@@ -28,16 +28,18 @@ const cowMilk = { sm: "society:milk", lg: "society:large_milk" };
 
 const sheepMilk = { sm: "society:sheep_milk", lg: "society:large_sheep_milk" };
 let types = [];
+let coop = [];
+let barn = [];
 let milkable = [];
 [
-    { animal: "minecraft:cow", milk: { cooldown: 1, milk: cowMilk } },
-    { animal: "apple_cows:apple_cow", milk: { cooldown: 1, milk: cowMilk } },
-    { animal: "apple_cows:golden_apple_cow", milk: { cooldown: 2, milk: { sm: "society:amethyst_milk", lg: "society:large_amethyst_milk" } } },
-    { animal: "apple_cows:enchanted_golden_apple_cow", milk: { cooldown: 1, milk: { sm: "society:amethyst_milk", lg: "society:large_amethyst_milk" } } },
+    { type: "barn", animal: "minecraft:cow", milk: { cooldown: 1, milk: cowMilk } },
+    { type: "barn", animal: "apple_cows:apple_cow", milk: { cooldown: 1, milk: cowMilk } },
+    { type: "barn", animal: "apple_cows:golden_apple_cow", milk: { cooldown: 2, milk: { sm: "society:amethyst_milk", lg: "society:large_amethyst_milk" } } },
+    { type: "barn", animal: "apple_cows:enchanted_golden_apple_cow", milk: { cooldown: 1, milk: { sm: "society:amethyst_milk", lg: "society:large_amethyst_milk" } } },
     // TODO: Warped
-    { animal: "meadow:wooly_cow", milk: { cooldown: 1, milk: cowMilk } },
-    { animal: "minecraft:pig", forages: truffleForage },
-    { animal: "snowpig:snow_pig", forages: truffleForage },
+    { type: "barn",animal: "meadow:wooly_cow", milk: { cooldown: 1, milk: cowMilk } },
+    { type: "barn",animal: "minecraft:pig", forages: truffleForage },
+    { type: "barn",animal: "snowpig:snow_pig", forages: truffleForage },
     {
         animal: "minecraft:mooshroom",
         milk: { cooldown: 1, milk: cowMilk },
@@ -68,9 +70,10 @@ let milkable = [];
         ],
     },
 
-    { animal: "minecraft:sheep", forages: fineWoolForage, milk: { cooldown: 2, milk: sheepMilk } },
-    { animal: "meadow:minisheep", forages: fineWoolForage, milk: { cooldown: 2, milk: sheepMilk } },
+    { type: "barn",animal: "minecraft:sheep", forages: fineWoolForage, milk: { cooldown: 2, milk: sheepMilk } },
+    { type: "barn",animal: "meadow:minisheep", forages: fineWoolForage, milk: { cooldown: 2, milk: sheepMilk } },
     {
+        type: "barn",
         animal: "snuffles:snuffle",
         forages: [
             {
@@ -89,6 +92,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "wildernature:minisheep",
         forages: [
             {
@@ -107,6 +111,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "minecraft:rabbit",
         forages: [
             {
@@ -134,6 +139,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "buzzier_bees:moobloom",
         milk: { cooldown: 2, milk: { sm: "society:amethyst_milk", lg: "society:large_amethyst_milk" } },
         // forages: [
@@ -146,6 +152,7 @@ let milkable = [];
         // ],
     },
     {
+        type: "barn",
         animal: "minecraft:sniffer",
         forages: [
             // {
@@ -164,6 +171,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "species:goober",
         forages: [
             {
@@ -176,6 +184,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "species:cruncher",
         forages: [
             {
@@ -207,6 +216,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "minecraft:panda",
         forages: [
             {
@@ -225,6 +235,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "crittersandcompanions:red_panda",
         forages: [
             {
@@ -242,6 +253,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "wildernature:squirrel",
         forages: [
             {
@@ -273,6 +285,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "wildernature:deer",
         forages: [
             {
@@ -290,6 +303,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "wildernature:raccoon",
         forages: [
             {
@@ -309,6 +323,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "minecraft:frog",
         forages: [
             {
@@ -337,6 +352,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "atmospheric:cochineal",
         forages: [
             {
@@ -355,6 +371,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "minecraft:chicken",
         forages: [
             {
@@ -374,6 +391,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "untitledduckmod:duck",
         forages: [
             {
@@ -393,6 +411,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "untitledduckmod:goose",
         forages: [
             {
@@ -412,6 +431,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "wildernature:turkey",
         forages: [
             {
@@ -438,6 +458,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "species:wraptor",
         forages: [
             {
@@ -449,31 +470,34 @@ let milkable = [];
             },
         ],
     },
+    // {
+    //     type: "coop",
+    //     animal: "wildernature:flamingo",
+    //     forages: [
+    //         {
+    //             item: "society:flamingo_egg",
+    //             countMult: 1,
+    //             chance: 1,
+    //             minHearts: 4,
+    //             hasQuality: true,
+    //         },
+    //     ],
+    // },
+    // {
+    //     type: "coop",
+    //     animal: "wildernature:penguin",
+    //     forages: [
+    //         {
+    //             item: "society:penguin_egg",
+    //             countMult: 1,
+    //             chance: 1,
+    //             minHearts: 2,
+    //             hasQuality: true,
+    //         },
+    //     ],
+    // },
     {
-        animal: "wildernature:flamingo",
-        forages: [
-            {
-                item: "society:flamingo_egg",
-                countMult: 1,
-                chance: 1,
-                minHearts: 4,
-                hasQuality: true,
-            },
-        ],
-    },
-    {
-        animal: "wildernature:penguin",
-        forages: [
-            {
-                item: "society:penguin_egg",
-                countMult: 1,
-                chance: 1,
-                minHearts: 2,
-                hasQuality: true,
-            },
-        ],
-    },
-    {
+        type: "barn",
         animal: "windswept:frostbiter",
         milk: {
             cooldown: 1,
@@ -496,6 +520,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "minecraft:bat",
         forages: [
             {
@@ -526,6 +551,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "crittersandcompanions:shima_enaga",
         forages: [
             {
@@ -552,6 +578,7 @@ let milkable = [];
         ],
     },
     {
+        type: "coop",
         animal: "minecraft:armadillo",
         forages: [
             {
@@ -575,6 +602,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "nomansland:tortoise",
         forages: [
             {
@@ -600,6 +628,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "minecraft:turtle",
         forages: [
             {
@@ -625,6 +654,7 @@ let milkable = [];
         ],
     },
     {
+        type: "barn",
         animal: "minecraft:goat",
         milk: {
             cooldown: 1,
@@ -632,6 +662,7 @@ let milkable = [];
         }
     },
     {
+        type: "barn",
         animal: "meadow:water_buffalo",
         milk: {
             cooldown: 1,
@@ -639,6 +670,7 @@ let milkable = [];
         }
     },
     {
+        type: "barn",
         animal: "wildernature:bison",
         milk: {
             cooldown: 1,
@@ -646,6 +678,7 @@ let milkable = [];
         },
     },
     {
+        type: "barn",
         animal: "species:mammutilation",
         milk: {
             cooldown: 2,
@@ -686,12 +719,16 @@ let milkable = [];
             data.forage.push(indiForage)
         })
     }
+    if (entry.type == "barn") barn.push(entry.animal);
+    if (entry.type == "coop") coop.push(entry.animal);
     types.push(entry.animal);
     JsonIO.write(`kubejs/data/${entry.animal.split(":")[0]}/husbandry/definitions/${entry.animal.split(":")[1]}.json`, data);
 });
 
 JsonIO.write(`kubejs/data/husbandry/tags/entity_type/husbandry_animal/milkable.json`, { values: milkable });
 JsonIO.write(`kubejs/data/husbandry/tags/entity_type/husbandry_animal.json`, { values: types });
+JsonIO.write(`kubejs/data/husbandry/tags/entity_type/husbandry_animal/barn_animal.json`, { values: barn });
+JsonIO.write(`kubejs/data/husbandry/tags/entity_type/husbandry_animal/coop_animal.json`, { values: coop });
 // global.petGifts = [
 //   { animal: "buzzier_bees:grizzly_bear", gifts: ["society:beemonican_seal"] },
 //   {

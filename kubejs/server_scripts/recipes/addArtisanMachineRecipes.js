@@ -1,11 +1,16 @@
 console.info("[SOCIETY] addToolRecipes.js loaded");
-const preserveQualityUpgrade = [
+const preserveQualityModifier = [
     {
-        type: "artisan_machines:preserve_quality",
-        excluded_inputs: [],
-        excluded_outputs: []
+      "type": "artisan_machines:quality",
+      "source": "lowest",
+      "mode": "raise",
+      "level": 0,
+      "modifier": 0,
+      "modifier_chance": 1,
+      "min": 0,
+      "max": 3
     }
-];
+  ];
 let basicArtisanMachineRecipe = (e, type, input, output, hours) => {
     let inputs = []
     for (let index = 0; index < input.count; index++) {
@@ -117,7 +122,7 @@ let fishSmokerRecipe = (e, input, output) => {
         type: "artisan_machines:fish_smoker",
         rank: 0,
         required_upgrades: [],
-        upgrades: preserveQualityUpgrade,
+        modifiers: preserveQualityModifier,
         chanced_results: [
             {
                 chance: 1.0,
@@ -160,7 +165,7 @@ let mayoMachineRecipe = (e, input, output) => {
         type: "artisan_machines:mayonnaise_machine",
         rank: 0,
         required_upgrades: [],
-        upgrades: preserveQualityUpgrade,
+        modifiers: preserveQualityModifier,
         chanced_results: [
             {
                 chance: 1.0,
@@ -180,7 +185,7 @@ let cheesePressRecipe = (e, input, output) => {
         type: 'artisan_machines:cheese_press',
         rank: 0,
         required_upgrades: [],
-        upgrades: preserveQualityUpgrade,
+        modifiers: preserveQualityModifier,
         chanced_results: [
             {
                 chance: 1.0,
@@ -481,7 +486,7 @@ ServerEvents.recipes((e) => {
             type: "artisan_machines:oil_maker",
             rank: 0,
             required_upgrades: [],
-            upgrades: preserveQualityUpgrade,
+            modifiers: preserveQualityModifier,
             chanced_results: outputs,
             ingredients: [{ item: recipe.input }],
             processing_hours: 24
@@ -528,7 +533,7 @@ ServerEvents.recipes((e) => {
             type: "artisan_machines:espresso_machine",
             rank: 0,
             required_upgrades: [],
-            upgrades: preserveQualityUpgrade,
+            modifiers: preserveQualityModifier,
             chanced_results: outputs,
             ingredients: inputs,
             processing_hours: 4
