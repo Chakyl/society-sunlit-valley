@@ -1,7 +1,11 @@
 {
   "shop_id": "banker",
-  "name": { "translate": "shop.society_trading.banker" },
-  "texture": "dialog:textures/portraits/banker",
+  "name": {
+    "translate": "shop.society_trading.banker"
+  },
+  "appearance": {
+    "texture": "dialog:textures/portraits/banker"
+  },
   "jei_catalyst": {
     "id": "society:villager",
     "components": {
@@ -62,7 +66,7 @@
     },
     {
       "offer": {
-        "id": "numismatics_utils:portable_bank_terminal",
+        "id": "numismaticsutils:portable_bank_terminal",
         "count": 1
       },
       "request": {
@@ -74,7 +78,7 @@
     },
     {
       "offer": {
-        "id": "numismatics_utils:bank_meter",
+        "id": "numismaticsutils:bank_meter",
         "count": 1
       },
       "request": {
@@ -86,7 +90,7 @@
     },
     {
       "offer": {
-        "id": "society:shipping_bin_monitor",
+        "id": "society:placeholder",
         "count": 1
       },
       "request": {
@@ -210,7 +214,7 @@
     },
     {
       "offer": {
-        "id": "society:coin_leaderboard",
+        "id": "society:placeholder",
         "count": 1
       },
       "request": {

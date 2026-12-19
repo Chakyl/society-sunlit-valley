@@ -1,0 +1,48 @@
+{
+	"forage": [
+		{
+			"chance": 0.4,
+			"hearts_required": 1,
+			"quality": null,
+			"item": [
+				{
+					"count": 1,
+					"id": "society:scavenged_food_bag"
+				}
+			]
+		},
+		{
+			"chance": 0.25,
+			"hearts_required": 5,
+			"quality": null,
+			"item": [
+				{
+					"count": 4,
+					"id": "etcetera:raw_bismuth"
+				}
+			]
+		},
+		{
+			"chance": 0.04,
+			"hearts_required": 7,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "quark:dragon_scale"
+				}
+			]
+		},
+		{
+			"chance": 0.15,
+			"hearts_required": 8,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "species:cruncher_egg"
+				}
+			]
+		}
+	]
+}

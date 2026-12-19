@@ -101,7 +101,7 @@
 	"Glass Item Frame" = true
 	"Gold Bars" = true
 	Grate = true
-	Hedges = false
+	Hedges = true
 	"Hollow Logs" = true
 	"Industrial Palette" = true
 	"Japanese Palette" = true
@@ -306,6 +306,8 @@
 		"Enable Lava Interaction" = false
 		"Allow Opening Shulker Boxes" = true
 		"Allow Rotating Bundles" = true
+		#Set this to true to use left clicks instead of right clicks for all Expanded Item Interactions. Some JEI hints may be incorrect if this is enabled
+		"Invert Clicks" = false
 
 	[management.hotbar_changer]
 		"Animation Time" = 7.0
@@ -766,10 +768,10 @@
 	"Azalea Wood" = true
 	"Big Stone Clusters" = true
 	#(Trumpet Trees)
-	"Blossom Trees" = true
+	"Blossom Trees" = false
 	"Cherry Grove Water Petals" = true
 	"Chorus Vegetation" = true
-	Corundum = true
+	Corundum = false
 	"Fairy Rings" = true
 	"Fallen Logs" = true
 	"Glimmering Weald" = true
@@ -802,6 +804,8 @@
 		#This is done to prevent content overlap.
 		#You can turn this on to force the feature to be loaded even if the above mods are also loaded.
 		"Ignore Anti Overlap" = false
+		#If true, the oak log in the vanilla azalea tree ConfiguredFeature will be replaced with Quark's azalea log. Disabling this makes Azalea unobtainable
+		"Replace Azalea Tree Log" = true
 
 	[world.big_stone_clusters]
 		#Blocks that stone clusters can replace. If you want to make it so it only replaces in one dimension,
@@ -2009,3 +2013,5 @@
 		"Destroy Lost Items" = false
 		#Set this to false to only allow the owner of a totem to collect its items rather than any player
 		"Allow Anyone To Collect" = true
+		#Set this to true to make the totem drop everything when punched once
+		"Drop All Items On Hit" = false

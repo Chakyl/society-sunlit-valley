@@ -1,7 +1,9 @@
 {
   "entityBackFaceCulling": true,
-  "itemBackFaceCulling": true,
+  "itemBackFaceCulling": false,
   "reduceTerrainParticles": true,
   "skipEntityTangentCompute": false,
-  "fastBreakingTexture": true
+  "fastBreakingTexture": true,
+  "disableSoundDistanceCull": false,
+  "miscOptimizations": true
 }

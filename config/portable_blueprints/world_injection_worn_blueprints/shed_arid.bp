@@ -460,9 +460,9 @@
   },
   "BlocksNBT": {
     "2": {
-      "x\u003d8,y\u003d2,z\u003d2": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-224,y:-38,z:-30}",
-      "x\u003d8,y\u003d2,z\u003d16": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-224,y:-38,z:-16}",
-      "x\u003d4,y\u003d2,z\u003d2": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-228,y:-38,z:-30}"
+      "x\u003d8,y\u003d2,z\u003d2": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d8,y\u003d2,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d2,z\u003d2": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     }
   }
 }

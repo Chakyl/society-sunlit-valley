@@ -1,7 +1,11 @@
 {
   "shop_id": "trader",
-  "name": { "translate": "shop.society_trading.trader" },
-  "texture": "dialog:textures/portraits/trader",
+  "name": {
+    "translate": "shop.society_trading.trader"
+  },
+  "appearance": {
+    "texture": "dialog:textures/portraits/trader"
+  },
   "stage_required": "invited_trader",
   "jei_catalyst": {
     "id": "society:villager",
@@ -24,11 +28,11 @@
     },
     {
       "offer": {
-        "id": "pamhc2trees:cinnamon_sapling",
+        "id": "orchard:cinnamon_sapling",
         "count": 1
       },
       "request": {
-        "id": "snowyspirit:ginger_crate",
+        "id": "windswept:ginger_root_crate",
         "count": 16
       },
       "trade_id": "minecraft:trader_cinnamon_sapling_for_ginger_crate"
@@ -194,18 +198,18 @@
     },
     {
       "offer": {
-        "id": "society:ancient_cog",
+        "id": "artisan_machines:ancient_cog",
         "count": 1
       },
       "request": {
-        "id": "pamhc2trees:plumitem",
+        "id": "orchard:plum",
         "count": 16
       },
       "trade_id": "minecraft:trader_ancient_cog_for_plumitem"
     },
     {
       "offer": {
-        "id": "society:stone_hand",
+        "id": "artisan_machines:stone_hand",
         "count": 1
       },
       "request": {
@@ -216,7 +220,7 @@
     },
     {
       "offer": {
-        "id": "society:enkephalin",
+        "id": "artisan_machines:enkephalin",
         "count": 1
       },
       "request": {
@@ -227,7 +231,7 @@
     },
     {
       "offer": {
-        "id": "society:cordycep",
+        "id": "artisan_machines:cordycep",
         "count": 1
       },
       "request": {
@@ -238,7 +242,7 @@
     },
     {
       "offer": {
-        "id": "society:tiny_gnome",
+        "id": "artisan_machines:tiny_gnome",
         "count": 1
       },
       "request": {
@@ -249,7 +253,7 @@
     },
     {
       "offer": {
-        "id": "society:black_opal",
+        "id": "artisan_machines:black_opal",
         "count": 1
       },
       "request": {
@@ -271,7 +275,7 @@
     },
     {
       "offer": {
-        "id": "society:infinity_worm",
+        "id": "artisan_machines:infinity_worm",
         "count": 1
       },
       "request": {
@@ -282,7 +286,7 @@
     },
     {
       "offer": {
-        "id": "society:pink_matter",
+        "id": "artisan_machines:pink_matter",
         "count": 1
       },
       "request": {
@@ -293,7 +297,7 @@
     },
     {
       "offer": {
-        "id": "society:ancient_roe",
+        "id": "artisan_machines:ancient_roe",
         "count": 1
       },
       "request": {
@@ -304,7 +308,7 @@
     },
     {
       "offer": {
-        "id": "society:gray_anatomy",
+        "id": "artisan_machines:gray_anatomy",
         "count": 1
       },
       "request": {
@@ -315,7 +319,7 @@
     },
     {
       "offer": {
-        "id": "society:sea_biscut",
+        "id": "plentifulponds:sea_biscut",
         "count": 1
       },
       "request": {
@@ -330,7 +334,7 @@
     },
     {
       "offer": {
-        "id": "society:broken_clock",
+        "id": "artisan_machines:broken_clock",
         "count": 1
       },
       "request": {
@@ -345,7 +349,7 @@
     },
     {
       "offer": {
-        "id": "society:inserter",
+        "id": "artisan_machines:inserter",
         "count": 1
       },
       "request": {
@@ -360,7 +364,7 @@
     },
     {
       "offer": {
-        "id": "society:recycled_core",
+        "id": "artisan_machines:recycled_core",
         "count": 1
       },
       "request": {
@@ -372,7 +376,9 @@
         "count": 1
       },
       "stage_required": "mining_mastery",
-      "unlock_description": "jei.society_trading.mining_mastery_unlocked",
+      "unlock_description": {
+        "translate": "jei.society_trading.mining_mastery_unlocked"
+      },
       "trade_id": "minecraft:trader_recycled_core_for_ruby_and_prismatic_shard"
     },
     {
@@ -385,7 +391,9 @@
         "count": 8
       },
       "stage_required": "trader_clothing",
-      "unlock_description": "jei.society_trading.trader_clothing",
+      "unlock_description": {
+        "translate": "jei.society_trading.trader_clothing"
+      },
       "trade_id": "trader_monocle_for_aged_goat_cheese_block"
     },
     {
@@ -398,7 +406,9 @@
         "count": 8
       },
       "stage_required": "trader_clothing",
-      "unlock_description": "jei.society_trading.trader_clothing",
+      "unlock_description": {
+        "translate": "jei.society_trading.trader_clothing"
+      },
       "trade_id": "trader_red_glasses_for_manaweave_cloth"
     },
     {
@@ -411,7 +421,9 @@
         "count": 8
       },
       "stage_required": "trader_clothing",
-      "unlock_description": "jei.society_trading.trader_clothing",
+      "unlock_description": {
+        "translate": "jei.society_trading.trader_clothing"
+      },
       "trade_id": "trader_spiral_glasses_for_pink_energy_drink"
     }
   ]

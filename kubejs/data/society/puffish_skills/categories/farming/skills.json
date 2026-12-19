@@ -1,0 +1,110 @@
+{
+	"farming_1": {
+		"definition": "farming_lvl_1",
+		"x": -256,
+		"y": 0,
+		"root": true
+	},
+	"farming_2": {
+		"definition": "farming_lvl_2",
+		"x": -192,
+		"y": 0,
+		"root": false
+	},
+	"farming_3": {
+		"definition": "farming_lvl_3",
+		"x": -128,
+		"y": 0,
+		"root": false
+	},
+	"farming_4": {
+		"definition": "farming_lvl_4",
+		"x": -64,
+		"y": 0,
+		"root": false
+	},
+	"tiller": {
+		"definition": "tiller",
+		"x": 0,
+		"y": -64,
+		"root": false
+	},
+	"artisan": {
+		"definition": "artisan",
+		"x": 0,
+		"y": 64,
+		"root": false
+	},
+	"farming_lvl_6_bottom": {
+		"definition": "farming_lvl_6",
+		"x": 64,
+		"y": 64,
+		"root": false
+	},
+	"sticky_crops": {
+		"definition": "sticky_crops",
+		"x": 128,
+		"y": 64,
+		"root": false
+	},
+	"farming_lvl_8_bottom": {
+		"definition": "farming_lvl_8",
+		"x": 192,
+		"y": 64,
+		"root": false
+	},
+	"farming_lvl_9_bottom": {
+		"definition": "farming_lvl_9",
+		"x": 256,
+		"y": 64,
+		"root": false
+	},
+	"artful_tycoon": {
+		"definition": "artful_tycoon",
+		"x": 320,
+		"y": 96,
+		"root": false
+	},
+	"grand_sommelier": {
+		"definition": "grand_sommelier",
+		"x": 320,
+		"y": 32,
+		"root": false
+	},
+	"tree_whisperer": {
+		"definition": "tree_whisperer",
+		"x": 128,
+		"y": -64,
+		"root": false
+	},
+	"farming_lvl_8_top": {
+		"definition": "farming_lvl_8",
+		"x": 192,
+		"y": -64,
+		"root": false
+	},
+	"farming_lvl_9_top": {
+		"definition": "farming_lvl_9",
+		"x": 256,
+		"y": -64,
+		"root": false
+	},
+	"farming_lvl_6_top": {
+		"definition": "farming_lvl_6",
+		"x": 64,
+		"y": -64,
+		"root": false
+	},
+	"crop_collector": {
+		"definition": "crop_collector",
+		"x": 320,
+		"y": -96,
+		"root": false
+	},
+	"master_chef": {
+		"definition": "master_chef",
+		"x": 320,
+		"y": -32,
+		"root": false
+	}
+}

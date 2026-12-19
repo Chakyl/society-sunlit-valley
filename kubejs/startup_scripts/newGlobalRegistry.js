@@ -1,145 +1,157 @@
 // priority: -20
+global.datagenDialog = false;
+
 global.CROP_DEFINITIONS = [
     // Vegetables
-    { item: "veggiesdelight:turnip", storageBlock: "veggiesdelight:turnip_crate", dropCount: 1, growDays: 4, seasons: ["spring"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:turnip_crop" },
-    { item: "veggiesdelight:cauliflower", storageBlock: "veggiesdelight:cauliflower_crate", dropCount: 1, growDays: 10, seasons: ["spring"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:cauliflower_crop" },
-    { item: "minecraft:potato", storageBlock: "farmersdelight:potato_crate", dropCount: [3, 6], growDays: 7, seasons: ["spring"], products: ["preserves", "pickle", "wine"], wine: "kaleidoscope_tavern:vodka", classifications: ["vegetable"], cropBlock: "minecraft:potatoes" },
-    { item: "farmersdelight:onion", storageBlock: "farmersdelight:onion_crate", dropCount: [1, 4], growDays: 8, seasons: ["spring"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "farmersdelight:onions" },
-    { item: "veggiesdelight:garlic", storageBlock: "veggiesdelight:garlic_crate", dropCount: 1, growDays: 5, seasons: ["spring"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:garlic_crop" },
-    { item: "vintagedelight:cucumber", storageBlock: "vintagedelight:cucumber_crate", dropCount: 1, growDays: 10, regrowDays: 3, seasons: ["spring"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:cucumber_crop" },
-    { item: "farmersdelight:cabbage", storageBlock: "farmersdelight:cabbage_crate", dropCount: 1, growDays: 8, seasons: ["spring"], products: [], classifications: ["vegetable"], cropBlock: "farmersdelight:cabbages" },
+    { item: "veggiesdelight:turnip", storageBlock: "veggiesdelight:turnip_crate", dropCount: 1, growDays: 4, seasons: ["spring"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:turnip_crop", seed: "veggiesdelight:turnip_seeds" },
+    { item: "veggiesdelight:cauliflower", storageBlock: "veggiesdelight:cauliflower_crate", dropCount: 1, growDays: 10, seasons: ["spring"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:cauliflower_crop", seed: "veggiesdelight:cauliflower_seeds" },
+    { item: "minecraft:potato", storageBlock: "farmersdelight:potato_crate", dropCount: [3, 6], growDays: 7, seasons: ["spring"], products: ["preserves", "pickle", "wine"], wine: "kaleidoscope_tavern:vodka", classifications: ["vegetable"], cropBlock: "minecraft:potatoes", seed: "society:potato_seeds" },
+    { item: "farmersdelight:onion", storageBlock: "farmersdelight:onion_crate", dropCount: [1, 4], growDays: 5, seasons: ["spring"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "farmersdelight:onions", seed: "society:onion_seeds" },
+    { item: "veggiesdelight:garlic", storageBlock: "veggiesdelight:garlic_crate", dropCount: 1, growDays: 5, seasons: ["spring"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:garlic_crop", seed: "society:garlic_seeds" },
+    { item: "vintagedelight:cucumber", storageBlock: "vintagedelight:cucumber_crate", dropCount: 10, growDays: 10, regrowDays: 3, seasons: ["spring"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "vintagedelight:cucumber_crop", seed: "vintagedelight:cucumber_seeds" },
+    { item: "farmersdelight:cabbage", storageBlock: "farmersdelight:cabbage_crate", dropCount: 1, growDays: 8, seasons: ["spring"], products: [], classifications: ["vegetable"], cropBlock: "farmersdelight:cabbages", seed: "farmersdelight:cabbage_seeds", },
 
-    { item: "farmersdelight:tomato", storageBlock: "farmersdelight:tomato_crate", dropCount: [2, 3], growDays: 6, regrowDays: 3, seasons: ["spring", "summer"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "farmersdelight:tomatoes" },
+    { item: "farmersdelight:tomato", storageBlock: "farmersdelight:tomato_crate", dropCount: [2, 3], growDays: 6, regrowDays: 3, seasons: ["spring", "summer"], products: ["preserves"], classifications: ["vegetable"], cropBlock: "farmersdelight:tomatoes", seed: "farmersdelight:tomato_seeds" },
 
-    { item: "veggiesdelight:bellpepper", storageBlock: "veggiesdelight:bellpepper_crate", dropCount: 1, growDays: 7, regrowDays: 3, seasons: ["summer"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:bellpepper_crop" },
-    { item: "vintagedelight:ghost_pepper", storageBlock: "vintagedelight:ghost_pepper_crate", dropCount: [1, 3], growDays: 7, regrowDays: 3, seasons: ["summer"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "vintagedelight:ghost_pepper_crop" },
-    { item: "minecraft:carrot", storageBlock: "farmersdelight:carrot_crate", dropCount: [1, 2], growDays: 7, seasons: ["summer"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "minecraft:carrots" },
-    { item: "veggiesdelight:zucchini", storageBlock: "veggiesdelight:zucchini_crate", dropCount: 1, growDays: 7, seasons: ["summer"], lootOnly: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:zucchini_crop" },
+    { item: "veggiesdelight:bellpepper", storageBlock: "veggiesdelight:bellpepper_crate", dropCount: 1, growDays: 7, regrowDays: 3, seasons: ["summer"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:bellpepper_crop", seed: "veggiesdelight:bellpepper_seeds" },
+    { item: "vintagedelight:ghost_pepper", storageBlock: "vintagedelight:ghost_pepper_crate", dropCount: [1, 3], growDays: 7, regrowDays: 3, seasons: ["summer"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "vintagedelight:ghost_pepper_crop", seed: "vintagedelight:ghost_pepper_seeds" },
+    { item: "minecraft:carrot", storageBlock: "farmersdelight:carrot_crate", dropCount: [1, 2], growDays: 7, seasons: ["summer"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "minecraft:carrots", seed: "society:carrot_seeds" },
+    { item: "veggiesdelight:zucchini", storageBlock: "veggiesdelight:zucchini_crate", dropCount: 1, growDays: 7, seasons: ["summer"], lootOnly: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:zucchini_crop", seed: "veggiesdelight:zucchini_seeds" },
 
     { item: "culturaldelights:corn_cob", storageBlock: "culturaldelights:corn_cob_crate", dropCount: 1, growDays: 12, regrowDays: 4, seasons: ["summer", "autumn"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "culturaldelights:corn" },
 
-    { item: "minecraft:beetroot", storageBlock: "farmersdelight:beetroot_crate", dropCount: 1, growDays: 5, seasons: ["autumn"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "minecraft:beetroots" },
-    { item: "veggiesdelight:sweet_potato", storageBlock: "veggiesdelight:sweet_potato_crate", dropCount: [2, 4], growDays: 12, seasons: ["autumn"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:sweet_potato_crop" },
-    { item: "minecraft:pumpkin", brokenblock: "farmersdelight:pumpkin_slice", dropCount: 1, growDays: 7, seasons: ["autumn"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "minecraft:pumpkin_stem" },
-    { item: "culturaldelights:eggplant", storageBlock: "culturaldelights:eggplant_crate", dropCount: 1, growDays: 7, regrowDays: 5, seasons: ["autumn"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "culturaldelights:eggplants" },
+    { item: "minecraft:beetroot", storageBlock: "farmersdelight:beetroot_crate", dropCount: 1, growDays: 5, seasons: ["autumn"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "minecraft:beetroots", seed: "minecraft:beetroot_seeds" },
+    { item: "veggiesdelight:sweet_potato", storageBlock: "veggiesdelight:sweet_potato_crate", dropCount: [2, 4], growDays: 12, seasons: ["autumn"], yearTwo: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:sweet_potato_crop", seed: "society:sweet_potato_seeds" },
+    { item: "minecraft:pumpkin", brokenBlock: "farmersdelight:pumpkin_slice", dropCount: 1, growDays: 7, seasons: ["autumn"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "minecraft:pumpkin_stem", seed: "minecraft:pumpkin_seeds", },
+    { item: "culturaldelights:eggplant", storageBlock: "culturaldelights:eggplant_crate", dropCount: 1, growDays: 7, regrowDays: 5, seasons: ["autumn"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "culturaldelights:eggplants", seed: "culturaldelights:eggplant_seeds" },
     { item: "veggiesdelight:broccoli", storageBlock: "veggiesdelight:broccoli_crate", dropCount: [1, 2], growDays: 5, seasons: ["autumn"], lootOnly: true, products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "veggiesdelight:broccoli_crop" },
-    { item: "vintagedelight:peanut", storageBlock: "vintagedelight:peanut_crate", dropCount: [1, 3], growDays: 7, seasons: ["autumn"], yearTwo: true, products: ["preserves"], classifications: ["nut"], cropBlock: "vintagedelight:peanut_crop" },
+    { item: "vintagedelight:peanut", storageBlock: "vintagedelight:peanut_crate", dropCount: [1, 3], growDays: 7, seasons: ["autumn"], yearTwo: true, products: ["preserves"], classifications: ["nut"], cropBlock: "vintagedelight:peanut_crop", seed: "society:peanut_seeds" },
 
-    { item: "windswept:ginger_root", storageBlock: "windswept:ginger_root_crate", dropCount: 1, growDays: 7, seasons: ["winter"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "windswept:ginger" },
+    { item: "windswept:ginger_root", storageBlock: "windswept:ginger_root_crate", dropCount: 1, growDays: 7, seasons: ["winter"], products: ["preserves", "pickle"], classifications: ["vegetable"], cropBlock: "windswept:ginger", seed: "society:ginger_seeds" },
 
     // Fruit
     { item: "society:strawberry", storageBlock: "society:strawberry_crate", dropCount: [1, 2], growDays: 8, regrowDays: 4, seasons: ["spring"], products: ["preserves", "wine", "dried"], classifications: ["fruit", "berry"] },
-    { item: "society:sparkpod", storageBlock: "society:sparkpod_crate", dropCount: 1, growDays: 8, seasons: ["spring"], customMult: 1.5, products: ["preserves", "wine", "dried"], classifications: ["fruit"], cropBlock: "society:sparkpod" },
-    { item: "minecraft:sweet_berries", storageBlock: "quark:berry_sack", dropCount: [2, 3], growDays: 3, regrowDays: 1, seasons: ["spring"], reeseedable: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:sweet_berry_wine", classifications: ["fruit", "berry"], cropBlock: "minecraft:sweet_berry_bush" },
+    { item: "society:sparkpod", storageBlock: "society:sparkpod_crate", dropCount: 1, growDays: 8, seasons: ["spring"], customMult: 1.5, products: ["preserves", "wine", "dried"], classifications: ["fruit"], cropBlock: "society:sparkpod", seed: "society:sparkpod_seeds" },
+    { item: "minecraft:sweet_berries", storageBlock: "berry_good:sweet_berry_basket", dropCount: [2, 3], growDays: 3, regrowDays: 1, seasons: ["spring"], reeseedable: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:sweet_berry_wine", classifications: ["fruit", "berry"], cropBlock: "minecraft:sweet_berry_bush", seed: "berry_good:sweet_berry_pips" },
 
-    { item: "minecraft:melon", brokenblock: "minecraft:melon_slice", dropCount: 1, growDays: 7, seasons: ["summer"], lootOnly: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:watermelon_juice", classifications: ["fruit"], cropBlock: "minecraft:melon_stem" },
-    { item: "society:blueberry", storageBlock: "society:blueberry_crate", dropCount: [3, 4], growDays: 13, regrowDays: 4, seasons: ["summer"], products: ["preserves", "wine", "dried"], classifications: ["fruit"], cropBlock: "society:blueberry" },
+    { item: "minecraft:melon", brokenBlock: "minecraft:melon_slice", dropCount: 1, growDays: 7, seasons: ["summer"], lootOnly: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:watermelon_juice", classifications: ["fruit"], cropBlock: "minecraft:melon_stem", seed: "minecraft:melon_seeds" },
+    { item: "society:blueberry", storageBlock: "society:blueberry_crate", dropCount: [3, 4], growDays: 13, regrowDays: 10, seasons: ["summer"], products: ["preserves", "wine", "dried"], classifications: ["fruit"], cropBlock: "society:blueberry", seed: "society:blueberry_seeds" },
 
-    { item: "society:cranberry", storageBlock: "society:cranberry_crate", dropCount: [2, 3], growDays: 7, regrowDays: 5, seasons: ["autumn"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:carignan", classifications: ["fruit", "berry"], cropBlock: "society:cranberry" },
+    { item: "society:cranberry", storageBlock: "society:cranberry_crate", dropCount: [2, 3], growDays: 7, regrowDays: 5, seasons: ["autumn"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:carignan", classifications: ["fruit", "berry", "forage_crop"], cropBlock: "society:cranberry", seed: "society:cranberry_seeds" },
     { item: "vintagedelight:gearo_berry", storageBlock: "vintagedelight:gearo_berry_bag", dropCount: [2, 3], growDays: 7, regrowDays: 5, seasons: ["autumn"], products: ["preserves", "wine", "dried"], classifications: ["fruit", "berry"], cropBlock: "vintagedelight:gearo_berry_bush" },
 
-    { item: "windswept:wild_berries", storageBlock: "windswept:wild_berry_basket", dropCount: [2, 3], growDays: 7, regrowDays: 5, seasons: ["winter"], products: ["preserves", "wine", "dried"], classifications: ["fruit", "berry"], cropBlock: "windswept:wild_berry_bush" },
+    { item: "windswept:wild_berries", storageBlock: "windswept:wild_berry_basket", dropCount: [2, 3], growDays: 7, regrowDays: 5, seasons: ["winter"], products: ["preserves", "wine", "dried"], classifications: ["fruit", "berry"], cropBlock: "windswept:wild_berry_bush", seed: "windswept:wild_berry_pips" },
 
-    { item: "society:ancient_fruit", storageBlock: "society:ancient_fruit_crate", dropCount: 1, growDays: 30, regrowDays: 7, seasons: ["spring", "summer", "autumn"], customMult: 2, products: ["preserves", "wine", "dried"], classifications: ["fruit"], cropBlock: "society:ancient_fruit" },
+    { item: "society:ancient_fruit", storageBlock: "society:ancient_fruit_crate", dropCount: 1, growDays: 30, regrowDays: 7, seasons: ["spring", "summer", "autumn"], customMult: 2, products: ["preserves", "wine", "dried"], classifications: ["fruit"], cropBlock: "society:ancient_fruit", seed: "society:ancient_fruit_seeds" },
 
-    { item: "minecraft:cocoa_beans", storageBlock: "quark:cocoa_beans_sack", dropCount: 1, growDays: 7, seasons: ["summer"], products: [], classifications: ["fruit"], cropBlock: "" },
+    { item: "minecraft:cocoa_beans", storageBlock: "quark:cocoa_beans_sack", dropCount: 1, growDays: 7, seasons: ["summer"], products: [], classifications: ["fruit"] },
     { item: "kaleidoscope_tavern:grape", dropCount: 1, growDays: 7, regrowDays: 5, products: ["preserves", "wine", "dried"], seasons: ["autumn"], wine: "kaleidoscope_tavern:wine", classifications: ["fruit", "grape"] },
     { item: "kaleidoscope_tavern:green_grape", dropCount: 1, growDays: 7, regrowDays: 5, products: ["preserves", "wine", "dried"], seasons: ["autumn"], wine: "kaleidoscope_tavern:sauvignon_blanc_dry_white", classifications: ["fruit", "grape"] },
     { item: "kaleidoscope_tavern:gold_grape", dropCount: 1, growDays: 7, regrowDays: 5, products: ["preserves", "wine", "dried"], seasons: ["summer"], wine: "kaleidoscope_tavern:honey_wine", classifications: ["fruit", "grape"] },
     { item: "kaleidoscope_tavern:ice_grape", dropCount: 1, growDays: 7, regrowDays: 5, products: ["preserves", "wine", "dried"], seasons: ["winter"], wine: "kaleidoscope_tavern:sherry", classifications: ["fruit", "grape"] },
 
     // Tree fruit
-    { item: "minecraft:apple", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["autumn"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:brandy", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:cherry", dropCount: [1, 4], growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:sakura_wine", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:lemon", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:madame_shexiang", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:orange", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:sunset_glow", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:peach", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:luminous_bride", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:plum", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:plum_wine", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:hazelnut", dropCount: [1, 2], growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves"], classifications: ["nut", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:pawpaw", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:ice_wine", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:cinnamon", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring"], products: [], classifications: ["industrial", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:mango", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:rum", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:starfruit", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "society:dewy_star", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:lychee", dropCount: [1, 2], growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:red_queen", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:banana", dropCount: [1, 2], growDays: 7, regrowDays: 0, seasons: ["summer"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:champagne", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:dragon_fruit", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["winter"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:mother_snow", classifications: ["fruit", "tree_crop"] },
-    { blocked: true, item: "fruittreemod:passion_fruit", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["summer"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:miners_star", classifications: ["fruit", "tree_crop"] },
+    { customMult: 3.0, item: "minecraft:apple", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["autumn"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:brandy", classifications: ["fruit", "tree_crop"], budBlock: "orchard:apple_bud" },
+    { customMult: 3.0, item: "orchard:cherry", dropCount: [1, 4], growDays: 7, regrowDays: 0, seasons: ["spring"], yearTwo: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:sakura_wine", classifications: ["fruit", "tree_crop"], budBlock: "orchard:cherry_bud" },
+    { customMult: 3.0, item: "orchard:lemon", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring", "summer"], lootOnly: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:madame_shexiang", classifications: ["fruit", "tree_crop"], budBlock: "orchard:lemon_bud" },
+    { customMult: 3.0, item: "orchard:orange", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring"], yearTwo: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:sunset_glow", classifications: ["fruit", "tree_crop"], budBlock: "orchard:orange_bud" },
+    { customMult: 3.0, item: "orchard:peach", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["summer"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:luminous_bride", classifications: ["fruit", "tree_crop"], budBlock: "orchard:peach_bud" },
+    { customMult: 3.0, item: "orchard:plum", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["autumn"], yearTwo: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:plum_wine", classifications: ["fruit", "tree_crop"], budBlock: "orchard:plum_bud" },
+    { customMult: 3.0, item: "orchard:hazelnut", dropCount: [2, 3], growDays: 7, regrowDays: 0, seasons: ["autumn"], lootOnly: true, products: ["preserves"], classifications: ["nut", "tree_crop"], budBlock: "orchard:hazelnut_bud" },
+    { customMult: 3.0, item: "orchard:pawpaw", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["autumn"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:ice_wine", classifications: ["fruit", "tree_crop"], budBlock: "orchard:pawpaw_bud" },
+    { customMult: 3.0, item: "orchard:cinnamon", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["autumn", "winter"], products: [], classifications: ["industrial", "tree_crop"], budBlock: "orchard:_bud" },
+    { customMult: 3.0, item: "orchard:mango", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["summer"], yearTwo: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:rum", classifications: ["fruit", "tree_crop"], budBlock: "orchard:mango_bud" },
+    { customMult: 5.0, item: "orchard:starfruit", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring", "summer", "autumn", "winter"], yearTwo: true, products: ["preserves", "wine", "dried"], wine: "society:dewy_star", classifications: ["fruit", "tree_crop"], budBlock: "orchard:starfruit_bud" },
+    { customMult: 3.0, item: "orchard:lychee", dropCount: [2, 3], growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:red_queen", classifications: ["fruit", "tree_crop"], budBlock: "orchard:lychee_bud" },
+    { customMult: 3.0, item: "orchard:banana", dropCount: [2, 4], growDays: 7, regrowDays: 0, seasons: ["summer"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:champagne", classifications: ["fruit", "tree_crop"], budBlock: "orchard:banana_bud" },
+    { customMult: 3.0, item: "orchard:dragon_fruit", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["winter"], yearTwo: true, lootOnly: true, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:mother_snow", classifications: ["fruit", "tree_crop"], budBlock: "orchard:dragon_fruit_bud" },
+    { customMult: 3.0, item: "orchard:passion_fruit", dropCount: 1, growDays: 7, regrowDays: 0, seasons: ["spring"], products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:miners_star", classifications: ["fruit", "tree_crop"], budBlock: "orchard:passion_fruit_bud" },
     // Grain/Industrial
 
-    { item: "minecraft:wheat", storageBlock: "minecraft:hay_block", dropCount: 1, growDays: 5, seasons: ["summer", "autumn"], products: ["wine"], wine: "kaleidoscope_tavern:whiskey", classifications: ["grain"], cropBlock: "minecraft:wheat" },
-    { item: "farmersdelight:rice", storageBlock: "farmersdelight:rice_bag", dropCount: 1, growDays: 6, regrowDays: 3, seasons: ["summer", "autumn"], reeseedable: true, products: [], classifications: ["grain"], cropBlock: "farmersdelight:rice" },
-
-    { item: "society:hops", storageBlock: "", dropCount: 3, growDays: 10, regrowDays: 1, seasons: ["summer", "autumn"], reeseedable: true, products: ["wine"], classifications: ["industrial"], cropBlock: "society:hops" },
-    { item: "society:tubabacco_leaf", storageBlock: "society:tubabacco_leaf_block", dropCount: 1, growDays: 15, regrowDays: 5, seasons: ["spring", "winter"], yearTwo: true, products: [], classifications: ["industrial"], cropBlock: "society:tubabacco_leaf" },
+    { item: "minecraft:wheat", storageBlock: "minecraft:hay_block", dropCount: 1, growDays: 5, seasons: ["summer", "autumn"], products: ["wine"], wine: "kaleidoscope_tavern:whiskey", classifications: ["grain"], cropBlock: "minecraft:wheat", seed: "minecraft:wheat_seeds" },
+    { item: "farmersdelight:rice", storageBlock: "farmersdelight:rice_bag", dropCount: 1, growDays: 6, regrowDays: 3, seasons: ["summer", "autumn"], reeseedable: true, products: [], classifications: ["grain"], cropBlock: "farmersdelight:rice", seed: "farmersdelight:rice" },
+    { item: "supplementaries:flax", storageBlock: "supplementaries:flax_block", dropCount: 3, growDays: 8, regrowDays: 4, lootOnly: true, seasons: ["spring", "summer", "autumn"], reeseedable: true, products: [], classifications: ["industrial"], cropBlock: "supplementaries:flax", seeds: "supplementaries:flax_seeds" },
+    { item: "society:hops", storageBlock: "", dropCount: 3, growDays: 10, regrowDays: 1, seasons: ["summer", "autumn"], reeseedable: true, products: ["wine"], classifications: ["industrial"], cropBlock: "society:hops", seeds: "society:hops_seeds" },
+    { item: "society:tubabacco_leaf", storageBlock: "society:tubabacco_leaf_block", dropCount: 1, growDays: 15, regrowDays: 5, seasons: ["spring", "winter"], yearTwo: true, products: [], classifications: ["industrial"], cropBlock: "society:tubabacco_leaf", seed: "society:tubabacco_leaf_seeds" },
     { item: "herbalbrews:rooibos_leaf", storageBlock: "herbalbrews:rooibos_leaf_block", dropCount: 1, growDays: 6, regrowDays: 3, seasons: ["summer"], reeseedable: true, lootOnly: true, products: [], classifications: ["industrial"], cropBlock: "herbalbrews:rooibos_plant" },
     { item: "herbalbrews:coffee_beans", storageBlock: "herbalbrews:coffee_beans_sack", dropCount: 1, growDays: 6, regrowDays: 3, seasons: ["spring"], reeseedable: true, lootOnly: true, products: [], classifications: ["industrial"], cropBlock: "herbalbrews:coffee_plant" },
     { item: "herbalbrews:yerba_mate_leaf", storageBlock: "herbalbrews:yerba_mate_leaf_block", dropCount: 1, growDays: 6, regrowDays: 3, seasons: ["autumn"], reeseedable: true, lootOnly: true, products: [], classifications: ["industrial"], cropBlock: "herbalbrews:yerba_mate_plant" },
     { item: "herbalbrews:green_tea_leaf", storageBlock: "herbalbrews:green_tea_leaf_block", dropCount: 1, growDays: 6, seasons: ["spring", "summer", "autumn"], lootOnly: true, products: [], classifications: ["industrial"], cropBlock: "herbalbrews:tea_plant" },
 ]
 global.FORAGE_CROPS = [
-    { item: "society:salmonberry", value: 16, storageBlock: "society:_crate", products: ["preserves", "wine", "dried"], classifications: ["forage_crop", "fruit", "berry"] },
-    { item: "society:boysenberry", value: 12, products: ["preserves", "wine", "dried"], classifications: ["forage_crop", "fruit", "berry"] },
-    { item: "society:crystalberry", value: 20, products: ["preserves", "wine", "dried"], classifications: ["forage_crop", "fruit", "berry"] },
+    { item: "society:salmonberry", value: 16, storageBlock: "society:_crate", products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:carignan", classifications: ["forage_crop", "fruit", "berry"] },
+    { item: "society:boysenberry", value: 12, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:carignan", classifications: ["forage_crop", "fruit", "berry"] },
+    { item: "society:crystalberry", value: 20, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:carignan", classifications: ["forage_crop", "fruit", "berry"] },
     { item: "society:mossberry", value: 96, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:riesling_dry_white", classifications: ["forage_crop", "fruit", "berry"] },
-    { item: "minecraft:glow_berries", value: 24, storageBlock: "quark:glowberry_sack", products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:glowflower_brew", classifications: ["forage_crop", "fruit", "berry"] },
+    { item: "society:crabapple", value: 32, storageBlock: "society:_crate", products: [], classifications: ["forage_crop", "fruit"] },
+    { item: "minecraft:glow_berries", value: 24, storageBlock: "berry_good:glow_berry_basket", products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:glowflower_brew", classifications: ["forage_crop", "fruit", "berry"], seed: "berry_good:glow_berry_pips" },
     { item: "minecraft:chorus_fruit", value: 16, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:polaris_sweet_white", classifications: ["forage_crop", "fruit", "berry"] },
     { item: "atmospheric:yucca_fruit", value: 8, products: ["preserves", "wine"], classifications: ["forage_crop", "fruit", "berry"] },
     { item: "atmospheric:currant", value: 8, products: ["preserves", "wine", "dried"], classifications: ["forage_crop", "fruit", "berry"] },
-    { item: "atmospheric:aloe_leaves", value: 16, products: ["preserves"], classifications: ["forage_crop", "industrial"] },
+    { item: "atmospheric:aloe_leaves", value: 16, products: ["preserves"], classifications: ["forage_crop", "industrial"], seed: "atmospheric:aloe_kernels" },
+    { item: "society:winter_root", value: 16, products: [], classifications: ["forage_crop", "vegetable"] },
+    { item: "society:cave_carrot", value: 22, products: [], classifications: ["forage_crop", "vegetable"] },
+    { item: "society:wild_onion", value: 16, products: [], classifications: ["forage_crop", "vegetable"] },
+    { item: "society:leek", value: 24, products: [], classifications: ["forage_crop", "vegetable"] },
+    { item: "society:juniper", value: 32, products: [], classifications: ["forage_crop", "seed"] },
+    { item: "society:mint", value: 40, products: [], classifications: ["forage_crop", "herb"] },
+    { item: "society:morel", value: 64, products: ["dried"], classifications: ["forage_crop", "mushroom"] },
+    { item: "society:blowball", value: 16, products: [], classifications: ["forage_crop", "flower"] },
+    { item: "society:snow_yam", value: 16, products: [], classifications: ["forage_crop", "vegetable"] },
+    { item: "society:crabapple", value: 20, products: [], classifications: ["forage_crop", "fruit", "tree_crop"], cropBlock: "orchard:_bud" },
+    { item: "nomansland:pear", value: 16, products: [], classifications: ["forage_crop", "fruit", "tree_crop"], cropBlock: "orchard:_bud" },
+    { item: "crittersandcompanions:acorn", value: 1, products: [], classifications: ["forage_crop", "nut", "tree_crop"], cropBlock: "orchard:_bud" },
+    { item: "nomansland:walnuts", value: 5, products: [], classifications: ["forage_crop", "nut", "tree_crop"], cropBlock: "orchard:_bud" },
+    { item: "nomansland:pine_nuts", value: 4, products: [], classifications: ["forage_crop", "nut", "tree_crop"], cropBlock: "orchard:_bud" },
+    { item: "windswept:chestnuts", value: 2, storageBlock: 'windswept:chestnut_crate', products: [], classifications: ["forage_crop", "nut", "tree_crop"], cropBlock: "orchard:_bud" },
+    { item: "windswept:holly_berries", value: 3, storageBlock: 'windswept:holly_berry_basket', products: [], classifications: ["forage_crop", "tree_crop"], cropBlock: "orchard:_bud" },
 ]
 global.MUSHROOMS = [
-    { item: "minecraft:brown_mushroom", value: 8 },
-    { item: "minecraft:red_mushroom", value: 8 },
-    { item: "ribbits:toadstool", value: 20 },
-    { item: "nomansland:field_mushroom", value: 12 },
-    { item: "nomansland:shelf_mushroom", value: 32 },
-    { item: "minecraft:crimson_fungus", value: 16 },
-    { item: "minecraft:warped_fungus", value: 16 },
-    { item: "darkerdepths:glowshroom", value: 24 },
-    { item: "cluttered:blue_roundhead", value: 140 },
-    { item: "cluttered:fly_agaric", value: 140 },
+    { item: "minecraft:brown_mushroom", value: 8, classifications: ["forage_crop", "mushroom"] },
+    { item: "minecraft:red_mushroom", value: 8, classifications: ["forage_crop", "mushroom"] },
+    { item: "ribbits:toadstool", value: 20, classifications: ["forage_crop", "mushroom"] },
+    { item: "nomansland:field_mushroom", value: 6, classifications: ["forage_crop", "mushroom"] },
+    { item: "nomansland:shelf_mushroom", value: 32, classifications: ["forage_crop", "mushroom"] },
+    { item: "minecraft:shelf_mushroom", value: 40, classifications: ["forage_crop", "mushroom"] },
+    { item: "minecraft:crimson_fungus", value: 16, classifications: ["forage_crop", "mushroom"] },
+    { item: "minecraft:warped_fungus", value: 16, classifications: ["forage_crop", "mushroom"] },
+    { item: "darkerdepths:glowshroom", value: 24, classifications: ["forage_crop", "mushroom"] },
+    { item: "species:alphacene_mushroom", value: 80, classifications: ["forage_crop", "mushroom"] },
+    { item: "cluttered:blue_roundhead", value: 140, classifications: ["forage_crop", "mushroom"] },
+    { item: "cluttered:fly_agaric", value: 140, classifications: ["forage_crop", "mushroom"] },
 ]
 global.MISC_FOOD = [
-    { item: "minecraft:sugar", value: 4 }
+    { item: "minecraft:sugar", value: 4 },
 ]
 global.EGGS = [
     // Eggs
-    { item: "minecraft:egg", value: 4 },
-    { item: "minecraft:brown_egg", value: 4 },
-    { item: "minecraft:blue_egg", value: 4 },
-    { item: "untitledduckmod:duck_egg", value: 8 },
-    { item: "untitledduckmod:goose_egg", value: 16 },
-    // { item: "autumnity:turkey_egg", value: 32 },
-    { item: "minecraft:turtle_egg", value: 64 },
-    { item: "minecraft:sniffer_egg", value: 192 },
-    // { item: "species:petrified_egg", value: 256 },
-    { item: "society:large_egg", value: 32 },
-    { item: "society:large_duck_egg", value: 48 },
-    { item: "society:large_goose_egg", value: 64 },
-    { item: "society:large_turkey_egg", value: 96 },
-    // { item: "species:birt_egg", value: 12 },
-    // { item: "species:wraptor_egg", value: 40 },
+    { item: "minecraft:egg", mayo: "society:mayonnaise", value: 8 },
+    { item: "minecraft:brown_egg", mayo: "society:mayonnaise", value: 8 },
+    { item: "minecraft:blue_egg", mayo: "society:mayonnaise", value: 8 },
+    { item: "untitledduckmod:duck_egg", mayo: "society:duck_mayonnaise", value: 12 },
+    { item: "untitledduckmod:goose_egg", mayo: "society:goose_mayonnaise", value: 16 },
+    { item: "wildernature:turkey_egg", mayo: "society:turkey_mayonnaise", value: 32 },
+    { item: "minecraft:turtle_egg", mayo: "society:turtle_mayonnaise", value: 64 },
+    { item: "minecraft:sniffer_egg", mayo: "society:sniffer_mayonnaise", value: 192 },
+    { item: "species:petrified_egg", mayo: "society:petrified_mayonnaise", value: 256 },
+    { item: "society:large_egg", mayo: "society:large_mayonnaise", value: 32 },
+    { item: "society:large_duck_egg", mayo: "society:large_duck_mayonnaise", value: 48 },
+    { item: "society:large_goose_egg", mayo: "society:large_goose_mayonnaise", value: 64 },
+    { item: "society:large_turkey_egg", mayo: "society:large_turkey_mayonnaise", value: 96 },
+    { item: "species:birt_egg", mayo: "society:large_birt_mayonnaise", value: 12 },
+    // { item: "species:wraptor_egg", mayo: "society:wraptor_mayonnaise", value: 40 },
     // { item: "species:springling_egg", value: 128 },
-    { item: "society:penguin_egg", value: 128 },
-    { item: "society:flamingo_egg", value: 256 },
+    { item: "society:penguin_egg", mayo: "society:penguin_mayonnaise", value: 128 },
+    { item: "society:flamingo_egg", mayo: "society:flamingo_mayonnaise", value: 256 },
 ]
 global.MILK = [
-    { item: "society:sheep_milk", value: 8 },
-    { item: "society:milk", value: 16 },
-    { item: "society:grain_milk", value: 22 },
-    { item: "society:buffalo_milk", value: 64 },
-    { item: "society:goat_milk", value: 96 },
-    { item: "society:warped_milk", value: 96 },
-    { item: "society:amethyst_milk", value: 80 },
-    { item: "society:tri_bull_milk", value: 192 },
-    { item: "society:large_sheep_milk", value: 32 },
-    { item: "society:large_milk", value: 64 },
-    { item: "society:large_grain_milk", value: 88 },
-    { item: "society:large_buffalo_milk", value: 256 },
-    { item: "society:large_goat_milk", value: 384 },
-    { item: "society:large_warped_milk", value: 384 },
-    { item: "society:large_amethyst_milk", value: 320 },
-
+    { item: "society:sheep_milk", value: 8, cheese: "meadow:sheep_cheese_slice", lgMilk: "society:large_sheep_milk", lgCheese: "meadow:sheep_cheese_wheel" },
+    { item: "society:milk", value: 16, cheese: "meadow:cheese_slice", lgMilk: "society:large_milk", lgCheese: "meadow:cheese_wheel" },
+    { item: "society:grain_milk", value: 22, cheese: "meadow:grain_cheese_slice", lgMilk: "society:large_grain_milk", lgCheese: "meadow:grain_cheese_wheel" },
+    { item: "society:buffalo_milk", value: 64, cheese: "meadow:buffalo_cheese_slice", lgMilk: "society:large_buffalo_milk", lgCheese: "meadow:cheese_wheel" },
+    { item: "society:goat_milk", value: 96, cheese: "meadow:goat_cheese_slice", lgMilk: "society:large_goat_milk", lgCheese: "meadow:goat_cheese_wheel" },
+    { item: "society:warped_milk", value: 96, cheese: "meadow:warped_cheese_slice", lgMilk: "society:large_warped_milk", lgCheese: "meadow:cheese_wheel" },
+    { item: "society:amethyst_milk", value: 80, cheese: "meadow:amethyst_cheese_slice", lgMilk: "society:large_amethyst_milk", lgCheese: "meadow:amethyst_cheese_wheel" }
 ]
 global.MEAT = [
     { item: "minecraft:beef", value: 16 },
@@ -179,7 +191,7 @@ global.MISC_ANIMAL_PRODUCTS = [
     { item: "buzzier_bees:bee_bottle", value: 16 },
     { item: "etcetera:cotton_flower", value: 24 },
     { item: "society:butterfly_amber", value: 64 },
-    { item: "society:moth_pollen", value: 128 }, 
+    { item: "society:moth_pollen", value: 128 },
     { item: "society:caterpillar_eggs", value: 132 },
     { item: "minecraft:leather", value: 8 },
     { item: "quark:bonded_leather", value: 72 },
@@ -195,6 +207,36 @@ global.MISC_ANIMAL_PRODUCTS = [
     { item: "snuffles:snuffle_fluff", value: 16 },
     { item: "snuffles:frosty_fluff", value: 64 }
 ]
+global.MISC_FORAGING = [
+    { item: "society:sap", value: 4 },
+    { item: "etcetera:rubber", value: 8 },
+    { item: "etcetera:rubber_block", value: 72 },
+    { item: "nomansland:seashells", value: 12 },
+    { item: "society:hardwood", value: 32 },
+    { item: "twigs:opaline_seashell", value: 16 },
+    { item: "twigs:roseate_seashell", value: 20 },
+    { item: "twigs:bronzed_seashell", value: 32 },
+    { item: "twigs:tangerine_seashell", value: 24 },
+    { item: "society:butterfly_amber", value: 64 },
+    { item: "society:caterpillar_eggs", value: 132 },
+    { item: "society:moth_pollen", value: 128 },
+    { item: "crittersandcompanions:silk", value: 128 },
+    { item: "crittersandcompanions:dragonfly_wing", value: 2200 },
+]
+global.MISC_ARTISAN = [
+    { item: "society:battery", value: 400 },
+    { item: "society:canvas", value: 80 },
+    { item: "society:merino_wool", value: 4096 },
+    { item: "society:oak_resin", value: 128 },
+    { item: "society:pine_tar", value: 128 },
+    { item: "society:maple_syrup", value: 192 },
+    { item: "society:mystic_syrup", value: 1000 },
+    { item: "society:truffle_oil", value: 1536 },
+    { item: "society:oil", value: 112 },
+    { item: "society:flax_oil", value: 248 },
+    { item: "society:coconut_oil", value: 64 },
+];
+
 /**
  *  Logs
  * 
@@ -250,6 +292,7 @@ global.LOGS = [
     { item: "cluttered:sycamore_log", value: 8 },
     { item: "cluttered:fluorescent_maple_log", value: 10 },
 ]
+
 /**
  *   Minerals
  * 
@@ -311,6 +354,34 @@ global.MINERALS = [
     { item: "society:star_shards", geodeType: "magma", value: 512 },
     { item: "society:tigerseye", geodeType: "magma", value: 272 },
 ]
+global.MISC_GEOLOGIST = [
+    { item: "society:geode", value: 16 },
+    { item: "society:frozen_geode", value: 32 },
+    { item: "society:magma_geode", value: 48 },
+    { item: "society:omni_geode", value: 128 },
+    { item: "quark:diamond_heart", value: 752 },
+    { item: "quark:red_corundum", value: 32 },
+    { item: "quark:red_corundum_cluster", value: 16 },
+    { item: "quark:orange_corundum", value: 32 },
+    { item: "quark:orange_corundum_cluster", value: 16 },
+    { item: "quark:yellow_corundum", value: 32 },
+    { item: "quark:yellow_corundum_cluster", value: 16 },
+    { item: "quark:green_corundum", value: 32 },
+    { item: "quark:green_corundum_cluster", value: 16 },
+    { item: "quark:blue_corundum", value: 32 },
+    { item: "quark:blue_corundum_cluster", value: 16 },
+    { item: "quark:indigo_corundum", value: 32 },
+    { item: "quark:indigo_corundum_cluster", value: 16 },
+    { item: "quark:violet_corundum", value: 32 },
+    { item: "quark:violet_corundum_cluster", value: 16 },
+    { item: "quark:white_corundum", value: 32 },
+    { item: "quark:white_corundum_cluster", value: 16 },
+    { item: "quark:black_corundum", value: 32 },
+    { item: "quark:black_corundum_cluster", value: 16 },
+    { item: "minecraft:golden_apple", value: 128 },
+];
+
+
 /**
  *   Gems
  * 
@@ -339,7 +410,35 @@ global.GEMS = [
     { item: "society:spinel", generateItem: true, value: 1024 },
     { item: "society:prismatic_shard", storageBlock: "society:prismatic_shard_block", generateItem: true, value: 2048 },
 ]
-
+/**
+ *   Metals
+ * 
+ *  Used for: 
+ * 
+ * Valid Properties:
+ * @property {string} item - Item ID
+ * @property {string} storageBlock - Raw/storage block
+ * @property {string} ingot - Ingot
+ * @property {string} ingotBlock - Smeleted ingot block
+ * @property {number} value - Base Sell value
+ * 
+ */
+global.METALS = [
+    { item: "minecraft:raw_copper", value: 4, storageBlock: "minecraft:raw_copper_block", ingot: "minecraft:copper_ingot", ingotBlock: "minecraft:copper_block" },
+    { item: "minecraft:raw_iron", value: 8, storageBlock: "minecraft:raw_iron_block", ingot: "minecraft:iron_ingot", ingotBlock: "minecraft:iron_block" },
+    { item: "minecraft:coal", value: 6, storageBlock: "minecraft:coal_block" },
+    { item: "minecraft:raw_gold", value: 16, storageBlock: "minecraft:raw_gold_block", ingot: "minecraft:gold_ingot", ingotBlock: "minecraft:gold_block" },
+    { item: "create:raw_zinc", value: 10, storageBlock: "create:raw_zinc_block", ingot: "create:zinc_ingot", ingotBlock: "create:zinc_block" },
+    { item: "minecraft:redstone", value: 12, storageBlock: "minecraft:redstone_block" },
+    { item: "minecraft:quartz", value: 8 },
+    { item: "minecraft:quartz_block", value: 32 },
+    { item: "oreganized:raw_lead", value: 48, storageBlock: "oreganized:raw_lead_block", ingot: "oreganized:lead_ingot", ingotBlock: "oreganized:lead_block" },
+    { item: "society:sparkstone", value: 16 },
+    { item: "oreganized:raw_silver", value: 64, storageBlock: "oreganized:raw_silver_block", ingot: "oreganized:silver_ingot", ingotBlock: "oreganized:silver_block" },
+    { item: "minecraft:netherite_scrap", value: 1024 },
+    { item: "plentifulponds:oceanite", value: 284 },
+    { item: "plentifulponds:oceanite_cluster", value: 2556 },
+]
 /**
  *   Artifacts
  * 
@@ -379,18 +478,245 @@ global.ARTIFACTS = [
     { item: "society:red_wrench", value: 233 },
 ];
 
-global.getSaleData = (value, processors) => {
+global.BUGS = [
+    { item: "minecraft:bee", value: 32 },
+    { item: "minecraft:cave_spider", value: 24 },
+    { item: "minecraft:endermite", value: 418 },
+    { item: "minecraft:silverfish", value: 32 },
+    { item: "minecraft:spider", value: 16 },
+    { item: "wildernature:termite", value: 10 },
+    { item: "crittersandcompanions:dragonfly", value: 80 },
+    { item: "crittersandcompanions:jumping_spider", value: 4096 },
+    { item: "crittersandcompanions:ladybug", value: 22 },
+    { item: "crittersandcompanions:leaf_insect", value: 64 },
+    { item: "crittersandcompanions:roly_poly", value: 45 },
+    { item: "crittersandcompanions:snail", value: 256 },
+    { item: "crittersandcompanions:stag_beetle", value: 200 },
+    { item: "crittersandcompanions:stick_bug", value: 120 },
+    { item: "crittersandcompanions:weevil", value: 64 },
+];
+
+global.LONGWINGS = [
+    { variant: "monarch", rarity: 12, size: "normal", type: "butterfly" },
+    { variant: "giant_swallowtail", rarity: 7, size: "larger", type: "butterfly" },
+    { variant: "glasswing", rarity: 4, size: "normal", type: "butterfly" },
+    { variant: "blue_morpho", rarity: 4, size: "larger", type: "butterfly" },
+    { variant: "cabbage_white", rarity: 9, size: "small", type: "butterfly" },
+    { variant: "common_blue", rarity: 8, size: "small", type: "butterfly" },
+    { variant: "orange_tip", rarity: 8, size: "small", type: "butterfly" },
+    { variant: "sleepy_orange", rarity: 7, size: "small", type: "butterfly" },
+    { variant: "zebra", rarity: 12, size: "normal", type: "butterfly" },
+    { variant: "julia", rarity: 10, size: "normal", type: "butterfly" },
+    // { variant: "giant_owl", rarity: 8, size: "normal", type: "butterfly" },
+    { variant: "queen", rarity: 8, size: "normal", type: "butterfly" },
+    { variant: "swallowtail", rarity: 7, size: "normal", type: "butterfly" },
+    { variant: "common_leopard", rarity: 7, size: "normal", type: "butterfly" },
+    { variant: "postman", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "shoemaker", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "malabar_banded_peacock", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "ruddy_daggerwing", rarity: 5, size: "small", type: "butterfly" },
+    { variant: "king_crow", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "hebes_pink_forester", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "red_spotted_purple", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "malachite", rarity: 7, size: "normal", type: "butterfly" },
+    { variant: "giant_glasswing", rarity: 4, size: "larger", type: "butterfly" },
+    { variant: "tailed_jay", rarity: 4, size: "normal", type: "butterfly" },
+    { variant: "comma", rarity: 8, size: "small", type: "butterfly" },
+    { variant: "sara_longwing", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "statira", rarity: 9, size: "normal", type: "butterfly" },
+    { variant: "rajah_brookes_birdwing", rarity: 4, size: "larger", type: "butterfly" },
+    { variant: "purple_king_shoemaker", rarity: 4, size: "normal", type: "butterfly" },
+    { variant: "dark_blue_tiger", rarity: 3, size: "normal", type: "butterfly" },
+    { variant: "archduke", rarity: 5, size: "small", type: "butterfly" },
+    { variant: "long_tailed_skipper", rarity: 7, size: "small", type: "butterfly" },
+    { variant: "white_peacock", rarity: 8, size: "small", type: "butterfly" },
+    { variant: "dart_skipper", rarity: 9, size: "small", type: "butterfly" },
+    { variant: "plum_judy", rarity: 7, size: "small", type: "butterfly" },
+    { variant: "plain_blue_crow", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "common_birdwing", rarity: 5, size: "larger", type: "butterfly" },
+    { variant: "zebra_swallowtail", rarity: 4, size: "normal", type: "butterfly" },
+    { variant: "sulphur", rarity: 6, size: "normal", type: "butterfly" },
+    { variant: "painted_lady", rarity: 12, size: "small", type: "butterfly" },
+    { variant: "small_copper", rarity: 7, size: "small", type: "butterfly" },
+    { variant: "malay_lacewing", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "olivewing", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "novice", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "peacock", rarity: 7, size: "small", type: "butterfly" },
+    { variant: "pearl_bordered_fritillary", rarity: 7, size: "small", type: "butterfly" },
+    { variant: "gold_banded_forester", rarity: 4, size: "larger", type: "butterfly" },
+    { variant: "atala", rarity: 7, size: "small", type: "butterfly" },
+    { variant: "pink_spotted_cattleheart", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "queen_alexandra_birdwing", rarity: 2, size: "larger", type: "butterfly" },
+    { variant: "marble", rarity: 7, size: "small", type: "butterfly" },
+    { variant: "monk_skipper", rarity: 7, size: "small", type: "butterfly" },
+    { variant: "large_tree_nymph", rarity: 4, size: "normal", type: "butterfly" },
+    { variant: "brimstone", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "black_swallowtail", rarity: 7, size: "normal", type: "butterfly" },
+    { variant: "ludlows_bhutan_swallowtail", rarity: 3, size: "larger", type: "butterfly" },
+    { variant: "great_purple_emperor", rarity: 5, size: "normal", type: "butterfly" },
+    { variant: "blue_pansy", rarity: 7, size: "normal", type: "butterfly" },
+    // { variant: "green_hairstreak", rarity: 7, size: "small", type: "butterfly" },
+    { variant: "mourning_cloak", rarity: 5, size: "small", type: "butterfly" },
+    { variant: "tropical_leafwing", rarity: 3, size: "normal", type: "butterfly" },
+    // { variant: "yellow_spotted_skipper", rarity: 4, size: "small", type: "butterfly" },
+    // { variant: "mangrove_skipper", rarity: 4, size: "small", type: "butterfly" },
+    { variant: "small_white_wave", rarity: 15, size: "small", type: "moth" },
+    { variant: "salt_marsh", rarity: 10, size: "normal", type: "moth" },
+    { variant: "tiger", rarity: 8, size: "normal", type: "moth" },
+    { variant: "rosy_maple", rarity: 6, size: "small", type: "moth" },
+    // { variant: "apamea", rarity: 15, size: "normal", type: "moth" }, 
+    { variant: "scarlet_bodied_wasp", rarity: 5, size: "normal", type: "moth" },
+    { variant: "luna", rarity: 4, size: "normal", type: "moth" },
+    { variant: "atlas", rarity: 1, size: "larger", type: "moth" },
+    { variant: "madagascan_sunset", rarity: 2, size: "larger", type: "moth" },
+    { variant: "cecropia", rarity: 4, size: "larger", type: "moth" },
+    { variant: "false_tiger", rarity: 10, size: "normal", type: "moth" },
+    { variant: "hummingbird_clearwing", rarity: 7, size: "small", type: "moth" },
+    { variant: "japanese_silk", rarity: 5, size: "normal", type: "moth" },
+    { variant: "marbled_emperor", rarity: 4, size: "normal", type: "moth" },
+    { variant: "imperial", rarity: 4, size: "normal", type: "moth" },
+    { variant: "oak_beauty", rarity: 9, size: "small", type: "moth" },
+    { variant: "dark_bordered_beauty", rarity: 5, size: "small", type: "moth" },
+    { variant: "silk", rarity: 6, size: "normal", type: "moth" },
+    // { variant: "mother_of_pearl", rarity: 5, size: "small", type: "moth" },
+    { variant: "july_belle", rarity: 7, size: "small", type: "moth" },
+    { variant: "omiza", rarity: 3, size: "normal", type: "moth" },
+    { variant: "chickweed", rarity: 8, size: "small", type: "moth" },
+    // { variant: "feathered_thorn", rarity: 5, size: "normal", type: "moth" },
+    { variant: "owl", rarity: 3, size: "larger", type: "moth" },
+    // { variant: "brown_scoopwing", rarity: 4, size: "small", type: "moth" },
+    { variant: "small_emerald", rarity: 5, size: "small", type: "moth" },
+    // { variant: "red_carpet", rarity: 6, size: "small", type: "moth" },
+    // { variant: "arched_hooktip", rarity: 6, size: "normal", type: "moth" },
+    // { variant: "small_emperor", rarity: 5, size: "small", type: "moth" },
+    { variant: "comet", rarity: 6, size: "larger", type: "moth" }
+];
+/**
+ *   Fish
+ * 
+ *  Used for: Item generation
+ * 
+ * Valid Properties:
+ * @property {string} item - Item ID
+ * @property {number} value - Sell value
+ * 
+ */
+global.FISH = [
+    { item: "starcatcher:blue_herring", value: 20 },
+    { item: "starcatcher:driftfin", value: 20 },
+    { item: "starcatcher:bluegigi", value: 16 },
+    { item: "starcatcher:silverveil_perch", value: 20 },
+    { item: "unusualfishmod:raw_sneep_snorp", value: 22 },
+    { item: "minecraft:salmon", value: 24 },
+    { item: "starcatcher:dusktail_snapper", value: 24 },
+    { item: "starcatcher:agave_bream", value: 40 },
+    { item: "starcatcher:pale_carp", value: 40 },
+    { item: "starcatcher:hollowbelly_darter", value: 48 },
+    { item: "starcatcher:petal_bass", value: 40 },
+    { item: "minecraft:cod", value: 20 },
+    { item: "unusualfishmod:raw_beaked_herring", value: 52 },
+    { item: "unusualfishmod:raw_picklefish", value: 48 },
+    { item: "starcatcher:crystalback_boreal", value: 56 },
+    { item: "starcatcher:rose_siamese_fish", value: 64 },
+    { item: "starcatcher:pink_koi", value: 64 },
+    { item: "minecraft:tropical_fish", value: 72 },
+    { item: "starcatcher:redscaled_tuna", value: 80 },
+    { item: "starcatcher:downfall_bream", value: 88 },
+    { item: "minecraft:pufferfish", value: 92 },
+    { item: "starcatcher:carpenjoe", value: 96 },
+    { item: "unusualfishmod:raw_forkfish", value: 96 },
+    { item: "unusualfishmod:raw_frosty_fin", value: 96 },
+    { item: "starcatcher:dripfin", value: 112 },
+    { item: "unusualfishmod:raw_sailor_barb", value: 112 },
+    { item: "starcatcher:frostgill_chub", value: 120 },
+    { item: "starcatcher:deepjaw_herring", value: 128 },
+    { item: "unusualfishmod:raw_aero_mono", value: 128 },
+    { item: "starcatcher:shadowfin", value: 136 },
+    { item: "starcatcher:sludge_catfish", value: 144 },
+    { item: "unusualfishmod:raw_bark_angelfish", value: 144 },
+    { item: "unusualfishmod:raw_drooping_gourami", value: 176 },
+    { item: "unusualfishmod:raw_demon_herring", value: 192 },
+    { item: "starcatcher:bigeye_tuna", value: 192 },
+    { item: "unusualfishmod:raw_triple_twirl_pleco", value: 208 },
+    { item: "starcatcher:ironjaw_herring", value: 208 },
+    { item: "starcatcher:lush_pike", value: 224 },
+    { item: "unusualfishmod:raw_blind_sailfin", value: 224 },
+    { item: "starcatcher:garnet_mackerel", value: 232 },
+    { item: "starcatcher:sporefish", value: 264 },
+    { item: "starcatcher:shroomfish", value: 264 },
+    { item: "unusualfishmod:raw_amber_goby", value: 288 },
+    { item: "starcatcher:mirage_carp", value: 288 },
+    { item: "unusualfishmod:raw_copperflame_anthias", value: 320 },
+    { item: "unusualfishmod:raw_circus_fish", value: 320 },
+    { item: "crittersandcompanions:koi_fish", value: 340 },
+    { item: "unusualfishmod:raw_hatchetfish", value: 352 },
+    { item: "unusualfishmod:raw_spindlefish", value: 368 },
+    { item: "starcatcher:rainfin", value: 112 },
+    // { item: "society:neptuna", value: 384 },
+    { item: "starcatcher:sandtail", value: 400 },
+    { item: "unusualfishmod:raw_eyelash", value: 480 },
+    { item: "unusualfishmod:raw_duality_damselfish", value: 448 },
+    { item: "starcatcher:cryospine", value: 80 },
+    { item: "starcatcher:frostjaw_trout", value: 64 },
+    { item: "starcatcher:blue_crystal_fin", value: 300 },
+    { item: "starcatcher:frostbit_jelly", value: 220 },
+    { item: "starcatcher:crystalback_sturgeon", value: 40 },
+    { item: "starcatcher:blue_ice_pike", value: 130 },
+    // Overworld Lava
+    { item: "starcatcher:pyrotrout", value: 128 },
+    { item: "starcatcher:scalding_pike", value: 224 },
+    { item: "starcatcher:embergill", value: 312 },
+    { item: "starcatcher:obidontiee", value: 412 },
+    { item: "starcatcher:scorched_bloodsucker", value: 512 },
+    // Overworld Underground
+    { item: "starcatcher:stonefish", value: 160 },
+    { item: "starcatcher:the_quarrish", value: 172 },
+    { item: "starcatcher:deepslatefish", value: 200 },
+    { item: "starcatcher:fossilized_angelfish", value: 256 },
+    { item: "starcatcher:geode_eel", value: 324 },
+    // NYI
+    { item: "starcatcher:magma_fish", value: 408 },
+    { item: "starcatcher:glowstone_pufferfish", value: 264 },
+    { item: "starcatcher:glowstone_seeker", value: 620 },
+    { item: "starcatcher:black_eel", value: 666 },
+    { item: "starcatcher:willish", value: 408 },
+    // Legendary
+    { item: "starcatcher:gold_fan", value: 512 },
+    { item: "starcatcher:suneater", value: 448 },
+    { item: "starcatcher:lightning_bass", value: 112 },
+];
+
+global.getSaleData = (value, processors, customProcessor) => {
+    let resolvedProcessors = [
+        {
+            "type": "selling_bin:quality_foods_processor",
+            "quality_type": {
+                "quality_food:diamond": 2.0,
+                "quality_food:gold": 1.5,
+                "quality_food:iron": 1.25
+            }
+        }
+    ]
+    if (processors.includes("wine")) {
+        resolvedProcessors.push({
+            "type": "society:brew_level_processor",
+            "brew_level_multiplier": {
+                "0": 0.25,
+                "1": 0.5,
+                "2": 0.75,
+                "3": 1.0,
+                "4": 2.0,
+                "5": 3.0,
+                "6": 4.0
+            }
+        });
+    }
+    if (customProcessor) {
+        resolvedProcessors.push(customProcessor)
+    }
     return {
         "base_value": value,
-        "processors": [
-            {
-                "type": "selling_bin:quality_foods_processor",
-                "quality_type": {
-                    "quality_food:diamond": 2.0,
-                    "quality_food:gold": 1.5,
-                    "quality_food:iron": 1.25
-                }
-            }
-        ]
+        "processors": resolvedProcessors
     }
 }
+

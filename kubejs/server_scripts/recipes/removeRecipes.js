@@ -65,22 +65,6 @@ ServerEvents.recipes((event) => {
     "betterarcheology:iron_brush",
     "betterarcheology:diamond_brush",
     "minecraft:netherite_brush_smithing",
-    "aquaculture:neptunium_sword",
-    "aquaculture:neptunium_pickaxe",
-    "aquaculture:neptunium_fishing_rod",
-    "aquaculture:neptunium_axe",
-    "aquaculture:neptunium_shovel",
-    "aquaculture:neptunium_hoe",
-    "aquaculture:neptunium_fillet_knife",
-    "aquaculture:stone_fillet_knife",
-    "aquaculture:neptunium_helmet",
-    "aquaculture:neptunium_leggings",
-    "aquaculture:neptunium_boots",
-    "aquaculture:iron_fillet_knife",
-    "aquaculture:gold_fillet_knife",
-    "aquaculture:diamond_fillet_knife",
-    "aquaculture:neptunium_chestplate",
-    "aquaculture:neptunium_bow",
     "sophisticatedbackpacks:backpack",
     "sophisticatedbackpacks:iron_backpack",
   ];
@@ -88,10 +72,58 @@ ServerEvents.recipes((event) => {
   const removedInputs = [];
 
   const removedOutputs = [
-    '@sophisticatedbackpacks',
+    '/^sophisticatedbackpacks:.*upgrade.*/',
     '/^sophisticatedstorage:.*upgrade.*/',
-    '/^sophisticatedstorage:.*downgrade.*/'
-  ];
+    '/^sophisticatedstorage:.*downgrade.*/',
+    '#c:seeds',
+    'kaleidoscope_tavern:barrel',
+    "starcatcher:amethyst_hook",
+    "starcatcher:shiny_hook",
+    "starcatcher:gold_hook",
+    "starcatcher:mossy_hook",
+    "starcatcher:stone_hook",
+    "starcatcher:split_hook",
+    "starcatcher:heavy_hook",
+    "starcatcher:vanilla_hook",
+    "starcatcher:copper_hook",
+    "starcatcher:exposed_copper_hook",
+    "starcatcher:weathered_copper_hook",
+    "starcatcher:oxidised_copper_hook",
+    "starcatcher:echoing_hook",
+    "starcatcher:frozen_hook",
+    "starcatcher:rusty_hook",
+    "starcatcher:wood_hook",
+    "starcatcher:clear_bobber",
+    "starcatcher:steady_bobber",
+    "starcatcher:dripstone_bobber",
+    "starcatcher:vanilla_bobber",
+    "starcatcher:leaf_bobber",
+    "starcatcher:slimey_bobber",
+    "starcatcher:glowing_bobber",
+    "starcatcher:golden_bobber",
+    "starcatcher:cloud_bobber",
+    "starcatcher:almighty_worm",
+    "starcatcher:seeking_worm",
+    "starcatcher:gunpowder_bait",
+    "starcatcher:cherry_bait",
+    "starcatcher:lush_bait",
+    "starcatcher:sculk_bait",
+    "starcatcher:dripstone_bait",
+    "starcatcher:murkwater_bait",
+    "starcatcher:legendary_bait",
+    "starcatcher:meteorological_bait",
+    'starcatcher:targeted_bait',
+    'starcatcher:starcatcher_rod',
+    'meadow:cheesecake_slice',
+    'meadow:cheese_tart_slice',
+    'meadow:sheep_cheese_slice',
+    'meadow:grain_cheese_slice',
+    'meadow:cheese_slice',
+    'meadow:amethyst_cheese_slice',
+    'meadow:warped_cheese_slice',
+    'meadow:buffalo_cheese_slice',
+    'meadow:goat_cheese_slice'
+  ]
 
   const removedMods = []
 
@@ -100,4 +132,6 @@ ServerEvents.recipes((event) => {
   removedInputs.forEach((input) => event.remove({ input: input }));
   removedOutputs.forEach((output) => event.remove({ output: output }));
   removedMods.forEach((mod) => event.remove({ mod: mod }));
+
+  global.FURNITURE.forEach((output) => event.remove({ output: output }));
 });

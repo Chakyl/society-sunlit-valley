@@ -1,0 +1,64 @@
+{
+  "base_chance": 0,
+  "catch_info": {
+    "fish_bucket": {
+      "identifier": "starcatcher:starcaught_lava_bucket"
+    },
+    "item": {
+      "identifier": "starcatcher:suneater"
+    }
+  },
+  "difficulty": {
+    "decay": 1.0,
+    "hp": 2000,
+    "missPenalty": 20,
+    "modifiers": [
+      {
+        "type": "starcatcher:burn_on_miss",
+        "extra_speed": 20,
+        "length": 40,
+        "ramp_time": 10
+      }
+    ],
+    "speed": 10,
+    "sweetspots": []
+  },
+  "has_guide_entry": true,
+  "rarity": "legendary",
+  "restrictions": [
+    {
+      "type": "starcatcher:dimension",
+      "dimension_entry": "society:sunlit_lands",
+      "translation_override": "dimension.society.sunlit_lands"
+    },
+    {
+      "type": "starcatcher:fluid",
+      "fluids": [
+        "minecraft:lava"
+      ],
+      "translation_override": "fluid.starcatcher.lava"
+    },
+    {
+      "type": "starcatcher:bait",
+      "baits": {
+        "starcatcher:legendary_bait": 50
+      }
+    }
+  ],
+  "size_and_weight": {
+    "average_size_cm": 100.0,
+    "average_weight_grams": 3000.0,
+    "deviation_size_cm": 10.0,
+    "deviation_weight_grams": 600.0,
+    "golden_chance": 0.02
+  },
+  "skips_minigame": false,
+  "textures": {
+    "buttons": "starcatcher:textures/gui/minigame/buttons.png",
+    "handle": "starcatcher:textures/gui/minigame/handle.png",
+    "rod": "starcatcher:textures/gui/minigame/rod.png",
+    "tank": "starcatcher:textures/gui/minigame/tanks/lava_overworld.png",
+    "treasure": "starcatcher:textures/gui/minigame/treasure.png",
+    "wheels": "starcatcher:textures/gui/minigame/wheels.png"
+  }
+}

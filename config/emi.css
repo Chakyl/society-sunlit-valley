@@ -4,7 +4,7 @@
 	/**
 	 * Whether EMI is enabled and visible.
 	 */
-	enabled: true;
+	enabled: false;
 
 	/**
 	 * Whether cheating in items is enabled.
@@ -167,7 +167,7 @@
 	/**
 	 * The pages in the left sidebar
 	 */
-	left-sidebar-pages: workstation, craftables;
+	left-sidebar-pages: workstation, favorites, craftables;
 
 	/**
 	 * The subpanels in the left sidebar

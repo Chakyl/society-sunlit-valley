@@ -36,7 +36,7 @@
     "lootr:root": {
       "title": "Lootr",
       "icon": "minecraft:chest",
-      "background": "minecraft:textures/block/dark_oak_log.png"
+      "background": "lootr:textures/block/gold_planks.png"
     },
     "meadow:main/root": {
       "title": "Welcome to Meadow!",
@@ -91,6 +91,26 @@
       "title": "Little Joys",
       "icon": "minecraft:cookie",
       "background": "minecraft:gui/advancements/backgrounds/stone"
+    },
+    "ae2:main/root": {
+      "title": "Applied Energistics",
+      "icon": "ae2:certus_quartz_crystal",
+      "background": "ae2:textures/block/sky_stone_brick.png"
+    },
+    "furniture:furniture/root": {
+      "title": "Home Sweet Home",
+      "icon": "furniture:sofa_red",
+      "background": "furniture:textures/block/curtain_red_middle.png"
+    },
+    "species:species/root": {
+      "title": "Species",
+      "icon": "species:tab",
+      "background": "species:textures/gui/advancements/backgrounds/species.png"
+    },
+    "starcatcher:root": {
+      "title": "Starcatcher",
+      "icon": "starcatcher:starcatcher_rod",
+      "background": "minecraft:textures/block/dark_prismarine.png"
     }
   }
 }

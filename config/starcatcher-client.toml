@@ -1,13 +1,16 @@
+#Shifts when minigame hits are registered, to make up for input or display delay
 # Default: 0.0
 # Range: -20.0 ~ 20.0
 hit_delay = 0.0
 #If enabled the new fish notifications will be removed when hovering on the index, instead of only when visiting the specific fish entry
 remove_notif_on_hover = true
+#Units used to show fish size and weight
 #Allowed Values: METRIC, IMPERIAL, CHEESEBURGER, DEVELOPER, BANANA, DUCK, SPACE_WHALE, SCIENTIFIC
 units = "METRIC"
+#Order of the fish entries in the guide
 #Allowed Values: ALPHABETICAL_UP, ALPHABETICAL_DOWN, MOD_UP, MOD_DOWN, RARITY_UP, RARITY_DOWN, CAUGHT_UP, CAUGHT_DOWN, CAUGHT_GOLDEN_UP, CAUGHT_GOLDEN_DOWN
-sort = "ALPHABETICAL_DOWN"
-#Should play the hit sound
+sort = "CAUGHT_UP"
+#Should missing a sweet-spot play the miss sound
 enable_miss_sound = true
 #Shows a bunch of extra text info during the minigame for debugging
 debug = false
@@ -19,41 +22,55 @@ overlay_update_frequency = 1000
 enable_hit_sounds = true
 #Controls whether villager sounds for winning and losing the minigame should play. Does not affect tackle skins with custom sounds.
 enable_villager_sound = true
+#Shows the caught fish, its size, weight and percentile above the hotbar after catching a fish
+show_caught_fish_overlay = true
 
 [ui_settings]
+	#Horizontal offset of the fishing minigame
 	# Default: 0.0
 	# Range: -10000.0 ~ 10000.0
 	minigame_x_offset = 0.0
+	#Vertical offset of the fishing minigame
 	# Default: 0.0
 	# Range: -10000.0 ~ 10000.0
 	minigame_y_offset = 0.0
+	#Scale of the fishing minigame
 	# Default: 1.5
 	# Range: 0.1 ~ 6.0
 	minigame_scale = 1.5
+	#Horizontal offset of the tournament overlay
 	# Default: 0.0
 	# Range: -10000.0 ~ 10000.0
 	tournament_x_offset = 0.0
+	#Vertical offset of the tournament overlay
 	# Default: 0.0
 	# Range: -10000.0 ~ 10000.0
 	tournament_y_offset = 0.0
+	#Scale of the tournament overlay
 	# Default: 1.0
 	# Range: -10000.0 ~ 10000.0
 	tournament_scale = 1.0
+	#Horizontal offset of the fish radar overlay
 	# Default: 0.0
 	# Range: -10000.0 ~ 10000.0
 	radar_x_offset = 0.0
+	#Vertical offset of the fish radar overlay
 	# Default: 80.0
 	# Range: -10000.0 ~ 10000.0
 	radar_y_offset = 80.0
+	#Scale of the fish radar overlay
 	# Default: 1.0
 	# Range: -10000.0 ~ 10000.0
 	radar_scale = 1.0
+	#Horizontal offset of the fish tracker overlay
 	# Default: 0.0
 	# Range: -10000.0 ~ 10000.0
 	tracker_x_offset = 0.0
+	#Vertical offset of the fish tracker overlay
 	# Default: -50.0
 	# Range: -10000.0 ~ 10000.0
 	tracker_y_offset = -50.0
+	#Scale of the fish tracker overlay
 	# Default: 1.0
 	# Range: -10000.0 ~ 10000.0
 	tracker_scale = 1.0

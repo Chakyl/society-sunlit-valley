@@ -1,0 +1,37 @@
+{
+	"forage": [
+		{
+			"chance": 0.33,
+			"hearts_required": 3,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "society:fine_wool"
+				}
+			]
+		},
+		{
+			"chance": 0.16,
+			"hearts_required": 5,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "minecraft:rabbit_foot"
+				}
+			]
+		},
+		{
+			"chance": 0.01,
+			"hearts_required": 10,
+			"quality": null,
+			"item": [
+				{
+					"count": 1,
+					"id": "wildernature:bunny_stalker_banner"
+				}
+			]
+		}
+	]
+}

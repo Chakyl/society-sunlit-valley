@@ -1,0 +1,163 @@
+{
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "society:wooden_fishing_crate",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "society:mossy_fishing_crate",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nautilus_shell",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "society:bluegigi_meridian"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "unusualfishmod:ripper_tooth",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 4.0,
+                "min": 2.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:prismarine_crystals",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "society:aquamarine",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:scute",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:heart_of_the_sea"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "society:wet_weekly"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "numismatics:crown",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "society:artifact_trove"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "twigs:tangerine_seashell",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "twigs:roseate_seashell",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "twigs:opaline_seashell",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "twigs:bronzed_seashell",
+          "weight": 4
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 3.0,
+                "min": 1.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "crabbersdelight:pearl",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 3.0,
+                "min": 1.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:raw_gold",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": {
+                "type": "minecraft:uniform",
+                "max": 3.0,
+                "min": 1.0
+              },
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "beachparty:seashell",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "society:aquamagical_dust"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "numismatics:crown"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

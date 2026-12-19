@@ -6,8 +6,8 @@
     "animal_owner": true,
     "harvest_tool.effective_tool": true,
     "energy_storage.style": "PROGRESS_BAR",
-    "item_storage.normal_amount": 9,
     "item_storage": true,
+    "item_storage.normal_amount": 9,
     "harvest_tool": true,
     "armor_stand": true,
     "fluid_storage.detailed": false,
@@ -18,7 +18,7 @@
     "tnt_stability": true,
     "item_storage.items_per_line": 9,
     "item_frame": true,
-    "crop_progress": false,
+    "crop_progress": true,
     "command_block": true,
     "mob_growth": true,
     "waxed": true,
@@ -52,6 +52,11 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "splendid_slimes": {
+    "splendid_slime": true,
+    "slime_spawner": true,
+    "slime_incubator": true
+  },
   "treechop": {
     "plugin": true,
     "show_tree_block_counts": true,
@@ -77,6 +82,12 @@
   "ftbquests": {
     "barrier": true
   },
+  "plentifulponds": {
+    "fish_pond": true
+  },
+  "artisan_machines": {
+    "machine_time": true
+  },
   "jade": {
     "coordinates.rel": false,
     "registry_name.special": false,
@@ -88,8 +99,16 @@
     "block_properties": false,
     "mod_name": true
   },
+  "husbandry": {
+    "animal_info": true
+  },
+  "redomesticate": {
+    "collar_tag": true,
+    "pet_owner": true
+  },
   "quality_food": {
-    "quality": true
+    "quality_block": true,
+    "quality_mob": true
   },
   "balm": {
     "jade": true
@@ -98,8 +117,17 @@
     "armory": true,
     "drawer": true
   },
-  "create_mobile_packages": {
-    "bee_port": true
+  "ae2": {
+    "part_icon": true,
+    "charger": true,
+    "debug": true,
+    "part_tooltip": true,
+    "grid_node_state": true,
+    "pattern_provider": true,
+    "part_mod_name": true,
+    "power_storage": true,
+    "crafting_monitor": true,
+    "part_name": true
   },
   "jadeaddons": {
     "equipment_requirement": ""
@@ -114,24 +142,20 @@
   "sunrisegardening": {
     "crop_info": true
   },
+  "untitledduckmod": {
+    "lay_egg": true,
+    "next_eat": true
+  },
   "quark": {
     "oretoise_eating_cooldown": true
   },
   "supplementaries": {
     "hat_stand": true
   },
-  "untitledduckmod": {
-    "lay_egg": true,
-    "next_eat": true
-  },
   "kaleidoscope_tavern": {
     "barrel": true
   },
   "waystones": {
     "waystone": true
-  },
-  "item_descriptions": {
-    "block_descriptions": true,
-    "entity_descriptions": true
   }
 }

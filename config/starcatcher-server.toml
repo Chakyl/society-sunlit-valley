@@ -2,29 +2,30 @@
 give_guide = false
 #Enables/disables the ability to bonemeal block for worms.
 enable_worms = false
+#Enables/disables the fishing minigame
 enable_minigame = true
 #Enables/disables fishes caught being unlocked for all online team members.
 #Offline players won't be awarded the entry.
 enable_ftb_team_sharing = false
 #Adjusts the vanishing rate, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 vanishing_rate_multiplier = 1.0
 #Adjusts the moving sweet-spots speed, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 moving_speed_multiplier = 1.0
 #Adjusts the penalty for missing rate, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 penalty_multiplier = 1.0
 #Adjusts the fish decay rate, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 decay_multiplier = 1.0
 #Adjusts the fish's HP, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 hp_multiplier = 1.0
 #Hides entries in the guide book until one has been caught.
 hide_entries_until_found = true
@@ -53,14 +54,14 @@ fish_percentile_size_max_scale = 1.5
 # Range: 0.0 ~ 100.0
 fish_percentile_size_min_scale = 0.5
 #Sets the maximum number of fishes the tackle box can store in its 'infinite slot'
-# Default: 900
-# Range: 0 ~ 999
+# Default: 99999
+# Range: 0 ~ 99999
 max_tackle_box_fish_storage = 900
 #Award rod & guide the first time a player fishes with a vanilla fishing rod
 give_rod = true
 #Adjusts the handle speed, useful if you want to adjust the fishes' difficulty globally.
 # Default: 1.0
-# Range: 0.0 ~ 100.0
+# Range: 0.0 ~ 10.0
 handle_speed_multiplier = 1.0
 #Hides the treasure item during minigame
 hide_treasures = true
@@ -72,3 +73,11 @@ enable_rod_durability = false
 allow_guide_keybind = true
 #Whether players should see and access the guide help pages
 enable_guide_help_pages = true
+#If enabled each golden fish can only be caught once per player. If disabled golden fish can be caught again.
+single_golden_catch = true
+#Base cooldown in ticks between fish movements in the aquarium, a random 0-99 ticks is added on top
+# Default: 20
+# Range: 0 ~ 12000
+aquarium_fish_movement_cooldown = 20
+#Disables the vanilla rod, it can still be used for crafting
+disable_vanilla_rod = true

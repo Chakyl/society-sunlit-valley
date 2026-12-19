@@ -1382,31 +1382,31 @@
   },
   "BlocksNBT": {
     "1": {
-      "x\u003d4,y\u003d1,z\u003d10": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:decorated_pot\",sherds:[\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\"],trim:\"minecraft:air\",trim_pattern:\"clayworks:base\",x:303,y:-59,z:-7}",
-      "x\u003d14,y\u003d1,z\u003d5": "{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:\"windswept:blue_rose_bush\"}],TrackedData:{},id:\"vinery:storage\",size:1,x:313,y:-59,z:-12}",
-      "x\u003d12,y\u003d1,z\u003d10": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:decorated_pot\",sherds:[\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\"],trim:\"minecraft:air\",trim_pattern:\"clayworks:base\",x:311,y:-59,z:-7}",
-      "x\u003d14,y\u003d1,z\u003d8": "{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:\"windswept:blue_rose_bush\"}],TrackedData:{},id:\"vinery:storage\",size:1,x:313,y:-59,z:-9}"
+      "x\u003d4,y\u003d1,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{sherds:[\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\"],trim:\"minecraft:air\",trim_pattern:\"clayworks:base\"}\u003c/nbt\u003e",
+      "x\u003d14,y\u003d1,z\u003d5": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[{Count:1b,Slot:0b,id:\"windswept:blue_rose_bush\"}],size:1}\u003c/nbt\u003e",
+      "x\u003d12,y\u003d1,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{sherds:[\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\"],trim:\"minecraft:air\",trim_pattern:\"clayworks:base\"}\u003c/nbt\u003e",
+      "x\u003d14,y\u003d1,z\u003d8": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[{Count:1b,Slot:0b,id:\"windswept:blue_rose_bush\"}],size:1}\u003c/nbt\u003e"
     },
     "3": {
-      "x\u003d14,y\u003d3,z\u003d7": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:2,x:313,y:-57,z:-10}",
-      "x\u003d14,y\u003d3,z\u003d6": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:2,x:313,y:-57,z:-11}"
+      "x\u003d14,y\u003d3,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:2}\u003c/nbt\u003e",
+      "x\u003d14,y\u003d3,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:2}\u003c/nbt\u003e"
     },
     "6": {
-      "x\u003d13,y\u003d6,z\u003d3": "{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:\"windswept:blue_rose_bush\"}],TrackedData:{},id:\"vinery:storage\",size:1,x:312,y:-54,z:-14}",
-      "x\u003d13,y\u003d6,z\u003d5": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:decorated_pot\",sherds:[\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\"],trim:\"minecraft:air\",trim_pattern:\"clayworks:base\",x:312,y:-54,z:-12}",
-      "x\u003d3,y\u003d6,z\u003d10": "{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:\"windswept:blue_rose_bush\"}],TrackedData:{},id:\"vinery:storage\",size:1,x:302,y:-54,z:-7}",
-      "x\u003d4,y\u003d6,z\u003d8": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:2,x:303,y:-54,z:-9}",
-      "x\u003d3,y\u003d6,z\u003d3": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:2,x:302,y:-54,z:-14}",
-      "x\u003d8,y\u003d6,z\u003d10": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:307,y:-54,z:-7}",
-      "x\u003d8,y\u003d6,z\u003d9": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:307,y:-54,z:-8}",
-      "x\u003d3,y\u003d6,z\u003d8": "{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:\"windswept:blue_rose_bush\"}],TrackedData:{},id:\"vinery:storage\",size:1,x:302,y:-54,z:-9}",
-      "x\u003d4,y\u003d6,z\u003d3": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:2,x:303,y:-54,z:-14}",
-      "x\u003d4,y\u003d6,z\u003d10": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:2,x:303,y:-54,z:-7}"
+      "x\u003d13,y\u003d6,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[{Count:1b,Slot:0b,id:\"windswept:blue_rose_bush\"}],size:1}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d6,z\u003d5": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{sherds:[\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\"],trim:\"minecraft:air\",trim_pattern:\"clayworks:base\"}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d6,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[{Count:1b,Slot:0b,id:\"windswept:blue_rose_bush\"}],size:1}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d6,z\u003d8": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:2}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d6,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:2}\u003c/nbt\u003e",
+      "x\u003d8,y\u003d6,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d8,y\u003d6,z\u003d9": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d6,z\u003d8": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[{Count:1b,Slot:0b,id:\"windswept:blue_rose_bush\"}],size:1}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d6,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:2}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d6,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:2}\u003c/nbt\u003e"
     },
     "7": {
-      "x\u003d7,y\u003d7,z\u003d6": "{ForgeCaps:{},TrackedData:{},id:\"herbalbrews:drink_block_entity\",x:306,y:-53,z:-11}",
-      "x\u003d7,y\u003d7,z\u003d9": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"vinery:storage\",size:1,x:306,y:-53,z:-8}",
-      "x\u003d8,y\u003d7,z\u003d6": "{TrackedData:{},id:\"etched:radio\",x:307,y:-53,z:-11}"
+      "x\u003d7,y\u003d7,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d7,y\u003d7,z\u003d9": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:1}\u003c/nbt\u003e",
+      "x\u003d8,y\u003d7,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     }
   }
 }

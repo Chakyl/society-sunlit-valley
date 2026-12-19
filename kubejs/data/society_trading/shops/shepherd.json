@@ -1,7 +1,11 @@
 {
   "shop_id": "shepherd",
-  "name": { "translate": "shop.society_trading.shepherd" },
-  "texture": "dialog:textures/portraits/shepherd",
+  "name": {
+    "translate": "shop.society_trading.shepherd"
+  },
+  "appearance": {
+    "texture": "dialog:textures/portraits/shepherd"
+  },
   "villager_profession": "shepherd",
   "stage_required": "invited_shepherd",
   "selector_weight": -97,
@@ -14,7 +18,7 @@
   "trades": [
     {
       "offer": {
-        "id": "society:animal_feed",
+        "id": "husbandry:feed",
         "count": 1
       },
       "request": {
@@ -26,28 +30,51 @@
     },
     {
       "offer": {
-        "id": "patchouli:guide_book",
-        "count": 1,
-        "nbt": "{\"patchouli:book\":\"patchouli:almanac\"}"
-      },
-      "request": {
-        "id": "numismatics:cog",
-        "count": 1
-      },
-      "numismatics_cost": 64,
-      "trade_id": "shepherd_guide_book_for_cog"
-    },
-    {
-      "offer": {
-        "id": "society:feeding_trough",
+        "id": "society:placeholder",
         "count": 1
       },
       "request": {
         "id": "numismatics:sun",
         "count": 1
       },
+      "stage_required": "husbandry_lvl_1",
+      "unlock_description": {
+        "translate": "jei.society_trading.husbandry_lvl_1"
+      },
       "numismatics_cost": 4096,
       "trade_id": "shepherd_feeding_trough_for_bevel"
+    },
+    {
+      "offer": {
+        "id": "husbandry:barn_manager",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 3
+      },
+      "stage_required": "husbandry_lvl_2",
+      "unlock_description": {
+        "translate": "jei.society_trading.husbandry_lvl_2"
+      },
+      "numismatics_cost": 12288,
+      "trade_id": "shepherd_barn_manager"
+    },
+    {
+      "offer": {
+        "id": "husbandry:coop_manager",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:sun",
+        "count": 2
+      },
+      "stage_required": "husbandry_lvl_2",
+      "unlock_description": {
+        "translate": "jei.society_trading.husbandry_lvl_2"
+      },
+      "numismatics_cost": 8192,
+      "trade_id": "shepherd_coop_manager"
     },
     {
       "offer": {
@@ -63,7 +90,7 @@
     },
     {
       "offer": {
-        "id": "moblassos:diamond_lasso",
+        "id": "society:placeholder",
         "count": 1
       },
       "request": {
@@ -75,7 +102,7 @@
     },
     {
       "offer": {
-        "id": "society:milk_pail",
+        "id": "husbandry:milk_pail",
         "count": 1
       },
       "request": {
@@ -118,6 +145,10 @@
         "id": "numismatics:sun",
         "count": 2
       },
+      "stage_required": "husbandry_lvl_4",
+      "unlock_description": {
+        "translate": "jei.society_trading.husbandry_lvl_4"
+      },
       "numismatics_cost": 8192,
       "trade_id": "slime_vac_for_sun"
     },
@@ -129,6 +160,10 @@
       "request": {
         "id": "numismatics:crown",
         "count": 6
+      },
+      "stage_required": "husbandry_lvl_4",
+      "unlock_description": {
+        "translate": "jei.society_trading.husbandry_lvl_4"
       },
       "numismatics_cost": 3072,
       "trade_id": "shepherd_magic_shears_for_crown"

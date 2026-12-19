@@ -9,6 +9,7 @@ StartupEvents.registry("item", (e) => {
         "yard_work_yearly",
         "husbandry_hourly",
         "mining_monthly",
+        "foraging_fortnightly",
         "wet_weekly",
         "combat_quarterly",
         "alias_moss",
@@ -26,7 +27,7 @@ StartupEvents.registry("item", (e) => {
         "pond_house_five",
         "the_quality_of_the_earth",
         "the_red_and_the_black",
-        "slime_contain_protect",
+        "slime_contain_profit",
         "slouching_towards_artistry",
         "the_spark_also_rises",
         "universal_methods_of_farming",
@@ -47,12 +48,26 @@ StartupEvents.registry("item", (e) => {
     global.ARTIFACTS.forEach((artifact) => {
         const { item } = artifact;
         if (
-            item !== "society:princess_hairbrush" &&
-            item !== "society:perfect_cherry"
+            !["society:princess_hairbrush", "society:red_wrench", "society:perfect_cherry"].includes(item)
         ) {
             e.create(item).texture(`society:item/artifacts/${item.path}`).tag("society:artifact").rarity("uncommon");
         }
     });
+
+    e.create("society:red_wrench")
+        .texture("society:item/artifacts/red_wrench")
+        .maxStackSize(1)
+        .tag("society:artifacts")
+        .tag("c:tools")
+        .tag("c:tools/wrench")
+        .tag("c:wrenches")
+        .tag("farm_and_charm:hangable")
+        .tag("create:upright_on_deployer")
+        .tag("create:chain_rideable")
+        .tag("refurbished_furniture:items")
+        .tag("furniture:trash_bag_blacklist")
+        .tag("supplementaries:statue_tools");
+
     e.create("society:perfect_cherry").texture("society:item/artifacts/perfect_cherry")
         .food((food) => {
             food.nutrition(1);
@@ -100,7 +115,7 @@ StartupEvents.registry("item", (e) => {
     e.create("society:geode").texture("society:item/geode/geode");
     e.create("society:frozen_geode").texture("society:item/frozen_geode/frozen_geode");
     e.create("society:magma_geode").texture("society:item/magma_geode/magma_geode");
-    
+
     global.MINERALS.forEach((mineral) => {
         if (!mineral.disableItemGeneration) {
             e.create(`society:${mineral.item.path}`).texture(`society:item/${mineral.geodeType != "base" ? `${mineral.geodeType}_` : ""}geode/${mineral.item.path}`).tag("society:mineral")
@@ -108,13 +123,14 @@ StartupEvents.registry("item", (e) => {
     });
 
     global.GEMS.forEach((gem) => {
-        if (gem.generateItem) e.create(`society:${gem.item.path}`).texture(`society:item/gems/${gem.item.path}`).tag("society:gem");
+        if (gem.generateItem) e.create(`society:${gem.item.path}`).texture(`society:item/gems/${gem.item.path}`).tag("society:gem").tag(`c:gems/${gem.item.path}`);
     });
     global.CROP_DEFINITIONS.forEach((crop) => {
         if (crop.products.includes("preserves")) {
             e.create(`society:${crop.item.path}_preserves`)
                 .texture(`society:item/preserves/${crop.item.path}_preserves`)
                 .tag("society:preserve")
+                .tag("society:artisan_product")
                 .food((food) => {
                     food.nutrition(5);
                     food.saturation(1);
@@ -128,6 +144,7 @@ StartupEvents.registry("item", (e) => {
             e.create(`society:${crop.item.path}_preserves`)
                 .texture(`society:item/preserves/${crop.item.path}_preserves`)
                 .tag("society:preserve")
+                .tag("society:artisan_product")
                 .food((food) => {
                     food.nutrition(5);
                     food.saturation(1);
@@ -136,24 +153,11 @@ StartupEvents.registry("item", (e) => {
         }
     });
 
-    global.CROP_DEFINITIONS.forEach((crop) => {
-        if (crop.products.includes("pickle")) {
-            let splitProduct = crop.item.split(":");
-            e.create(`society:pickled_${splitProduct[1]}`)
-                .texture(`${splitProduct[0]}:item/${splitProduct[1]}`)
-                .color(0, 0xd8f266)
-                .tag("society:pickle")
-                .food((food) => {
-                    food.nutrition(4);
-                    food.saturation(1);
-                });
-        }
-    });
-
     global.MUSHROOMS.forEach((crop) => {
-        e.create(`society:dried_${crop.item.path}`)
+        e.create(`society:dried_${crop.item == "nomansland:shelf_mushroom" ? "saddle_mushroom" : crop.item.path}`)
             .texture(`society:item/dried/dried_${crop.item.path}`)
-            .tag("society:dried_product")
+            .tag("society:dehydrated")
+            .tag("society:artisan_product")
             .food((food) => {
                 food.nutrition(9);
                 food.saturation(0.5);
@@ -165,7 +169,8 @@ StartupEvents.registry("item", (e) => {
         if (crop.products.includes("dried")) {
             e.create(`society:dried_${crop.item.path}`)
                 .texture(`society:item/dried/dried_${crop.item.path}`)
-                .tag("society:dried_product")
+                .tag("society:dehydrated")
+                .tag("society:artisan_product")
                 .food((food) => {
                     food.nutrition(9);
                     food.saturation(0.5);
@@ -178,7 +183,8 @@ StartupEvents.registry("item", (e) => {
         if (crop.products.includes("dried")) {
             e.create(`society:dried_${crop.item.path}`)
                 .texture(`society:item/dried/dried_${crop.item.path}`)
-                .tag("society:dried_product")
+                .tag("society:dehydrated")
+                .tag("society:artisan_product")
                 .food((food) => {
                     food.nutrition(9);
                     food.saturation(0.5);
@@ -187,11 +193,31 @@ StartupEvents.registry("item", (e) => {
         }
     });
 
+    global.CROP_DEFINITIONS.forEach((crop) => {
+        if (crop.products.includes("pickle")) {
+            let splitProduct = crop.item.split(":");
+            e.create(`society:pickled_${splitProduct[1]}`)
+                .texture(`society:item/pickles/pickled_${splitProduct[1]}`)
+                .tag("society:pickle")
+                .food((food) => {
+                    food.nutrition(4);
+                    food.saturation(1);
+                });
+        }
+    });
     // Pristine Gems
     global.MINERALS.forEach((mineral) => {
-        e.create(`society:pristine_${mineral.item.path}`).texture(`society:item/${mineral.geodeType != "base" ? `${mineral.geodeType}_` : ""}geode/${mineral.item.path}`).glow(true).tag("society:pristine");
+        e.create(`society:pristine_${mineral.item.path}`)
+            .texture(`society:item/${mineral.geodeType != "base" ? `${mineral.geodeType}_` : ""}geode/${mineral.item.path}`)
+            .glow(true)
+            .tag("society:pristine")
+            .tag("society:geologist_product");
     });
     global.GEMS.forEach((gem) => {
-        if (gem.item !== "society:prismatic_shard") e.create(`society:pristine_${gem.item.path}`).texture(`${gem.item.namespace}:item/${gem.item.namespace == "society" ? `gems/` : ""}${gem.item.path}`).glow(true).tag("society:pristine");
+        if (gem.item !== "society:prismatic_shard") e.create(`society:pristine_${gem.item.path}`)
+            .texture(`${gem.item.namespace}:item/${gem.item.namespace == "society" ? `gems/` : ""}${gem.item.path}`)
+            .glow(true)
+            .tag("society:pristine")
+            .tag("society:geologist_product");
     });
 });

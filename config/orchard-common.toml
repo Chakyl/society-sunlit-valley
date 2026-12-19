@@ -1,0 +1,6 @@
+#Whether fruit node growth stages advance on a daily basis instead of the vanilla random tick system.
+dailyGrowth = true
+#The time of day, in ticks, dailyGrowth will take place, if enabled.
+# Default: 5
+# Range: 0 ~ 24000
+dailyTimeMin = 5

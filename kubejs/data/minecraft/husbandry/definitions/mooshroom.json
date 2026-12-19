@@ -1,0 +1,43 @@
+{
+	"milk": {
+		"small": "society:milk",
+		"large": "society:large_milk",
+		"cooldown": 1
+	},
+	"forage": [
+		{
+			"chance": 0.3,
+			"hearts_required": 4,
+			"quality": true,
+			"item": [
+				{
+					"count": 1,
+					"id": "society:truffle"
+				}
+			]
+		},
+		{
+			"chance": 0.04,
+			"hearts_required": 8,
+			"quality": null,
+			"item": [
+				{
+					"count": 1,
+					"id": "tanukidecor:brown_mushroom_log_stool"
+				},
+				{
+					"count": 1,
+					"id": "tanukidecor:red_mushroom_log_stool"
+				},
+				{
+					"count": 1,
+					"id": "tanukidecor:brown_mushroom_stool"
+				},
+				{
+					"count": 1,
+					"id": "tanukidecor:red_mushroom_stool"
+				}
+			]
+		}
+	]
+}

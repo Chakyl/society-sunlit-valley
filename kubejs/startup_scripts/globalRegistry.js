@@ -74,8 +74,7 @@ global.ore = [
   { item: "oreganized:raw_silver", value: 64 },
   { item: "oreganized:raw_silver_block", value: 576 },
   { item: "minecraft:netherite_scrap", value: 1024 },
-  { item: "aquaculture:neptunium_ingot", value: 2560 },
-  { item: "aquaculture:neptunium_block", value: 23040 },
+  { item: "plentifulponds:oceanite", value: 2560 },
 ];
 [
 ].forEach((mineral) => {
@@ -127,30 +126,6 @@ global.gems.forEach((mineral) => {
 
 // Mining misc
 global.miscGeologist = [
-  { item: "society:geode", value: 16 },
-  { item: "society:frozen_geode", value: 32 },
-  { item: "society:magma_geode", value: 48 },
-  { item: "society:omni_geode", value: 128 },
-  { item: "quark:diamond_heart", value: 752 },
-  { item: "quark:red_corundum", value: 32 },
-  { item: "quark:red_corundum_cluster", value: 16 },
-  { item: "quark:orange_corundum", value: 32 },
-  { item: "quark:orange_corundum_cluster", value: 16 },
-  { item: "quark:yellow_corundum", value: 32 },
-  { item: "quark:yellow_corundum_cluster", value: 16 },
-  { item: "quark:green_corundum", value: 32 },
-  { item: "quark:green_corundum_cluster", value: 16 },
-  { item: "quark:blue_corundum", value: 32 },
-  { item: "quark:blue_corundum_cluster", value: 16 },
-  { item: "quark:indigo_corundum", value: 32 },
-  { item: "quark:indigo_corundum_cluster", value: 16 },
-  { item: "quark:violet_corundum", value: 32 },
-  { item: "quark:violet_corundum_cluster", value: 16 },
-  { item: "quark:white_corundum", value: 32 },
-  { item: "quark:white_corundum_cluster", value: 16 },
-  { item: "quark:black_corundum", value: 32 },
-  { item: "quark:black_corundum_cluster", value: 16 },
-  { item: "minecraft:golden_apple", value: 128 },
 ];
 
 
@@ -165,10 +140,6 @@ global.relics = [
 */
 global.crops = [
 ];
-// Animal Products
-global.animalProducts = [
-];
-
 /**
  * Preserves
  * Formula: Ingredient * 20
@@ -211,80 +182,10 @@ global.mushrooms.forEach((shroom) => {
  * Mayo: (egg with floor of 8)  * 2
  */
 global.artisanGoods = [
-  { item: "society:battery", value: 400 },
-  { item: "society:canvas", value: 80 },
-  { item: "society:merino_wool", value: 4096 },
-  { item: "botania:mana_string", value: 384 },
-  { item: "botania:manaweave_cloth", value: 6144 },
-  { item: "society:mayonnaise", value: 16 },
-  { item: "society:duck_mayonnaise", value: 16 },
-  { item: "society:goose_mayonnaise", value: 32 },
-  { item: "society:turkey_mayonnaise", value: 64 },
-  { item: "society:galliraptor_mayonnaise", value: 400 },
-  { item: "society:parrot_mayonnaise", value: 128 },
-  { item: "society:turtle_mayonnaise", value: 256 },
-  { item: "society:sniffer_mayonnaise", value: 384 },
-  { item: "society:petrified_mayonnaise", value: 512 },
-  { item: "society:supreme_mayonnaise", value: 9999 },
-  { item: "society:golden_mayonnaise", value: 6144 },
-  { item: "society:dragon_mayonnaise", value: 6144 },
-  { item: "society:large_mayonnaise", value: 64 },
-  { item: "society:large_duck_mayonnaise", value: 96 },
-  { item: "society:large_goose_mayonnaise", value: 128 },
-  { item: "society:large_turkey_mayonnaise", value: 192 },
-  { item: "society:large_galliraptor_mayonnaise", value: 1200 },
-  { item: "society:birt_mayonnaise", value: 24 },
-  { item: "society:wraptor_mayonnaise", value: 80 },
-  { item: "society:springling_mayonnaise", value: 256 },
-  { item: "society:penguin_mayonnaise", value: 384 },
-  { item: "society:flamingo_mayonnaise", value: 600 },
-  { item: "society:cruncher_mayonnaise", value: 1024 },
-  { item: "society:oak_resin", value: 128 },
-  { item: "society:maple_syrup", value: 192 },
-  { item: "society:mystic_syrup", value: 1000 },
-  { item: "society:pine_tar", value: 128 },
-  { item: "society:sap", value: 4 },
-  { item: "society:rubber", value: 30 },
-  { item: "society:aged_cheese_block", value: 288 },
-  { item: "society:aged_goat_cheese_block", value: 1728 },
-  { item: "society:aged_warped_cheese_block", value: 1728 },
-  { item: "society:aged_buffalo_cheese_block", value: 1152 },
-  { item: "society:aged_sheep_cheese_block", value: 144 },
-  { item: "society:aged_grain_cheese_block", value: 396 },
-  { item: "society:aged_amethyst_cheese_block", value: 1920 },
-  { item: "society:aged_tribull_cheese_wheel", value: 3456 },
-  { item: "society:double_aged_cheese_block", value: 864 },
-  { item: "society:double_aged_goat_cheese_block", value: 5184 },
-  { item: "society:double_aged_warped_cheese_block", value: 5184 },
-  { item: "society:double_aged_buffalo_cheese_block", value: 3456 },
-  { item: "society:double_aged_sheep_cheese_block", value: 432 },
-  { item: "society:double_aged_grain_cheese_block", value: 1188 },
-  { item: "society:double_aged_amethyst_cheese_block", value: 5760 },
-  { item: "society:double_aged_tribull_cheese_wheel", value: 10368 },
-  { item: "society:truffle_oil", value: 1536 },
-  { item: "society:oil", value: 112 },
-  { item: "society:coconut_oil", value: 64 },
 ];
 
 // Formula: milk x 2
 const cheeses = [
-  // Values shouldn't be multiplied for balance
-  { item: "meadow:piece_of_sheep_cheese", value: 12 },
-  { item: "meadow:sheep_cheese_block", value: 48 },
-  { item: "meadow:piece_of_cheese", value: 24 },
-  { item: "meadow:cheese_block", value: 96 },
-  { item: "meadow:piece_of_grain_cheese", value: 33 },
-  { item: "meadow:grain_cheese_block", value: 132 },
-  { item: "meadow:piece_of_buffalo_cheese", value: 96 },
-  { item: "meadow:buffalo_cheese_block", value: 384 },
-  { item: "meadow:piece_of_goat_cheese", value: 144 },
-  { item: "meadow:goat_cheese_block", value: 576 },
-  { item: "meadow:piece_of_warped_cheese", value: 144 },
-  { item: "meadow:warped_cheese_block", value: 576 },
-  { item: "meadow:piece_of_amethyst_cheese", value: 160 },
-  { item: "meadow:amethyst_cheese_block", value: 640 },
-  { item: "farmlife:tribull_cheese_wedge", value: 288 },
-  { item: "farmlife:tribull_cheese_wheel", value: 1152 },
 ];
 cheeses.forEach((recipe) => {
   global.artisanGoods.push({
@@ -460,8 +361,6 @@ const craftingTableRecipes = [
   { item: "veggiesdelight:turnip_salad", value: 60 },
   { item: "veggiesdelight:broccoli_salad", value: 92 },
   { item: "autumnity:foul_soup", value: 12 },
-  { item: "aquaculture:turtle_soup", value: 280 },
-  { item: "aquaculture:sushi", value: 12 },
   { item: "bakery:bread_crate", value: 64 },
   { item: "bakery:sandwich", value: 56 },
   { item: "bakery:chocolate_box", value: 72 },
@@ -525,16 +424,6 @@ const craftingTableRecipes = [
   { item: "minecraft:cake", value: 318 },
   { item: "species:birtday_cake", value: 1572 },
   { item: "minecraft:rabbit_stew", value: 239 },
-  { item: "netherdepthsupgrade:lava_pufferfish_roll", value: 552 },
-  { item: "netherdepthsupgrade:obsidianfish_roll", value: 1048 },
-  { item: "netherdepthsupgrade:searing_cod_roll", value: 552 },
-  { item: "netherdepthsupgrade:blazefish_roll", value: 840 },
-  { item: "netherdepthsupgrade:magmacubefish_roll", value: 1264 },
-  { item: "netherdepthsupgrade:glowdine_roll", value: 920 },
-  { item: "netherdepthsupgrade:soulsucker_roll", value: 648 },
-  { item: "netherdepthsupgrade:warped_kelp_roll", value: 96 },
-  { item: "netherdepthsupgrade:warped_kelp_roll_slice", value: 32 },
-  { item: "netherdepthsupgrade:nether_rice_roll_medley_block", value: 7252 },
   { item: "refurbished_furniture:bread_slice", value: 5 },
   { item: "refurbished_furniture:glow_berry_jam_toast", value: 49 },
   { item: "refurbished_furniture:sweet_berry_jam_toast", value: 20 },
@@ -647,7 +536,7 @@ const furnaceRecipes = [
   { item: "buzzier_bees:crystallized_honey_block", value: 24 },
   { item: "unusualfishmod:cooked_unusual_fillet", value: 64 },
   { item: "vintagedelight:ghost_charcoal", value: 36 },
-  { item: "pamhc2trees:roastedhazelnutitem", value: 32 },
+  { item: "orchard:roastedhazelnutitem", value: 32 },
   { item: "vintagedelight:roasted_peanut", value: 24 },
   { item: "atmospheric:roasted_yucca_fruit", value: 8 },
   { item: "atmospheric:roasted_yucca_bundle", value: 72 },
@@ -679,7 +568,6 @@ const furnaceRecipes = [
   { item: "autumnity:cooked_turkey", value: 32 },
   { item: "minecraft:cooked_cod", value: 16 },
   { item: "unusualfishmod:cooked_aero_mono_stick", value: 192 },
-  { item: "aquaculture:fish_fillet_cooked", value: 8 },
   { item: "meadow:cooked_buffalo_meat", value: 32 },
   { item: "beachparty:cooked_mussel_meat", value: 16 },
   { item: "farmersdelight:smoked_ham", value: 64 },
@@ -774,13 +662,6 @@ const cookingPotRecipes = [
   { item: "farmersdelight:glow_berry_custard", value: 215 },
   { item: "farmersdelight:ratatouille", value: 129 },
   { item: "vintagedelight:nut_milk_bottle", value: 51 },
-  { item: "netherdepthsupgrade:baked_soulsucker_stew", value: 1224 },
-  { item: "netherdepthsupgrade:baked_glowdine_stew", value: 1632 },
-  { item: "netherdepthsupgrade:baked_magmacubefish_stew", value: 2148 },
-  { item: "netherdepthsupgrade:baked_blazefish_stew", value: 1512 },
-  { item: "netherdepthsupgrade:baked_searing_cod_stew", value: 1080 },
-  { item: "netherdepthsupgrade:baked_obsidianfish_stew", value: 1824 },
-  { item: "netherdepthsupgrade:baked_lava_pufferfish_stew", value: 1080 },
   { item: "bakery:pudding", value: 100 },
   { item: "brewery:dumplings", value: 60 },
   { item: "bakery:hazelnut_ella", value: 1000 },
@@ -947,92 +828,9 @@ mixingBowlRecipes.forEach((recipe) => {
   });
 });
 
+
+
 global.fish = [
-  { item: "aquaculture:atlantic_herring", value: 16 },
-  { item: "minecraft:pufferfish", value: 16 },
-  { item: "crabbersdelight:pufferfish_barrel", value: 144 },
-  { item: "aquaculture:minnow", value: 16 },
-  { item: "aquaculture:bluegill", value: 16 },
-  { item: "aquaculture:perch", value: 16 },
-  { item: "unusualfishmod:raw_sneep_snorp", value: 16 },
-  { item: "minecraft:salmon", value: 24 },
-  { item: "crabbersdelight:salmon_barrel", value: 216 },
-  { item: "aquaculture:blackfish", value: 24 },
-  { item: "unusualfishmod:raw_beaked_herring", value: 32 },
-  { item: "aquaculture:brown_trout", value: 40 },
-  { item: "aquaculture:carp", value: 40 },
-  { item: "aquaculture:piranha", value: 48 },
-  { item: "aquaculture:smallmouth_bass", value: 40 },
-  { item: "minecraft:cod", value: 16 },
-  { item: "unusualfishmod:raw_picklefish", value: 48 },
-  { item: "crabbersdelight:cod_barrel", value: 432 },
-  { item: "aquaculture:pollock", value: 56 },
-  { item: "aquaculture:jellyfish", value: 56 },
-  { item: "aquaculture:rainbow_trout", value: 64 },
-  { item: "aquaculture:pink_salmon", value: 64 },
-  { item: "minecraft:tropical_fish", value: 72 },
-  { item: "crabbersdelight:tropical_fish_barrel", value: 648 },
-  { item: "aquaculture:red_grouper", value: 80 },
-  { item: "aquaculture:gar", value: 88 },
-  { item: "aquaculture:muskellunge", value: 96 },
-  { item: "unusualfishmod:raw_forkfish", value: 96 },
-  { item: "unusualfishmod:raw_snowflake", value: 96 },
-  { item: "aquaculture:synodontis", value: 112 },
-  { item: "aquaculture:tambaqui", value: 112 },
-  { item: "unusualfishmod:raw_sailor_barb", value: 112 },
-  { item: "aquaculture:atlantic_cod", value: 120 },
-  { item: "aquaculture:boulti", value: 128 },
-  { item: "unusualfishmod:raw_aero_mono", value: 128 },
-  { item: "aquaculture:leech", value: 136 },
-  { item: "aquaculture:catfish", value: 144 },
-  { item: "unusualfishmod:raw_bark_angelfish", value: 144 },
-  { item: "unusualfishmod:raw_drooping_gourami", value: 176 },
-  { item: "unusualfishmod:raw_demon_herring", value: 192 },
-  { item: "aquaculture:tuna", value: 192 },
-  { item: "unusualfishmod:raw_triple_twirl_pleco", value: 208 },
-  { item: "aquaculture:bayad", value: 208 },
-  { item: "aquaculture:arapaima", value: 224 },
-  { item: "unusualfishmod:raw_blind_sailfin", value: 224 },
-  { item: "aquaculture:atlantic_halibut", value: 232 },
-  { item: "aquaculture:starshell_turtle", value: 240 },
-  { item: "aquaculture:brown_shrooma", value: 264 },
-  { item: "aquaculture:red_shrooma", value: 264 },
-  { item: "aquaculture:arrau_turtle", value: 280 },
-  { item: "unusualfishmod:raw_amber_goby", value: 288 },
-  { item: "aquaculture:capitaine", value: 288 },
-  { item: "aquaculture:box_turtle", value: 320 },
-  { item: "unusualfishmod:raw_copperflame_anthias", value: 320 },
-  { item: "unusualfishmod:raw_circus_fish", value: 320 },
-  { item: "crittersandcompanions:koi_fish", value: 340 },
-  { item: "unusualfishmod:raw_hatchetfish", value: 352 },
-  { item: "unusualfishmod:raw_spindlefish", value: 368 },
-  { item: "society:neptuna", value: 384 },
-  { item: "aquaculture:pacific_halibut", value: 400 },
-  { item: "unusualfishmod:raw_eyelash", value: 480 },
-  { item: "unusualfishmod:raw_duality_damselfish", value: 448 },
-  { item: "aquaculture:goldfish", value: 512 },
-  // Crab Trap
-  { item: "crabbersdelight:shrimp", value: 4 },
-  { item: "crabbersdelight:shrimp_barrel", value: 36 },
-  { item: "crabbersdelight:clawster", value: 16 },
-  { item: "crabbersdelight:clawster_barrel", value: 144 },
-  { item: "crabbersdelight:crab", value: 8 },
-  { item: "crabbersdelight:crab_barrel", value: 72 },
-  { item: "crabbersdelight:clam", value: 4 },
-  { item: "crabbersdelight:clam_barrel", value: 36 },
-  { item: "crabbersdelight:raw_clam_meat", value: 8 },
-  // Nether
-  { item: "netherdepthsupgrade:searing_cod", value: 264 },
-  { item: "netherdepthsupgrade:blazefish", value: 408 },
-  { item: "netherdepthsupgrade:lava_pufferfish", value: 264 },
-  { item: "netherdepthsupgrade:obsidianfish", value: 512 },
-  { item: "netherdepthsupgrade:bonefish", value: 364 },
-  { item: "netherdepthsupgrade:wither_bonefish", value: 412 },
-  { item: "netherdepthsupgrade:magmacubefish", value: 620 },
-  { item: "netherdepthsupgrade:glowdine", value: 448 },
-  { item: "netherdepthsupgrade:soulsucker", value: 312 },
-  { item: "netherdepthsupgrade:fortress_grouper", value: 666 },
-  { item: "netherdepthsupgrade:eyeball_fish", value: 408 },
 ];
 // 54
 global.smokedFish = [];
@@ -1042,8 +840,7 @@ global.fish.forEach((fish) => {
   let fishId = splitFish[1];
   if (!["barrel", "roe", "meat"].some((denied) => fishId.includes(denied))) {
     if (fishId.includes("raw_")) {
-      if (fishId === "raw_snowflake") fishId = "frosty_fin";
-      else fishId = fishId.substring(4, fishId.length);
+      fishId = fishId.substring(4, fishId.length);
     }
     global.smokedFish.push({
       item: `society:smoked_${fishId}`,
@@ -1061,8 +858,7 @@ global.fish.forEach((fish) => {
   let fishId = splitFish[1];
   if (!["barrel", "meat"].some((denied) => fish.item.includes(denied))) {
     if (fishId.includes("raw_")) {
-      if (fishId === "raw_snowflake") fishId = "frosty_fin";
-      else fishId = fishId.substring(4, fishId.length);
+     fishId = fishId.substring(4, fishId.length);
     }
     global.fish.push({
       item: `society:${fishId}_roe`,
@@ -1076,25 +872,17 @@ global.miscAdventurer = [
   { item: "crittersandcompanions:clam", value: 512 },
   { item: "windswept:elder_feather", value: 128 },
   { item: "windswept:frozen_branch", value: 200 },
-  { item: "crittersandcompanions:silk", value: 128 },
-  { item: "crittersandcompanions:dragonfly_wing", value: 3300 },
   { item: "quark:dragon_scale", value: 330 },
   { item: "society:river_jelly", value: 128 },
   { item: "society:ocean_jelly", value: 256 },
   { item: "society:nether_jelly", value: 512 },
   { item: "botania:black_lotus", value: 128 },
-  { item: "automobility:dash_panel", value: 60 },
   { item: "create:experience_nugget", value: 2 },
   { item: "create:experience_block", value: 18 },
-  { item: "society:gnome", value: 360 },
+  { item: "whimsy_deco:gnome", value: 360 },
   { item: "minecraft:experience_bottle", value: 8 },
   { item: "create_enchantment_industry:hyper_experience_bottle", value: 550 },
-  { item: "twigs:opaline_seashell", value: 16 },
-  { item: "twigs:roseate_seashell", value: 20 },
-  { item: "twigs:bronzed_seashell", value: 32 },
-  { item: "twigs:tangerine_seashell", value: 24 },
   { item: "furniture:trash_bag", value: 1 },
-  { item: "aquaculture:tin_can", value: 1 },
   { item: "simplehats:hatbag_common", value: 1 },
   { item: "simplehats:hatbag_uncommon", value: 1 },
   { item: "simplehats:hatbag_rare", value: 1 },
@@ -1155,9 +943,6 @@ global.miscAdventurer = [
   { item: "minecraft:totem_of_undying", value: 448 },
   { item: "minecraft:dragon_head", value: 4608 },
   { item: "quark:forgotten_hat", value: 112 },
-  { item: "aquaculture:box", value: 32 },
-  { item: "aquaculture:lockbox", value: 128 },
-  { item: "aquaculture:treasure_chest", value: 512 },
   { item: "rottencreatures:treasure_chest", value: 4096 },
   { item: "mysticaloaktree:wise_oak", value: 1024 },
   { item: "minecraft:enchanted_golden_apple", value: 4096 },
@@ -1211,223 +996,3 @@ global.plorts = [
   { type: "splendid_slimes:sparkcat", value: 1400 },
   { type: "splendid_slimes:gold", value: 2048 },
 ];
-
-global.slimeHearts = [];
-global.plorts.forEach((plort) => {
-  global.slimeHearts.push({
-    type: plort.type,
-    value: Math.floor(plort.value * 16),
-  });
-});
-
-global.farmerProductMult = 1.0
-global.artisanProductMult = 1.0
-global.miningProductMult = 1.0
-global.adventurerProductMult = 1.0
-
-global.trades = new Map();
-
-global.getConfiguredValue = (value, mult) => {
-  let multedValue = value;
-  switch (mult) {
-    case "gem":
-      multedValue = value * global.miningProductMult;
-      break;
-    case "wood":
-      multedValue = value * global.artisanProductMult;
-      break;
-    case "meat":
-      multedValue = value * global.adventurerProductMult;
-      break;
-    default:
-    case "crop":
-      multedValue = value * global.farmerProductMult;
-      break;
-  }
-  return Math.round(multedValue)
-}
-global.ore.forEach((oreItem) => {
-  const { item, value } = oreItem;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "gem"),
-    multiplier: "shippingbin:gem_sell_multiplier",
-  });
-});
-global.pristine.forEach((pristineItem) => {
-  const { item, value } = pristineItem;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "gem"),
-    multiplier: "shippingbin:gem_sell_multiplier",
-  });
-});
-global.crops.forEach((crop) => {
-  const { item, value } = crop;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "crop"),
-    multiplier: "shippingbin:crop_sell_multiplier",
-  });
-});
-global.animalProducts.forEach((meat) => {
-  const { item, value } = meat;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "crop"),
-    multiplier: "shippingbin:crop_sell_multiplier",
-  });
-});
-global.cooking.forEach((dish) => {
-  const { item, value } = dish;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "crop"),
-    multiplier: "shippingbin:crop_sell_multiplier",
-  });
-});
-global.wines.forEach((wine) => {
-  const { item, value } = wine;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "wood"),
-    multiplier: "shippingbin:wood_sell_multiplier",
-  });
-});
-global.brews.forEach((brew) => {
-  const { item, value } = brew;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "wood"),
-    multiplier: "shippingbin:wood_sell_multiplier",
-  });
-});
-global.geodeList.forEach((treasure) => {
-  const { item, value } = treasure;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, item === "society:froggy_helm" ? "meat" :"gem"),
-    multiplier:
-      item === "society:froggy_helm"
-        ? "shippingbin:meat_sell_multiplier"
-        : "shippingbin:gem_sell_multiplier",
-  });
-});
-global.frozenGeodeList.forEach((treasure) => {
-  const { item, value } = treasure;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, item === "society:ribbit_drum" ? "meat" :"gem"),
-    multiplier:
-      item === "society:ribbit_drum"
-        ? "shippingbin:meat_sell_multiplier"
-        : "shippingbin:gem_sell_multiplier",
-  });
-});
-global.magmaGeodeList.forEach((treasure) => {
-  const { item, value } = treasure;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, item === "society:ribbit_gadget" ? "meat" :"gem"),
-    multiplier:
-      item === "society:ribbit_gadget"
-        ? "shippingbin:meat_sell_multiplier"
-        : "shippingbin:gem_sell_multiplier",
-  });
-});
-global.gems.forEach((treasure) => {
-  const { item, value } = treasure;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "gem"),
-    multiplier: "shippingbin:gem_sell_multiplier",
-  });
-});
-global.miscGeologist.forEach((treasure) => {
-  const { item, value } = treasure;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "gem"),
-    multiplier: "shippingbin:gem_sell_multiplier",
-  });
-});
-
-global.relics.forEach((treasure) => {
-  const { item, value } = treasure;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "meat"),
-    multiplier: "shippingbin:meat_sell_multiplier",
-  });
-});
-global.preserves.forEach((jar) => {
-  const { item, value } = jar;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "wood"),
-    multiplier: "shippingbin:wood_sell_multiplier",
-  });
-});
-global.dehydrated.forEach((dehydratee) => {
-  const { item, value } = dehydratee;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "wood"),
-    multiplier: "shippingbin:wood_sell_multiplier",
-  });
-});
-global.artisanGoods.forEach((good) => {
-  const { item, value } = good;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "wood"),
-    multiplier: "shippingbin:wood_sell_multiplier",
-  });
-});
-global.fish.forEach((fish) => {
-  const { item, value } = fish;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "crop"),
-    multiplier: "shippingbin:crop_sell_multiplier",
-  });
-});
-global.smokedFish.forEach((fish) => {
-  const { item, value } = fish;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "wood"),
-    multiplier: "shippingbin:wood_sell_multiplier",
-  });
-});
-global.agedRoe.forEach((fish) => {
-  const { item, value } = fish;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "wood"),
-    multiplier: "shippingbin:wood_sell_multiplier",
-  });
-});
-global.cocktails.forEach((cocktail) => {
-  const { item, value } = cocktail;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "crop"),
-    multiplier: "shippingbin:crop_sell_multiplier",
-  });
-});
-global.herbalBrews.forEach((brew) => {
-  const { item, value } = brew;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "crop"),
-    multiplier: "shippingbin:crop_sell_multiplier",
-  });
-});
-global.logs.forEach((log) => {
-  const { item, value } = log;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "crop"),
-    multiplier: "shippingbin:crop_sell_multiplier",
-  });
-});
-global.miscAdventurer.forEach((miscItem) => {
-  const { item, value } = miscItem;
-  global.trades.set(item, {
-    value: global.getConfiguredValue(value, "meat"),
-    multiplier: "shippingbin:meat_sell_multiplier",
-  });
-});
-global.plorts.forEach((plort) => {
-  const { type, value } = plort;
-  global.trades.set(`splendid_slimes:plort/${type}`, {
-    value: global.getConfiguredValue(value, "crop"),
-    multiplier: "shippingbin:crop_sell_multiplier",
-  });
-});
-global.slimeHearts.forEach((heart) => {
-  const { type, value } = heart;
-  global.trades.set(`splendid_slimes:slime_heart/${type}`, {
-    value: global.getConfiguredValue(value, "crop"),
-    multiplier: "shippingbin:crop_sell_multiplier",
-  });
-});

@@ -43,7 +43,7 @@ function makeJsonIngredient(input, count, options) {
     var baseIngredient;
     var finalCount = count;
 
-    // Handle string inputs: "5x minecraft:iron_ingot" or "#forge:ingots"
+    // Handle string inputs: "5x minecraft:iron_ingot" or "#c:ingots"
     if (typeof input === "string") {
         var countMatch = input.match(/^(\d+)x\s+(.+)$/);
         if (countMatch) {
@@ -163,22 +163,7 @@ function autoworkPaintingHelper(event, inputTag, outputFormatter) {
     })
 }
 
-function cookingPotRecipeHelper(e, output, inputArray, container, time) {
-    output = Item.of(output);
-    container = container ? Item.of(container) : undefined;
-    e.custom({
-        type: "farmersdelight:cooking",
-        cookingtime: time || 600,
-        experience: 0,
-        ingredients: makeJsonIngredients(inputArray, undefined, { splitCounts: true }),
-        container: container,
-        recipe_book_tab: "meals",
-        result: {
-            id: output.id,
-            count: output.count
-        }
-    })
-}
+
 
 // function farmersdelightCuttingHelper(event, outputArray, input, tool) {
 

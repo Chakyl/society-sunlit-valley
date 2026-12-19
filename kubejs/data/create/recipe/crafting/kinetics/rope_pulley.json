@@ -9,7 +9,7 @@
       "tag": "forge:rope"
     },
     "I": {
-      "tag": "forge:plates/lead"
+      "tag": "c:plates/lead"
     }
   },
   "pattern": [
@@ -18,7 +18,7 @@
     "I"
   ],
   "result": {
-    "item": "create:rope_pulley"
+    "id": "create:rope_pulley"
   },
   "show_notification": true
 }

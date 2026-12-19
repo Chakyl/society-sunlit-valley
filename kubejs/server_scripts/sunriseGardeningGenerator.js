@@ -27,13 +27,15 @@ ServerEvents.tags('block', (e) => {
             if (!crop.regrowDays) e.add("sunrisegardening:single_harvest_crop", crop.cropBlock)
             if (crop.seasons) handleSeasons(e, crop.cropBlock, crop.seasons)
         }
+        if (!crop.blocked && crop.budBlock) {
+            if (crop.seasons) handleSeasons(e, crop.budBlock, crop.seasons)
+        }
     })
 })
 
 ServerEvents.tags('item', (e) => {
     global.CROP_DEFINITIONS.forEach((crop) => {
         if (!crop.blocked) {
-            if (!crop.regrowDays) e.add("sunrisegardening:single_harvest_crop", crop.item)
             if (crop.seasons) handleSeasons(e, crop.item, crop.seasons)
         }
     })

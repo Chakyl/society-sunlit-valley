@@ -1,13 +1,13 @@
 const debug = false;
 const CROP_VALUE_PER_DAY = 12;
 
-// IMPORTANT: If a recipes output is used an ingredient of another recipe, it must be defined before its usage!
+// IMPORTANT: If a recipe is used in an ingredient of another recipe, it must be defined before its usage!
 const dishes = [
-    // Base Ingredients
     { dish: "minecraft:bread", ingredients: ["#c:foods/dough"], cookedCount: 1, type: "smoker" },
     { dish: "create:wheat_flour", ingredients: ["minecraft:wheat"], cookedCount: 4, notDish: true, type: "milling" },
     { dish: "farmersdelight:pie_crust", ingredients: ["create:wheat_flour", "#society:small_milk"], cookedCount: 1, notDish: true, type: "crafting_shapeless" },
     { dish: "farmersdelight:cabbage_leaf", ingredients: ["farmersdelight:cabbage"], cookedCount: 2, notDish: true, type: "chopping" },
+    { dish: "farmersdelight:cooked_rice", ingredients: ["farmersdelight:rice"], cookedCount: 1, notDish: true, type: "cooking_pot" },
     // Bell Pepper
     { dish: "veggiesdelight:smoked_bellpepper", ingredients: ["veggiesdelight:bellpepper"], cookedCount: 1, type: "smoker" },
     { dish: "veggiesdelight:cacciatore", ingredients: ["veggiesdelight:bellpepper", "farmersdelight:tomato", 'minecraft:rabbit'], cookedCount: 1, type: "cooking_pot" },
@@ -42,38 +42,38 @@ const dishes = [
     { dish: "minecraft:beetroot_soup", ingredients: ["minecraft:beetroot", "minecraft:beetroot", "minecraft:beetroot"], cookedCount: 1, type: "cooking_pot" },
     { dish: "veggiesdelight:beetroot_brownie_tray", ingredients: ["minecraft:beetroot", "minecraft:beetroot", "minecraft:beetroot", "minecraft:cocoa_beans", "minecraft:sugar", "minecraft:cocoa_beans", "#c:eggs", "minecraft:sugar", "#c:eggs"], cookedCount: 1, type: "oven" },
     { dish: "veggiesdelight:beetroot_brownie", ingredients: ["veggiesdelight:beetroot_brownie_tray"], cookedCount: 4, type: "chopping" },
-    { dish: "veggiesdelight:vegetables_wrap", ingredients: ["minecraft:beetroot", "#c:foods:dough", "farmersdelight:cooked_rice","farmersdelight:onion", "#c:foods/leafy_green", "#c:mushrooms"], cookedCount: 1, type: "crafting_shapeless" },
+    { dish: "veggiesdelight:vegetables_wrap", ingredients: ["minecraft:beetroot", "#c:foods/dough", "farmersdelight:cooked_rice", "farmersdelight:onion", "#c:foods/leafy_green", "#minecraft:mushroom"], cookedCount: 1, type: "crafting_shapeless" },
     // // Garlic
     { dish: "veggiesdelight:garlic_chicken_stew", ingredients: ["veggiesdelight:garlic", "#c:foods/cooked_chicken", "#society:small_milk"], cookedCount: 1, type: "cooking_pot" },
-    { dish: "veggiesdelight:garlic_baked_cod", ingredients: ["veggiesdelight:garlic", "farmersdelight:cod_slice", "fruittreemod:lemon"], cookedCount: 1, type: "oven" },
-    { dish: "veggiesdelight:garlic_stuffed_mushrooms", ingredients: ["veggiesdelight:garlic", "#c:foods/cabbage", "#c:mushrooms", "#c:mushrooms"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "veggiesdelight:garlic_baked_cod", ingredients: ["veggiesdelight:garlic", "farmersdelight:cod_slice", "orchard:lemon"], cookedCount: 1, type: "oven" },
+    { dish: "veggiesdelight:garlic_stuffed_mushrooms", ingredients: ["veggiesdelight:garlic", "#c:foods/cabbage", "#minecraft:mushroom", "#minecraft:mushroom"], cookedCount: 1, type: "cooking_pot" },
     { dish: "veggiesdelight:garlic_bread", ingredients: ["minecraft:bread", "veggiesdelight:garlic"], cookedCount: 1, type: "oven" },
     { dish: "veggiesdelight:garlic_bread", ingredients: ["minecraft:bread", "veggiesdelight:garlic", "#c:cheese"], cookedCount: 1, type: "oven" },
     // // Pumpkin
     { dish: "minecraft:pumpkin_pie", ingredients: ["minecraft:pumpkin", "minecraft:sugar", "#c:eggs"], cookedCount: 1, type: "crafting_shapeless" },
-    { dish: "minecraft:pumpkin_pie", ingredients: ["farmersdelight:pumpkin_slice", "#c:eggs", "farmersdelight:pumpkin_slice", "farmersdelight:pumpkin_slice", "minecraft:sugar", "farmersdelight:pumpkin_slice", "minecraft:air", "farmersdelight:pie_crust", "minecraft:air" ], cookedCount: 2, type: "oven" },
+    { dish: "minecraft:pumpkin_pie", ingredients: ["farmersdelight:pumpkin_slice", "#c:eggs", "farmersdelight:pumpkin_slice", "farmersdelight:pumpkin_slice", "minecraft:sugar", "farmersdelight:pumpkin_slice", "minecraft:air", "farmersdelight:pie_crust", "minecraft:air"], cookedCount: 2, type: "oven" },
     { dish: "farmersdelight:pumpkin_soup", ingredients: ["farmersdelight:pumpkin_slice", "#c:foods/leafy_green", "#c:foods/raw_pork", "#society:small_milk"], cookedCount: 1, type: "cooking_pot" },
     { dish: "farmersdelight:stuffed_pumpkin_block", ingredients: ["farmersdelight:rice", "farmersdelight:onion", "minecraft:brown_mushroom", "#c:crops/potato", "#c:foods/berry", "#c:foods/vegetable"], cookedCount: 1, type: "oven" },
     { dish: "farmersdelight:stuffed_pumpkin", ingredients: ["farmersdelight:stuffed_pumpkin_block"], cookedCount: 3, type: "feast" },
-    { dish: "starcatcher_delight:pumpkin_taiyaki", ingredients: ["farmersdelight:pumpkin_slice", "#c:foods/dough", "starcatcher:starcaught_fishable_fish"], cookedCount: 4, type: "cooking_pot" },
+    { dish: "starcatcher_delight:pumpkin_taiyaki", ingredients: ["farmersdelight:pumpkin_slice", "#c:foods/dough", "#starcatcher_delight:filet_fishes"], cookedCount: 4, type: "oven" },
     // Enable when Art. { dish: "society:pumpking_chai_latte", ingredients: ["farmersdelight:pumpkin_slice", "society:chai_blend", "#society:small_milk", "society:maple_syrup"], cookedCount: 1, type: "crafting_shapeless" },
     // // Ginger
-    { dish: "windswept:gingerbread_cookie", ingredients: ["windswept:ginger", "minecraft:sugar", "minecraft:wheat"], cookedCount: 8, type: "crafting_shapeless" },
-    { dish: "windswept:christmas_pudding", ingredients: ["windswept:ginger", "windswept:holly_berries", "windswept:roasted_chestnuts", "minecraft:sugar", "#c:eggs", "minecraft:wheat"], cookedCount: 1, type: "oven" },
+    { dish: "windswept:gingerbread_cookie", ingredients: ["windswept:ginger_root", "minecraft:sugar", "minecraft:wheat"], cookedCount: 8, type: "crafting_shapeless" },
+    { dish: "windswept:christmas_pudding", ingredients: ["windswept:ginger_root", "windswept:holly_berries", "windswept:roasted_chestnuts", "minecraft:sugar", "#c:eggs", "minecraft:wheat"], cookedCount: 1, type: "oven" },
     { dish: "windswept_delights:christmas_pudding_slice", ingredients: ["windswept:christmas_pudding"], cookedCount: 4, type: "feast" },
-    { dish: "windswept:ginger_tea", ingredients: ["windswept:ginger", "windswept:ginger", "minecraft:sugar"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "windswept:ginger_tea", ingredients: ["windswept:ginger_root", "windswept:ginger_root", "minecraft:sugar"], cookedCount: 1, type: "cooking_pot" },
     // // Carrots
-    { dish: "veggiesdelight:carrot_cake", ingredients: ["#society:small_milk", "#society:small_milk", "#society:small_milk", "minecraft:sugar:", "#c:eggs", "minecraft:wheat", "minecraft:carrot", "minecraft:carrot", "minecraft:carrot"], cookedCount: 1, type: "oven" },
+    { dish: "veggiesdelight:carrot_cake", ingredients: ["#society:small_milk", "#society:small_milk", "#society:small_milk", "minecraft:sugar", "#c:eggs", "minecraft:wheat", "minecraft:carrot", "minecraft:carrot", "minecraft:carrot"], cookedCount: 1, type: "oven" },
     { dish: "veggiesdelight:carrot_cake_slice", ingredients: ["veggiesdelight:carrot_cake"], cookedCount: 7, type: "feast" },
-    { dish: "minecraft:golden_carrot", ingredients: ["minecraft:gold_nugget","minecraft:gold_nugget", "minecraft:gold_nugget", "minecraft:gold_nugget","minecraft:carrot", "minecraft:gold_nugget", "minecraft:gold_nugget", "minecraft:gold_nugget","minecraft:gold_nugget"], cookedCount: 1, type: "crafting_shaped" },
-    { dish: "farmersdelight:vegetable_noodles", ingredients: ["minecraft:carrot", "#c:mushrooms", "#c:foods/pasta", "#c:foods/leafy_green", "#c:foods/vegetable"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "minecraft:golden_carrot", ingredients: ["minecraft:gold_nugget", "minecraft:gold_nugget", "minecraft:gold_nugget", "minecraft:gold_nugget", "minecraft:carrot", "minecraft:gold_nugget", "minecraft:gold_nugget", "minecraft:gold_nugget", "minecraft:gold_nugget"], cookedCount: 1, type: "crafting_shaped" },
+    { dish: "farmersdelight:vegetable_noodles", ingredients: ["minecraft:carrot", "#minecraft:mushroom", "#c:foods/pasta", "#c:foods/leafy_green", "#c:foods/vegetable"], cookedCount: 1, type: "cooking_pot" },
     { dish: "farmersdelight:vegetable_soup", ingredients: ["minecraft:carrot", "minecraft:potato", "#c:foods/vegetable", "#c:foods/leafy_green"], cookedCount: 1, type: "cooking_pot" },
     // // Potato
     { dish: "farmersdelight:stuffed_potato", ingredients: ["minecraft:baked_potato", "#c:foods/cooked_beef", "#society:small_milk"], cookedCount: 1, type: "crafting_shapeless" },
     { dish: "veggiesdelight:potato_noodle", ingredients: ["minecraft:potato", "minecraft:potato", "minecraft:potato"], cookedCount: 3, type: "cooking_pot" },
     { dish: "farmersdelight:steak_and_potatoes", ingredients: ["minecraft:baked_potato", "minecraft:cooked_beef", "minecraft:bowl", "farmersdelight:onion", "farmersdelight:cooked_rice"], cookedCount: 1, type: "crafting_shapeless" },
     { dish: "minecraft:baked_potato", ingredients: ["minecraft:potato"], cookedCount: 1, type: "smoker" },
-    { dish: "nomansland:mashed_potatoes_with_mushrooms", ingredients: ["#c:mushrooms", "#c:mushrooms", "#c:mushrooms", "minecraft:potato", "minecraft:potato"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "nomansland:mashed_potatoes_with_mushrooms", ingredients: ["#minecraft:mushroom", "#minecraft:mushroom", "#minecraft:mushroom", "minecraft:potato", "minecraft:potato"], cookedCount: 1, type: "cooking_pot" },
     { dish: "veggiesdelight:potato_noodles", ingredients: ["veggiesdelight:potato_noodle", "veggiesdelight:garlic", "farmersdelight:onion"], cookedCount: 1, type: "cooking_pot" },
     // // Sweet Potatoes
     { dish: "veggiesdelight:baked_sweet_potato", ingredients: ["veggiesdelight:sweet_potato"], cookedCount: 1, type: "smoker" },
@@ -89,14 +89,14 @@ const dishes = [
     { dish: "vintagedelight:pickle_soup", ingredients: ["vintagedelight:pickle", "farmersdelight:onion", "minecraft:potato", "minecraft:bowl"], cookedCount: 1, type: "cooking_pot" },
     // // Eggplant
     { dish: "culturaldelights:smoked_eggplant", ingredients: ["culturaldelights:eggplant"], cookedCount: 1, type: "smoker" },
-    { dish: "culturaldelights:poached_eggplants", ingredients: ["#c:crops/eggplant", "farmersdelight:onion", "farmersdelight:tomato_sauce", "#c:eggs"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "culturaldelights:poached_eggplants", ingredients: ["culturaldelights:eggplant", "farmersdelight:onion", "farmersdelight:tomato_sauce", "#c:eggs"], cookedCount: 1, type: "cooking_pot" },
     { dish: "culturaldelights:eggplant_burger", ingredients: ["minecraft:bread", "culturaldelights:eggplant", "#c:foods/leafy_green", "farmersdelight:tomato"], cookedCount: 1, type: "crafting_shapeless" },
     { dish: "culturaldelights:eggplant_parmesan_block", ingredients: ["culturaldelights:eggplant", "#society:small_milk", "#c:eggs", "farmersdelight:raw_pasta", "farmersdelight:tomato_sauce", "#c:foods/bread"], cookedCount: 1, type: "cooking_pot" },
     { dish: "culturaldelights:eggplant_parmesan", ingredients: ["culturaldelights:eggplant_parmesan_block"], cookedCount: 4, type: "feast" },
     // // Corn
-    { dish: "culturaldelights:popcorn", ingredients: ["culturaldelights:corn_kernels"], cookedCount: 1, type: "smoker" },
-    { dish: "culturaldelights:creamed_corn", ingredients: ["#society:small_milk", "culturaldelights:corn", "culturaldelights:corn"], cookedCount: 1, type: "cooking_pot" },
-    { dish: "culturaldelights:elote", ingredients: ["#society:mayo", "culturaldelights:corn", "farmersdelight:onion", "#c:cheese"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "culturaldelights:popcorn", ingredients: ["culturaldelights:corn_cob", "society:oil"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "culturaldelights:creamed_corn", ingredients: ["#society:small_milk", "culturaldelights:corn_cob", "culturaldelights:corn_cob"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "culturaldelights:elote", ingredients: ["#society:small_mayonnaise", "culturaldelights:corn_cob", "farmersdelight:onion", "#c:cheese"], cookedCount: 1, type: "cooking_pot" },
     // // Ghost Pepper
     { dish: "vintagedelight:ghost_charcoal", ingredients: ["vintagedelight:ghost_pepper"], cookedCount: 1, type: "smoker" },
     { dish: "vintagedelight:ghostly_chili", ingredients: ["vintagedelight:ghost_pepper", "vintagedelight:ghost_pepper", "minecraft:carrot", "farmersdelight:tomato", "farmersdelight:minced_beef"], cookedCount: 1, type: "cooking_pot" },
@@ -105,9 +105,9 @@ const dishes = [
     { dish: "vintagedelight:pad_thai", ingredients: ["farmersdelight:raw_pasta", "farmersdelight:raw_pasta", "vintagedelight:peanut", "#c:eggs", "minecraft:dried_kelp"], cookedCount: 1, type: "cooking_pot" },
     { dish: "vintagedelight:honey_roasted_peanut", ingredients: ["vintagedelight:roasted_peanut", "vintagedelight:roasted_peanut", "vintagedelight:roasted_peanut", "vintagedelight:roasted_peanut", "vintagedelight:roasted_peanut", "minecraft:honey_bottle"], cookedCount: 5, type: "cooking_pot" },
     { dish: "vintagedelight:roasted_peanut", ingredients: ["vintagedelight:peanut"], cookedCount: 1, type: "smoker" },
-    { dish: "vintagedelight:pb_j", ingredients: ["minecraft:bread", "vintagedelight:nut_mash_bottle", "#cintagedelight:sweet_jam_bottles"], cookedCount: 1, type: "crafting_shapeless" },
+    { dish: "vintagedelight:pb_j", ingredients: ["minecraft:bread", 'society:peanut_preserves', 'society:sweet_berries_preserves'], cookedCount: 1, type: "crafting_shapeless" },
     // // Onion
-    { dish: "farmersdelight:onion_soup", ingredients: ["farmersdelight:onion", "farmersdelight:onion", "minecraft:bread", "#society:small_milk"], cookedCount: 1, type: "cooking_pot"},
+    { dish: "farmersdelight:onion_soup", ingredients: ["farmersdelight:onion", "farmersdelight:onion", "minecraft:bread", "#society:small_milk"], cookedCount: 1, type: "cooking_pot" },
     // Enable when Art { dish: "society:onion_rings", ingredients: ["farmersdelight:onion", "#c:foods/dough", "society:oil"], cookedCount: 1, type: "cooking_pot"},
     // Enable when Art { dish: "society:onion_kugel", ingredients: ["farmersdelight:onion", "farmersdelight:pie_crust", "#c:eggs"], cookedCount: 1, type: "cooking_pot"},
     // Enable when Art { dish: "society:onion_tart", ingredients: ["farmersdelight:onion", "#c:foods/dough", "#society:small_milk", "#c:cheese"], cookedCount: 1, type: "cooking_pot"},
@@ -133,8 +133,9 @@ const dishes = [
     { dish: "farmersdelight:shepherds_pie_block", ingredients: ["minecraft:baked_potato", "#society:small_milk", "minecraft:baked_potato", "#c:foods/cooked_mutton", "#c:foods/cooked_mutton", "#c:foods/cooked_mutton", "farmersdelight:onion", "minecraft:bowl", "farmersdelight:onion"], cookedCount: 1, type: "oven" },
     { dish: "farmersdelight:plate_of_shepherds_pie", ingredients: ["farmersdelight:shepherds_pie_block"], cookedCount: 4, type: "feast" },
     { dish: "farmersdelight:mutton_wrap", ingredients: ["culturaldelights:tortilla", "#c:foods/cooked_mutton", "#c:foods/leafy_green", "farmersdelight:onion"], cookedCount: 1, type: "crafting_shapeless" },
-    // // Goat
-    { dish: "windsweptdelights:cooked_goat_shanks", ingredients: ["windsweptdelights:goat_shanks"], cookedCount: 1, type: "smoker" },
+    // Goat
+    { dish: "windswept_delights:goat_shanks", ingredients: ["windswept:goat"], cookedCount: 2, type: "chopping" },
+    { dish: "windswept_delights:cooked_goat_shanks", ingredients: ["windswept_delights:goat_shanks"], cookedCount: 1, type: "smoker" },
     { dish: "windswept:cooked_goat", ingredients: ["windswept:goat"], cookedCount: 1, type: "smoker" },
     { dish: "windswept:goat_stew", ingredients: ["#c:foods/raw_goat", "minecraft:potato", "farmersdelight:rice"], cookedCount: 1, type: "cooking_pot" },
     { dish: "culturaldelights:mutton_sandwich", ingredients: ["minecraft:bread", "#c:foods/cooked_mutton", "#c:eggs", "minecraft:beetroot"], cookedCount: 1, type: "crafting_shapeless" },
@@ -172,6 +173,11 @@ const dishes = [
     { dish: "atmospheric:roasted_yucca_fruit", ingredients: ["atmospheric:yucca_fruit"], cookedCount: 1, type: "smoker" },
     { dish: "atmospheric:yucca_gateau", ingredients: ["atmospheric:roasted_yucca_fruit", "atmospheric:aloe_gel_bottle", "atmospheric:roasted_yucca_fruit", "minecraft:wheat", "atmospheric:yucca_flower", "minecraft:wheat"], cookedCount: 1, type: "oven" },
     { dish: "atmospheric:roasted_yucca_bundle", ingredients: ["atmospheric:yucca_bundle"], cookedCount: 1, type: "smoker" },
+    // Venison
+    { dish: "wildernature:cooked_venison", ingredients: ["windswept_delights:goat_shanks"], cookedCount: 1, type: "smoker" },
+    // Misc
+    { dish: "nomansland:trail_mix", ingredients: ["#society:nut", "#minecraft:mushroom", "#c:foods/berry"], cookedCount: 4, type: "crafting_shapeless" },
+
 ]
 // TODO: Balance last
 const tagFoodValues = {
@@ -186,6 +192,17 @@ const tagFoodValues = {
     "#society:large_milk": 64,
     "#society:mayo": 32,
 
+    "#society:nut": 6,
+    "#minecraft:mushroom": 16,
+    "#starcatcher_delight:filet_fishes": 32,
+    "#c:cheese": 64,
+    "#society:small_milk": 16,
+    "#society:large_milk": 64,
+    "#society:small_mayonnaise": 48,
+    "#c:foods/berry": 16,
+    "#c:foods/leafy_green": 96,
+    "#c:foods/cooked_mutton": 60,
+    "#c:foods/raw_goat": 40
 }
 const cookingStationMultipliers = {
     smoker: 1.25,
@@ -201,17 +218,32 @@ const getCookingStationMult = (type) => cookingStationMultipliers[type] ?? 1;
 
 const calculateDishValue = (ingredients, cookedCount, type) => {
     if (debug) {
-        console.log("incredients: " + ingredients)
+        console.log("ingredients: " + ingredients)
         ingredients.forEach((ingredient) => {
             console.log((ingredient.includes("#") ? tagFoodValues[ingredient] : foodMap.get(ingredient)))
         })
     }
-    let sum = ingredients.reduce((acc, ingredient) => acc + (ingredient.includes("#") ? tagFoodValues[ingredient] : foodMap.get(ingredient)), 0);
+    let sum = ingredients.reduce((acc, ingredient) => {
+        if (ingredient.includes("#")) {
+            if (!Object.hasOwn(tagFoodValues, ingredient)) {
+                console.error(`[SELLING BIN CALC ERROR]: Missing tag in tagFoodValues: "${ingredient}"`);
+                return acc;
+            }
+            return acc + tagFoodValues[ingredient];
+        }
+
+        if (!foodMap.has(ingredient)) {
+            console.error(`[SELLING BIN CALC ERROR]: Missing sell value for ingredient: "${ingredient}"`);
+            return acc;
+        }
+
+        return acc + foodMap.get(ingredient);
+    }, 0);
     if (debug) console.log(`Sum: ${sum} | After Mult: ${((sum *= getCookingStationMult(type)) / cookedCount)}`)
     return Math.floor(((sum *= getCookingStationMult(type)) / cookedCount));
 }
 const calculatePrice = (cropDefinition) => {
-    const { dropCount, growDays, regrowDays, seasons, yearTwo, lootOnly, reeseedable, customMult, brokenblock } = cropDefinition;
+    const { dropCount, growDays, regrowDays, seasons, yearTwo, lootOnly, reeseedable, customMult, brokenBlock } = cropDefinition;
     let singleHarvest = regrowDays == undefined;
     let value = 0;
     if (singleHarvest) {
@@ -228,20 +260,20 @@ const calculatePrice = (cropDefinition) => {
         value -= (4 * (seasons.length - 1))
     }
     if (seasons.includes("summer")) value /= 1.05
-    if (reeseedable) value /= 1.35
-    if (singleHarvest) value *= 1.5;
+    if (reeseedable) value /= 1.25
+    if (singleHarvest) value *= 1.2;
     if (growDays >= 5) {
-        if (singleHarvest) value *= 1.2;
+        if (singleHarvest) value *= 1.1;
         else value *= 1.05;
     }
     if (growDays > 7) {
-        if (singleHarvest) value *= 1.3;
-        else value *= 1.2;
+        if (singleHarvest) value *= 1.1;
+        else value *= 1.05;
     }
-    if (yearTwo) value *= 1.2;
-    if (lootOnly) value *= 1.3;
+    if (yearTwo) value *= 1.15;
+    if (lootOnly) value *= 1.25;
     if (customMult) value *= customMult;
-    if (brokenblock) value = Math.floor(value / 9) * 9;
+    if (brokenBlock) value = Math.floor(value / 9) * 9;
     return Math.round(value);
 }
 
@@ -261,8 +293,11 @@ const mapSeasonsToIcons = (seasons) => {
 let calculateWineValue = (cropValue) => 3 * (cropValue * 3);
 let calculatePreservesValue = (cropValue) => (2 * (cropValue * 2)) + 64;
 let calculatePickleValue = (cropValue) => cropValue * 3;
-let calculateDriedValue = (cropValue) => (cropValue * 5 * 2) + 64;
+let calculateDriedValue = (cropValue) => (5 * (cropValue * 2)) + 128;
+let calculateMayoValue = (eggValue) => (2 * eggValue) + 32;
+let calculateCheeseValue = (cheeseValue) => (2 * cheeseValue);
 let calculatePristineValue = (baseValue) => (baseValue * 6) + 48;
+let calculateSmokeFishedValue = (baseValue) => (baseValue * 4);
 
 const formatItemName = (id) => Item.of(id).displayName.getString().replace('[', '').replace(']', '')
 if (debug) {
@@ -284,7 +319,8 @@ global.MILK.forEach((x) => foodMap.set(x.item, x.value))
 global.MEAT.forEach((x) => foodMap.set(x.item, x.value))
 global.MISC_FOOD.forEach((x) => foodMap.set(x.item, x.value))
 global.MISC_ANIMAL_PRODUCTS.forEach((x) => foodMap.set(x.item, x.value))
-
+foodMap.set("minecraft:gold_nugget", 3)
+foodMap.set("minecraft:bowl", 1)
 ServerEvents.generateData('after_mods', (e) => {
     let data = { values: {} }
     let baseCropValue;
@@ -293,32 +329,53 @@ ServerEvents.generateData('after_mods', (e) => {
             baseCropValue = calculatePrice(crop)
             data.values[crop.item] = global.getSaleData(baseCropValue, [])
             foodMap.set(crop.item, baseCropValue);
-            if (crop.storageblock) data.values[crop.storageblock] = global.getSaleData(baseCropValue * 9, [])
-            if (crop.brokenblock) data.values[crop.brokenblock] = global.getSaleData(Math.round(baseCropValue / 9), [])
-            if (crop.products.includes("preserves")) data.values[`society:${crop.item.path}_preserves`] = global.getSaleData(calculatePreservesValue(baseCropValue), [])
-            if (crop.products.includes("wine") && crop.wine) data.values[crop.wine] = global.getSaleData(calculateWineValue(baseCropValue), [])
+            if (crop.storageBlock) data.values[crop.storageBlock] = global.getSaleData(baseCropValue * 9, [])
+            if (crop.brokenBlock) data.values[crop.brokenBlock] = global.getSaleData(Math.round(baseCropValue / 9), [])
+            if (crop.products.includes("preserves")) {
+                data.values[`society:${crop.item.path}_preserves`] = global.getSaleData(calculatePreservesValue(baseCropValue), [])
+                foodMap.set(`society:${crop.item.path}_preserves`, calculatePreservesValue(baseCropValue));
+            }
+            if (crop.products.includes("wine") && crop.wine) data.values[crop.wine] = global.getSaleData(calculateWineValue(baseCropValue), ["wine"])
             if (crop.products.includes("pickle")) data.values[crop.pickle ? crop.pickle : `society:pickled_${crop.item.path}`] = global.getSaleData(calculatePickleValue(baseCropValue), [])
             if (crop.products.includes("dried")) data.values[crop.dried ? crop.dried : `society:dried_${crop.item.path}`] = global.getSaleData(calculateDriedValue(baseCropValue), [])
         }
     })
     global.FORAGE_CROPS.forEach((crop) => {
-        if (!crop.blocked) {
-            data.values[crop.item] = global.getSaleData(crop.value, [])
-            foodMap.set(crop.item, crop.value);
-            if (crop.storageblock) data.values[crop.storageblock] = global.getSaleData(crop.value * 9, [])
-            if (crop.brokenblock) data.values[crop.brokenblock] = global.getSaleData(Math.round(crop.value / 9), [])
-            if (crop.products.includes("preserves")) data.values[`society:${crop.item.path}_preserves`] = global.getSaleData(calculatePreservesValue(crop.value), [])
-            if (crop.products.includes("wine") && crop.wine) data.values[crop.wine] = global.getSaleData(calculateWineValue(crop.value), [])
-            if (crop.products.includes("pickle")) data.values[crop.pickle ? crop.pickle : `society:pickled_${crop.item.path}`] = global.getSaleData(calculatePickleValue(crop.value), [])
-            if (crop.products.includes("dried")) data.values[crop.dried ? crop.dried : `society:dried_${crop.item.path}`] = global.getSaleData(calculateDriedValue(crop.value), [])
-        }
+        data.values[crop.item] = global.getSaleData(crop.value, [])
+        foodMap.set(crop.item, crop.value);
+        if (crop.storageBlock) data.values[crop.storageBlock] = global.getSaleData(crop.value * 9, [])
+        if (crop.brokenBlock) data.values[crop.brokenBlock] = global.getSaleData(Math.round(crop.value / 9), [])
+        if (crop.products.includes("preserves")) data.values[`society:${crop.item.path}_preserves`] = global.getSaleData(calculatePreservesValue(crop.value), [])
+        if (crop.products.includes("wine") && crop.wine) data.values[crop.wine] = global.getSaleData(calculateWineValue(crop.value), ["wine"])
+        if (crop.products.includes("pickle")) data.values[crop.pickle ? crop.pickle : `society:pickled_${crop.item.path}`] = global.getSaleData(calculatePickleValue(crop.value), [])
+        if (crop.products.includes("dried")) data.values[crop.dried ? crop.dried : `society:dried_${crop.item == "nomansland:shelf_mushroom" ? "saddle_mushroom" : crop.item.path}`] = global.getSaleData(calculateDriedValue(crop.value), [])
     })
     global.MUSHROOMS.forEach((crop) => {
-        if (!crop.blocked) {
-            data.values[crop.item] = global.getSaleData(crop.value, [])
-            data.values[crop.dried ? crop.dried : `society:dried_${crop.item.path}`] = global.getSaleData(calculateDriedValue(crop.value), [])
-            foodMap.set(crop.item, crop.value);
-        }
+        data.values[crop.item] = global.getSaleData(crop.value, [])
+        data.values[crop.dried ? crop.dried : `society:dried_${crop.item.path}`] = global.getSaleData(calculateDriedValue(crop.value), [])
+        foodMap.set(crop.item, crop.value);
+    })
+    global.EGGS.forEach((egg) => {
+        data.values[egg.item] = global.getSaleData(egg.value, [])
+        if (egg.mayo) data.values[egg.mayo] = global.getSaleData(calculateMayoValue(egg.value), [])
+    })
+    global.MILK.forEach((milk) => {
+        data.values[milk.item] = global.getSaleData(milk.value, [])
+        if (milk.cheese) data.values[milk.cheese] = global.getSaleData(calculateCheeseValue(milk.value), [])
+        if (milk.lgMilk) data.values[milk.lgMilk] = global.getSaleData(milk.value * 4, [])
+        if (milk.lgCheese) data.values[milk.lgCheese] = global.getSaleData(calculateCheeseValue(milk.value * 4), [])
+    })
+    global.MEAT.forEach((meat) => {
+        data.values[meat.item] = global.getSaleData(meat.value, [])
+    })
+    global.MISC_ANIMAL_PRODUCTS.forEach((product) => {
+        data.values[product.item] = global.getSaleData(product.value, [])
+    })
+    global.MISC_FORAGING.forEach((forage) => {
+        data.values[forage.item] = global.getSaleData(forage.value, [])
+    })
+    global.MISC_ARTISAN.forEach((product) => {
+        data.values[product.item] = global.getSaleData(product.value, [])
     })
     global.LOGS.forEach((log) => {
         data.values[log.item] = global.getSaleData(log.value, [])
@@ -326,16 +383,54 @@ ServerEvents.generateData('after_mods', (e) => {
     })
     global.MINERALS.forEach((mineral) => {
         data.values[mineral.item] = global.getSaleData(mineral.value, [])
-        if (mineral.storageblock) data.values[mineral.storageblock] = global.getSaleData(mineral.value * 9, [])
+        if (mineral.storageBlock) data.values[mineral.storageBlock] = global.getSaleData(mineral.value * 9, [])
         data.values[`society:pristine_${mineral.item.path}`] = global.getSaleData(calculatePristineValue(mineral.value), [])
     })
     global.GEMS.forEach((mineral) => {
         data.values[mineral.item] = global.getSaleData(mineral.value, [])
-        if (mineral.storageblock) data.values[mineral.storageblock] = global.getSaleData(mineral.value * 9, [])
+        if (mineral.storageBlock) data.values[mineral.storageBlock] = global.getSaleData(mineral.value * 9, [])
         data.values[`society:pristine_${mineral.item.path}`] = global.getSaleData(calculatePristineValue(mineral.value), [])
+    })
+    global.METALS.forEach((rawMetal) => {
+        data.values[rawMetal.item] = global.getSaleData(rawMetal.value, [])
+        if (rawMetal.storageBlock) data.values[rawMetal.storageBlock] = global.getSaleData(rawMetal.value * 9, [])
+        if (rawMetal.ingot) data.values[rawMetal.ingot] = global.getSaleData(Math.floor(rawMetal.value * 1.5), [])
+        if (rawMetal.ingotBlock) data.values[rawMetal.ingotBlock] = global.getSaleData(Math.floor(rawMetal.value * 1.5) * 9, [])
     })
     global.ARTIFACTS.forEach((mineral) => {
         data.values[mineral.item] = global.getSaleData(mineral.value, [])
+    })
+    let bugObj = {}
+    global.BUGS.forEach((bug) => {
+        bugObj[bug.item] = bug.value;
+    })
+    data.values["bugsnatch:bug"] = global.getSaleData(0, [], {
+        "type": "society:bugsnatch_processor",
+        "bugs": bugObj
+    })
+    let butterflyObj = {}
+    let mothObj = {}
+    global.LONGWINGS.forEach((wing) => {
+        if (wing.type == "butterfly") {
+            butterflyObj[wing.variant] = Math.round((16 - wing.rarity) * 78);
+        } else {
+            mothObj[wing.variant] = Math.round((16 - wing.rarity) * 78);
+        }
+    })
+    data.values["longwings:butterfly"] = global.getSaleData(0, [], {
+        "type": "society:longwings_processor",
+        "variants": butterflyObj
+    });
+    data.values["longwings:moth"] = global.getSaleData(0, [], {
+        "type": "society:longwings_processor",
+        "variants": mothObj
+    });
+    // Roe: roundPrice(Math.floor(fish.value / 3) + 16),
+    // Aged Roe: roundPrice((Math.floor(fish.value / 3) + 16) * 15)
+    global.FISH.forEach((fish) => {
+        data.values[fish.item] = global.getSaleData(fish.value, [])
+        let mappedItemName = global.getFishMappedItemName(fish.item);
+        data.values[`society:smoked_${mappedItemName}`] = global.getSaleData(calculateSmokeFishedValue(fish.value), [])
     })
     // Dish Calculation very last probably idk
     for (const { dish, ingredients, cookedCount, type } of dishes) {
@@ -343,24 +438,133 @@ ServerEvents.generateData('after_mods', (e) => {
         if (isNaN(value)) console.log(`[SELLING BIN CALC ERROR]: NAN found for cooked dish ${dish}`)
         else data.values[dish] = global.getSaleData(value, []);
         foodMap.set(dish, value);
-        console.log(`Setting: ${dish} to ${value}`)
-        console.log(foodMap.get(dish))
     }
 
-    console.log(data)
     e.json('selling_bin:data_maps/item/selling_bin_value.json', data)
 })
-
-
+const addCookingPotRecipe = (e, output, inputArray, container) => {
+    output = Item.of(output);
+    container = container ? Item.of(container) : undefined;
+    e.custom({
+        type: "farmersdelight:cooking",
+        cookingtime: inputArray.length * 200,
+        experience: 0,
+        ingredients: makeJsonIngredients(inputArray, undefined, { splitCounts: true }),
+        container: container,
+        recipe_book_tab: "meals",
+        result: {
+            id: output.id,
+            count: output.count
+        }
+    })
+}
+const addOvenRecipe = (e, output, inputArray, container, time) => {
+    output = Item.of(output);
+    container = container ? Item.of(container) : undefined;
+    e.custom({
+        type: "culturaldelights:baking",
+        cookingtime: inputArray.length * 400,
+        experience: 0,
+        ingredients: makeJsonIngredients(inputArray, undefined, { splitCounts: true }),
+        result: {
+            id: output.id,
+            count: output.count
+        }
+    }
+    )
+}
 ServerEvents.recipes((e) => {
     for (const { dish, ingredients, cookedCount, container, time, type } of dishes) {
         e.remove({ output: dish });
         if (type == "cooking_pot") {
-            cookingPotRecipeHelper(e, { id: dish, count: cookedCount }, ingredients.filter((x) => x !== "minecraft:air"), time);
+            addCookingPotRecipe(e, { id: dish, count: cookedCount }, ingredients.filter((x) => x !== "minecraft:air"), time);
+        }
+        if (type == "oven") {
+            addOvenRecipe(e, { id: dish, count: cookedCount }, ingredients.filter((x) => x !== "minecraft:air"), time);
+        }
+        if (type == "crafting_shapeless") {
+            e.shapeless(`${cookedCount}x ${dish}`, ingredients)
         }
     }
 });
-
+const addClassificationTags = (e, productType, registryArray) => {
+    registryArray.forEach((registryItem) => {
+        e.add(`society:${productType}_product`, registryItem.item);
+        if (registryItem.classifications) {
+            registryItem.classifications.forEach((classific) => {
+                let resolvedTag;
+                switch (classific) {
+                    case "fruit":
+                        resolvedTag = 'c:foods/fruit';
+                        break;
+                    case "berry":
+                        resolvedTag = 'c:foods/berry';
+                        break;
+                    case "mushroom":
+                        resolvedTag = "minecraft:mushroom";
+                        break;
+                    case "vegetable":
+                        resolvedTag = 'c:foods/vegetable'
+                        break;
+                    default:
+                        resolvedTag = `society:${classific}`;
+                };
+                e.add(resolvedTag, registryItem.item);
+            });
+        };
+    });
+}
+const addProductTypeTags = (e, productType, registryArray) => {
+    registryArray.forEach((registryItem) => {
+        e.add(`society:${productType}_product`, registryItem.item);
+    });
+}
 ServerEvents.tags('item', (e) => {
     dishes.forEach((dish) => !dish.notDish && e.add('society:dish', dish.dish))
+    addClassificationTags(e, "farmer", global.CROP_DEFINITIONS);
+    addClassificationTags(e, "farmer", global.CROP_DEFINITIONS);
+    addProductTypeTags(e, "farmer", global.MISC_ANIMAL_PRODUCTS);
+    addProductTypeTags(e, "farmer", global.MEAT);
+    addProductTypeTags(e, "farmer", global.MILK);
+    addProductTypeTags(e, "farmer", global.EGGS);
+    addClassificationTags(e, "farmer", global.FORAGE_CROPS);
+    addClassificationTags(e, "farmer", global.MUSHROOMS,);
+    addProductTypeTags(e, "farmer", global.MISC_FORAGING);
+    addProductTypeTags(e, "farmer", global.LOGS);
+    addProductTypeTags(e, "farmer", global.BUGS);
+    addProductTypeTags(e, "farmer", global.LONGWINGS);
+
+    addProductTypeTags(e, "geologist", global.METALS);
+    addProductTypeTags(e, "geologist", global.GEMS);
+    addProductTypeTags(e, "geologist", global.MINERALS);
+    addProductTypeTags(e, "geologist", global.MISC_GEOLOGIST);
+
+
+    addProductTypeTags(e, "artisan", global.MISC_ARTISAN);
+
+    addProductTypeTags(e, "adventurer", global.ARTIFACTS);
+
+    addProductTypeTags(e, "fish", global.FISH);
 })
+
+LootJS.lootTables((e) => {
+    global.CROP_DEFINITIONS.forEach((crop) => {
+        if (!crop.blocked && crop.cropBlock) {
+            console.log("Crop: " + crop.cropBlock)
+            e.modifyBlockTables(crop.cropBlock).modifyEntry((entry) => {
+                if (entry.isItem() && entry.item.id === crop.item) {
+                    console.log(entry.getFunctions())
+                    entry.getFunctions();
+                    entry.setCount(crop.dropCount)
+                } else {
+                    return LootEntry.empty();
+                }
+                return entry
+
+            })
+        }
+    })
+});
+
+
+

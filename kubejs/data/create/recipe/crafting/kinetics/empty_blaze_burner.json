@@ -6,7 +6,7 @@
       "tag": "forge:netherrack"
     },
     "I": {
-      "tag": "forge:plates/lead"
+      "tag": "c:plates/lead"
     }
   },
   "pattern": [
@@ -15,7 +15,7 @@
     " I "
   ],
   "result": {
-    "item": "create:empty_blaze_burner"
+    "id": "create:empty_blaze_burner"
   },
   "show_notification": true
 }

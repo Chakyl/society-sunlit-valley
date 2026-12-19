@@ -9,7 +9,7 @@
       "item": "create:belt_connector"
     },
     "I": {
-      "tag": "forge:plates/copper"
+      "tag": "c:plates/copper"
     }
   },
   "pattern": [
@@ -18,7 +18,7 @@
     "I"
   ],
   "result": {
-    "item": "create:hose_pulley"
+    "id": "create:hose_pulley"
   },
   "show_notification": true
 }

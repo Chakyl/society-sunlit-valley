@@ -42,7 +42,7 @@ StartupEvents.registry("block", (e) => {
     .tagBlock("minecraft:crops")
     .randomTick((tick) => { })
     .item((seedItem) => {
-      seedItem.texture("society:item/ancient_seed");
+      seedItem.texture("society:item/seeds/ancient_seed");
     });
 
   e.create("society:tubabacco_leaf", "crop")
@@ -65,7 +65,7 @@ StartupEvents.registry("block", (e) => {
     .tagBlock("minecraft:crops")
     .randomTick((tick) => { })
     .item((seedItem) => {
-      seedItem.texture("society:item/tubabacco_seed");
+      seedItem.texture("society:item/seeds/tubabacco_seed");
     })
 
   e.create("society:hops", "crop")
@@ -81,32 +81,25 @@ StartupEvents.registry("block", (e) => {
     })
     .survive((state, level, pos) => global.surviveCheck(level, pos))
     // .dropSeed(false)
-    .crop("brewery:hops", 1)
+    .crop("society:hops", 1)
     .tagBlock("minecraft:mineable/hoe")
     .tagBlock("minecraft:crops")
     .randomTick((tick) => { })
     .item((seedItem) => {
-      seedItem.texture("brewery:item/hops_seeds");
+      seedItem.texture("society:item/seeds/hops_seeds");
     });
 
   e.create("society:blueberry", "crop")
-    .age(14, (builder) => {
+    .age(7, (builder) => {
       builder
         .shape(0, 0, 0, 0, 16, 4, 16)
         .shape(1, 0, 0, 0, 16, 6, 16)
         .shape(2, 0, 0, 0, 16, 6, 16)
-        .shape(3, 0, 0, 0, 16, 6, 16)
-        .shape(4, 0, 0, 0, 16, 6, 16)
-        .shape(5, 0, 0, 0, 16, 12, 16)
-        .shape(6, 0, 0, 0, 16, 12, 16)
-        .shape(7, 0, 0, 0, 16, 12, 16)
-        .shape(8, 0, 0, 0, 16, 12, 16)
-        .shape(9, 0, 0, 0, 16, 16, 16)
-        .shape(10, 0, 0, 0, 16, 16, 16)
-        .shape(11, 0, 0, 0, 16, 16, 16)
-        .shape(12, 0, 0, 0, 16, 16, 16)
-        .shape(13, 0, 0, 0, 16, 16, 16)
-        .shape(14, 0, 0, 0, 16, 20, 16);
+        .shape(3, 0, 0, 0, 16, 12, 16)
+        .shape(4, 0, 0, 0, 16, 12, 16)
+        .shape(5, 0, 0, 0, 16, 16, 16)
+        .shape(6, 0, 0, 0, 16, 16, 16)
+        .shape(7, 0, 0, 0, 16, 20, 16);
     })
     .survive((state, level, pos) => global.surviveCheck(level, pos))
     // .dropSeed(false)
@@ -115,20 +108,18 @@ StartupEvents.registry("block", (e) => {
     .tagBlock("minecraft:crops")
     .randomTick((tick) => { })
     .item((seedItem) => {
-      seedItem.texture("society:item/blueberry_seeds");
+      seedItem.texture("society:item/seeds/blueberry_seeds");
     });
     
   e.create("society:cranberry", "crop")
-    .age(7, (builder) => {
+    .age(5, (builder) => {
       builder
         .shape(0, 0, 0, 0, 16, 4, 16)
         .shape(1, 0, 0, 0, 16, 6, 16)
         .shape(2, 0, 0, 0, 16, 6, 16)
         .shape(3, 0, 0, 0, 16, 12, 16)
         .shape(4, 0, 0, 0, 16, 12, 16)
-        .shape(5, 0, 0, 0, 16, 12, 16)
-        .shape(6, 0, 0, 0, 16, 12, 16)
-        .shape(7, 0, 0, 0, 16, 16, 16)
+        .shape(5, 0, 0, 0, 16, 16, 16)
     })
     .survive((state, level, pos) => global.surviveCheck(level, pos))
     // .dropSeed(false)
@@ -137,7 +128,7 @@ StartupEvents.registry("block", (e) => {
     .tagBlock("minecraft:crops")
     .randomTick((tick) => { })
     .item((seedItem) => {
-      seedItem.texture("society:item/cranberry_seeds");
+      seedItem.texture("society:item/seeds/cranberry_seeds");
     })
   // e.create("society:eggplant", "crop")
   //   .age(6, (builder) => {
@@ -157,7 +148,7 @@ StartupEvents.registry("block", (e) => {
   //   .tagBlock("minecraft:crops")
   //   .randomTick((tick) => { })
   //   .item((seedItem) => {
-  //     seedItem.texture("society:item/eggplant_seeds");
+  //     seedItem.texture("society:item/seeds/eggplant_seeds");
   //   }).blockstateJson = {
   //   multipart: [
   //     {
@@ -210,7 +201,7 @@ StartupEvents.registry("block", (e) => {
   //   .tagBlock("minecraft:crops")
   //   .randomTick((tick) => { })
   //   .item((seedItem) => {
-  //     seedItem.texture("society:item/carrot_seed");
+  //     seedItem.texture("society:item/seeds/carrot_seeds");
   //   }).blockstateJson = {
   //   variants: {
   //     "age=0": {
@@ -259,7 +250,7 @@ StartupEvents.registry("block", (e) => {
   //   .tagBlock("minecraft:crops")
   //   .randomTick((tick) => { })
   //   .item((seedItem) => {
-  //     seedItem.texture("society:item/potato_seed");
+  //     seedItem.texture("society:item/seeds/potato_seed");
   //   }).blockstateJson = {
   //   variants: {
   //     "age=0": {
@@ -305,7 +296,7 @@ StartupEvents.registry("block", (e) => {
   //   .tagBlock("minecraft:crops")
   //   .randomTick((tick) => { })
   //   .item((seedItem) => {
-  //     seedItem.texture("society:item/onion_seed");
+  //     seedItem.texture("society:item/seeds/onion_seed");
   //   }).blockstateJson = {
   //   variants: {
   //     "age=0": [
@@ -366,7 +357,7 @@ StartupEvents.registry("block", (e) => {
   //   .tagBlock("minecraft:crops")
   //   .randomTick((tick) => { })
   //   .item((seedItem) => {
-  //     seedItem.texture("society:item/sweet_potato_seed");
+  //     seedItem.texture("society:item/seeds/sweet_potato_seed");
   //   }).blockstateJson = {
   //   variants: {
   //     "age=0": {
@@ -409,7 +400,7 @@ StartupEvents.registry("block", (e) => {
   //   .tagBlock("minecraft:crops")
   //   .randomTick((tick) => { })
   //   .item((seedItem) => {
-  //     seedItem.texture("society:item/peanut_seed");
+  //     seedItem.texture("society:item/seeds/peanut_seed");
   //   }).blockstateJson = {
   //   variants: {
   //     "age=0": {
@@ -515,6 +506,6 @@ StartupEvents.registry("block", (e) => {
     .tagBlock("minecraft:crops")
     .randomTick((tick) => { })
     .item((seedItem) => {
-      seedItem.texture("society:item/sparkpod_spores");
+      seedItem.texture("society:item/seeds/sparkpod_spores");
     })
 });

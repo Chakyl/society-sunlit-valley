@@ -1,6 +1,7 @@
-
-#Client
-[client]
+[lead]
 	#Should the custom overlay for the brain damage effect be rendered?
 	renderBrainDamageOverlay = true
 
+[core]
+	#Register ponder scenes
+	enablePonders = true

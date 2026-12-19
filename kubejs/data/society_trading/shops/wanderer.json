@@ -1,7 +1,11 @@
 {
   "shop_id": "wanderer",
-  "name": { "translate": "shop.society_trading.wanderer" },
-  "texture": "minecraft:textures/block/light_blue_glazed_terracotta",
+  "name": {
+    "translate": "shop.society_trading.wanderer"
+  },
+  "appearance": {
+    "texture": "minecraft:textures/block/light_blue_glazed_terracotta"
+  },
   "entity": "minecraft:wandering_trader",
   "hidden_from_selector": true,
   "jei_catalyst": {
@@ -238,7 +242,7 @@
         },
         {
           "offer": {
-            "id": "society:slime_contain_protect",
+            "id": "society:slime_contain_profit",
             "count": 1
           },
           "request": {
@@ -246,7 +250,7 @@
             "count": 5
           },
           "numismatics_cost": 20480,
-          "trade_id": "wanderer_slime_contain_protect"
+          "trade_id": "wanderer_slime_contain_profit"
         },
         {
           "offer": {

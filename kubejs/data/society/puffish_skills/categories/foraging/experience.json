@@ -1,0 +1,83 @@
+{
+  "experience_per_level": {
+    "type": "values",
+    "data": {
+      "values": [500, 1000, 2000, 3500, 5000, 7000, 9000, 11000, 13000, 16000]
+    }
+  },
+  "sources": [
+{
+      "type": "puffish_skills:mine_block",
+      "data": {
+        "variables": {
+          "matches_tag": {
+            "operations": [
+              {
+                "type": "get_mined_block_state"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "block": "#society:forage_bush"
+                }
+              }
+            ]
+          },
+          "silk_touch": {
+            "operations": [
+              {
+                "type": "get_tool_item_stack"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "nbt": "{Enchantments:[{id:\"minecraft:silk_touch\"}]}"
+                }
+              }
+            ]
+          },
+          "hardwood": {
+            "operations": [
+              {
+                "type": "get_mined_block_state"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "block": "society:hardwood_log"
+                }
+              }
+            ]
+          },
+          "silk_cocoon": {
+            "operations": [
+              {
+                "type": "get_mined_block_state"
+              },
+              {
+                "type": "puffish_skills:test",
+                "data": {
+                  "block": "crittersandcompanions:silk_cocoon"
+                }
+              }
+            ]
+          }
+        },
+        "experience": [
+          {
+            "condition": "matches_tag",
+            "expression": "20"
+          },
+          {
+            "condition": "!silk_touch & hardwood",
+            "expression": "200"
+          },
+          {
+            "condition": "!silk_touch & silk_cocoon",
+            "expression": "120"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+	id: "172A3E399BDD9CD4"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ id: "01811DF8AF58DE54", item: { components: { "minecraft:custom_data": { altezza: 0, blueprint_name: "shepherd_basic", buildAnyway: 0b, free_build: 1b, lunghezzaX: 0, lunghezzaZ: 0, mirrorX: 0b, mirrorY: 0b, mirrorZ: 0b, nome: "shepherd_basic", owner: "worn", owner_name: "Unknown", remaining_uses: 1b, rotateValue: 0s, skipObstructionBlock: 0b, visualizeBuild: 0b, wasHolding: 0b, worn_set: 1b }, "minecraft:custom_name": "{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.basic_shepherd\"}", "minecraft:damage": 0, "minecraft:lore": ["{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.basic_shepherd.author\"}"] }, count: 1, id: "portable_blueprints:worn_blueprint" } }
+		{ id: "077AD7ADC037C256", item: { components: { "minecraft:custom_data": { blueprint_name: "shepherd_pineconetown", free_build: 1b, remaining_uses: 1b, visualizeBuild: 0b }, "minecraft:custom_name": "{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.pineconetown_shepherd\"}", "minecraft:damage": 0, "minecraft:lore": ["{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.pineconetown_shepherd.author\"}"] }, count: 1, id: "portable_blueprints:worn_blueprint" } }
+		{ id: "67702DFD5E8D45B2", item: { components: { "minecraft:custom_data": { blueprint_name: "shepherd_rural", free_build: 1b, remaining_uses: 1b, visualizeBuild: 0b }, "minecraft:custom_name": "{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.rural_shepherd\"}", "minecraft:damage": 0, "minecraft:lore": ["{\"color\":\"#FFFF00\",\"italic\":false,\"translate\":\"portable_blueprints.worn_blueprint.rural_shepherd.author\"}"] }, count: 1, id: "portable_blueprints:worn_blueprint" } }
+	]
+}

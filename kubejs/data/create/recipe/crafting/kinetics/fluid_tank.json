@@ -3,7 +3,7 @@
   "category": "misc",
   "key": {
     "B": {
-      "tag": "forge:plates/copper"
+      "tag": "c:plates/copper"
     },
     "C": {
       "item": "create:copper_casing"
@@ -15,7 +15,7 @@
     " B "
   ],
   "result": {
-    "item": "create:fluid_tank",
+    "id": "create:fluid_tank",
     "count": 2
   },
   "show_notification": true

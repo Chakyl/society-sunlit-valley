@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "xbx",
+    "xdx",
+    "xxx"
+  ],
+  "key": {
+    "x": {
+      "item": "society:hardwood"
+    },
+    "d": {
+      "item": "minecraft:dirt"
+    },
+    "b": {
+      "item": "society:mossberry"
+    }
+  },
+  "result": {
+    "id": "fertileflowerbeds:wooden_flower_bed",
+    "count": 1
+  }
+}

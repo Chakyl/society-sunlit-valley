@@ -1,0 +1,41 @@
+{
+	"forage": [
+		{
+			"chance": 0.15,
+			"hearts_required": 4,
+			"quality": true,
+			"item": [
+				{
+					"count": 2,
+					"id": "orchard:plum"
+				}
+			]
+		},
+		{
+			"chance": 0.1,
+			"hearts_required": 8,
+			"quality": true,
+			"item": [
+				{
+					"count": 2,
+					"id": "atmospheric:passion_fruit"
+				}
+			]
+		},
+		{
+			"chance": 1,
+			"hearts_required": 2,
+			"quality": true,
+			"item": [
+				{
+					"count": 3,
+					"id": "minecraft:apple"
+				},
+				{
+					"count": 3,
+					"id": "orchard:lychee"
+				}
+			]
+		}
+	]
+}

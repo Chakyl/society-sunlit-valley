@@ -1,0 +1,110 @@
+{
+	"husbandry_1": {
+		"definition": "husbandry_lvl_1",
+		"x": -256,
+		"y": 0,
+		"root": true
+	},
+	"husbandry_2": {
+		"definition": "husbandry_lvl_2",
+		"x": -192,
+		"y": 0,
+		"root": false
+	},
+	"husbandry_3": {
+		"definition": "husbandry_lvl_3",
+		"x": -128,
+		"y": 0,
+		"root": false
+	},
+	"husbandry_4": {
+		"definition": "husbandry_lvl_4",
+		"x": -64,
+		"y": 0,
+		"root": false
+	},
+	"coopmaster": {
+		"definition": "coopmaster",
+		"x": 0,
+		"y": -64,
+		"root": false
+	},
+	"shepherd": {
+		"definition": "shepherd",
+		"x": 0,
+		"y": 64,
+		"root": false
+	},
+	"husbandry_lvl_6_bottom": {
+		"definition": "husbandry_lvl_6",
+		"x": 64,
+		"y": 64,
+		"root": false
+	},
+	"milk_maid": {
+		"definition": "milk_maid",
+		"x": 128,
+		"y": 64,
+		"root": false
+	},
+	"husbandry_lvl_8_bottom": {
+		"definition": "husbandry_lvl_8",
+		"x": 192,
+		"y": 64,
+		"root": false
+	},
+	"husbandry_lvl_9_bottom": {
+		"definition": "husbandry_lvl_9",
+		"x": 256,
+		"y": 64,
+		"root": false
+	},
+	"fungal_friend": {
+		"definition": "fungal_friend",
+		"x": 320,
+		"y": 96,
+		"root": false
+	},
+	"grand_couturier": {
+		"definition": "grand_couturier",
+		"x": 320,
+		"y": 32,
+		"root": false
+	},
+	"fowlraiser": {
+		"definition": "fowlraiser",
+		"x": 128,
+		"y": -64,
+		"root": false
+	},
+	"husbandry_lvl_8_top": {
+		"definition": "husbandry_lvl_8",
+		"x": 192,
+		"y": -64,
+		"root": false
+	},
+	"husbandry_lvl_9_top": {
+		"definition": "husbandry_lvl_9",
+		"x": 256,
+		"y": -64,
+		"root": false
+	},
+	"husbandry_lvl_6_top": {
+		"definition": "husbandry_lvl_6",
+		"x": 64,
+		"y": -64,
+		"root": false
+	},
+	"golden_goose": {
+		"definition": "golden_goose",
+		"x": 320,
+		"y": -96,
+		"root": false
+	},
+	"critter_catcher": {
+		"definition": "critter_catcher",
+		"x": 320,
+		"y": -32,
+		"root": false
+	}
+}

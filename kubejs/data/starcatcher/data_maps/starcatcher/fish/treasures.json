@@ -1,0 +1,64 @@
+{
+  "values": {
+    "#starcatcher:common_entries": {
+      "blacklist": [
+        {
+          "item": "minecraft:fishing_rod"
+        }
+      ],
+      "loot_tables": [
+        {
+          "loot_table": "society:gameplay/fishing/common_fishing"
+        }
+      ]
+    },
+    "#starcatcher:epic_entries": {
+      "blacklist": [
+        {
+          "item": "minecraft:fishing_rod"
+        }
+      ],
+      "loot_tables": [
+        {
+          "loot_table": "society:gameplay/fishing/rare_fishing"
+        }
+      ]
+    },
+    "#starcatcher:legendary_entries": {
+      "blacklist": [
+        {
+          "item": "minecraft:fishing_rod"
+        }
+      ],
+      "loot_tables": [
+        {
+          "loot_table": "society:gameplay/fishing/common_fishing"
+        }
+      ]
+    },
+    "#starcatcher:rare_entries": {
+      "blacklist": [
+        {
+          "item": "minecraft:fishing_rod"
+        }
+      ],
+      "loot_tables": [
+        {
+          "loot_table": "society:gameplay/fishing/rare_fishing"
+        }
+      ]
+    },
+    "#starcatcher:uncommon_entries": {
+      "blacklist": [
+        {
+          "item": "minecraft:fishing_rod"
+        }
+      ],
+      "loot_tables": [
+        {
+          "loot_table":  "society:gameplay/fishing/common_fishing"
+        }
+      ]
+    }
+  }
+}

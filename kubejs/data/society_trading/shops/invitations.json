@@ -1,7 +1,11 @@
 {
   "shop_id": "invitations",
-  "name": { "translate": "shop.society_trading.invitations" },
-  "texture": "dialog:textures/portraits/carpenter",
+  "name": {
+    "translate": "shop.society_trading.invitations"
+  },
+  "appearance": {
+    "texture": "dialog:textures/portraits/carpenter"
+  },
   "hidden_from_auto_trader": true,
   "jei_catalyst": {
     "id": "society:invitation",
@@ -20,8 +24,24 @@
         "count": 4
       },
       "stage_required": "invited_market",
-      "unlock_description": "jei.society_trading.invited_market",
+      "unlock_description": {
+        "translate": "jei.society_trading.invited_market"
+      },
       "trade_id": "village_management_face_note"
+    },
+    {
+      "offer": {
+        "id": "society:home_marker"
+      },
+      "request": {
+        "id": "meadow:fire_log",
+        "count": 1
+      },
+      "stage_required": "invited_market",
+      "unlock_description": {
+        "translate": "jei.society_trading.invited_market"
+      },
+      "trade_id": "village_management_home_marker"
     },
     {
       "offer": {
@@ -32,14 +52,18 @@
         "count": 4
       },
       "stage_required": "invited_market",
-      "unlock_description": "jei.society_trading.invited_market",
+      "unlock_description": {
+        "translate": "jei.society_trading.invited_market"
+      },
       "trade_id": "village_management_blueprints"
     },
     {
       "offer": {
         "id": "society:invitation",
         "count": 1,
-        "nbt": "{\"type\":{\"id\":\"society:market\"}}"
+        "components": {
+          "society:npc_id": "society:market"
+        }
       },
       "request": {
         "id": "meadow:fire_log",
@@ -51,7 +75,9 @@
       "offer": {
         "id": "society:invitation",
         "count": 1,
-        "nbt": "{\"type\":{\"id\":\"society:blacksmith\"}}"
+        "components": {
+          "society:npc_id": "society:blacksmith"
+        }
       },
       "request": {
         "id": "meadow:fire_log",
@@ -63,7 +89,9 @@
       "offer": {
         "id": "society:invitation",
         "count": 1,
-        "nbt": "{\"type\":{\"id\":\"society:shepherd\"}}"
+        "components": {
+          "society:npc_id": "society:shepherd"
+        }
       },
       "request": {
         "id": "meadow:fire_log",
@@ -75,70 +103,90 @@
       "offer": {
         "id": "society:invitation",
         "count": 1,
-        "nbt": "{\"type\":{\"id\":\"society:fisher\"}}"
+        "components": {
+          "society:npc_id": "society:fisher"
+        }
       },
       "request": {
         "id": "meadow:fire_log",
         "count": 8
       },
       "stage_required": "invited_market",
-      "unlock_description": "jei.society_trading.invited_market",
+      "unlock_description": {
+        "translate": "jei.society_trading.invited_market"
+      },
       "trade_id": "village_management_fisher"
     },
     {
       "offer": {
         "id": "society:invitation",
         "count": 1,
-        "nbt": "{\"type\":{\"id\":\"society:banker\"}}"
+        "components": {
+          "society:npc_id": "society:banker"
+        }
       },
       "request": {
         "id": "meadow:fire_log",
         "count": 16
       },
       "stage_required": "invited_market",
-      "unlock_description": "jei.society_trading.invited_market",
+      "unlock_description": {
+        "translate": "jei.society_trading.invited_market"
+      },
       "trade_id": "village_management_banker"
     },
     {
       "offer": {
         "id": "society:invitation",
         "count": 1,
-        "nbt": "{\"type\":{\"id\":\"society:librarian\"}}"
+        "components": {
+          "society:npc_id": "society:librarian"
+        }
       },
       "request": {
         "id": "meadow:fire_log",
         "count": 16
       },
       "stage_required": "invited_market",
-      "unlock_description": "jei.society_trading.invited_market",
+      "unlock_description": {
+        "translate": "jei.society_trading.invited_market"
+      },
       "trade_id": "village_management_librarian"
     },
     {
       "offer": {
         "id": "society:invitation",
         "count": 1,
-        "nbt": "{\"type\":{\"id\":\"society:witch\"}}"
+        "components": {
+          "society:npc_id": "society:witch"
+        }
       },
       "request": {
         "id": "meadow:fire_log",
         "count": 24
       },
       "stage_required": "entered_nether",
-      "unlock_description": "jei.society_trading.entered_nether",
+      "unlock_description": {
+        "translate": "jei.society_trading.entered_nether"
+      },
       "trade_id": "village_management_witch"
     },
     {
       "offer": {
         "id": "society:invitation",
         "count": 1,
-        "nbt": "{\"type\":{\"id\":\"society:trader\"}}"
+        "components": {
+          "society:npc_id": "society:trader"
+        }
       },
       "request": {
         "id": "meadow:fire_log",
         "count": 24
       },
       "stage_required": "entered_skull_cavern",
-      "unlock_description": "jei.society_trading.entered_skull_cavern",
+      "unlock_description": {
+        "translate": "jei.society_trading.entered_skull_cavern"
+      },
       "trade_id": "village_management_trader"
     }
   ]
