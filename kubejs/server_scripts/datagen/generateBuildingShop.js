@@ -55,6 +55,7 @@ const setGenerationFunction = (sets, buildingTypes, villager) => {
                         custom_data: {
                             blueprint_name: `${type}_${set}`,
                             free_build: 1,
+                            allow_nbt: 1,
                             remaining_uses: 1
                         },
                         damage: 0
