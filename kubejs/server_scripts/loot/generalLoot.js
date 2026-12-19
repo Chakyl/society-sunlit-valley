@@ -211,7 +211,7 @@ LootJS.modifiers((e) => {
     //     );
 
     // Seeds
-    e.addTableModifier("minecraft:grass").removeLoot("#c:seeds");
+    e.addTableModifier("minecraft:short_grass").removeLoot("#c:seeds");
     e.addTableModifier("minecraft:tall_grass").removeLoot("#c:seeds");
     e.addTableModifier("minecraft:fern").removeLoot("#c:seeds");
     e.addTableModifier("minecraft:tall_fern").removeLoot("#c:seeds");
