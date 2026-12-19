@@ -53,7 +53,7 @@ LootJS.modifiers((e) => {
 
   e.addBlockModifier(cropBlocks)
     .modifyLoot(Ingredient.all, (itemStack) => {
-      let dropCount = global.CROP_DEFINITIONS.find(u => u.item === itemStack.id);
+      let dropCount = global.CROP_DEFINITIONS.find((def) => def.item === itemStack.id);
       if (Array.isArray(dropCount)) {
         itemStack.setCount(randomBetween(dropCount[0], dropCount[1]));
       } else if (dropCount > 1) {

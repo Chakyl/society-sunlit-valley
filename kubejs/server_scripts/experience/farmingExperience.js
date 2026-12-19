@@ -4,8 +4,8 @@ NativeEvents.onEvent($SimpleHarvestEvent, (e) => {
     const { level, entity, blockState } = e;
     if (level.isClientSide()) return;
     if (entity && entity.isPlayer()) {
-        let cropDef = global.CROP_DEFINITIONS.find(u => u.cropBlock === blockState.id);
-        if (cropDef && level.server) global.giveExperience(level.server, entity, "farming", cropDef.growDays * 25);
+        let cropDef = global.CROP_DEFINITIONS.find((def) => def.cropBlock === blockState.id);
+        if (cropDef && level.server) global.giveExperience(level.server, entity, "farming", cropDef.growDays * 15);
     }
 })
 BlockEvents.rightClicked('sunrisegardening:tilled_soil', (e) => {
