@@ -36,7 +36,7 @@ const dishes = [
     // Cauliflower
     { dish: "veggiesdelight:cauliflower_kuku", ingredients: ["veggiesdelight:cauliflower", "farmersdelight:onion", "veggiesdelight:garlic", "#society:small_milk"], cookedCount: 1, type: "cooking_pot" },
     { dish: "veggiesdelight:cauliflower_soup", ingredients: ["veggiesdelight:cauliflower", "veggiesdelight:cauliflower", "#society:small_milk"], cookedCount: 1, type: "cooking_pot" },
-    { dish: "veggiesdelight:garlic_rice_with_cauliflower", ingredients: ["veggiesdelight:cauliflower", "veggiesdelight:garlic", "farmersdelight:cooked_rice", "#c:eggs"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "veggiesdelight:garlic_rice_with_cauliflower", ingredients: ["veggiesdelight:cauliflower", "veggiesdelight:garlic", "farmersdelight:cooked_rice", "#c:eggs" ], cookedCount: 1, type: "cooking_pot" },
     { dish: "veggiesdelight:cauliflower_bread", ingredients: ["veggiesdelight:cauliflower", "veggiesdelight:cauliflower", "minecraft:wheat"], cookedCount: 1, type: "oven" },
     // // Beetroot
     { dish: "minecraft:beetroot_soup", ingredients: ["minecraft:beetroot", "minecraft:beetroot", "minecraft:beetroot"], cookedCount: 1, type: "cooking_pot" },
@@ -114,17 +114,19 @@ const dishes = [
     // // Beef
     { dish: "minecraft:steak", ingredients: ["minecraft:beef"], cookedCount: 1, type: "smoker" },
     { dish: "farmersdelight:minced_beef", ingredients: ["minecraft:beef"], cookedCount: 2, type: "chopping" },
+    { dish: "farmersdelight:minced_beef", ingredients: ["meadow:raw_buffalo_meat"], cookedCount: 2, type: "chopping" },
+    { dish: "farmersdelight:beef_stew", ingredients: ["#c:foods/raw_beef", "farmersdelight:onion", "farmersdelight:carrot"], cookedCount: 1, type: "cooking_pot" },
     { dish: "farmersdelight:pasta_with_meatballs", ingredients: ["farmersdelight:minced_beef", "#c:foods/pasta", "farmersdelight:tomato_sauce"], cookedCount: 1, type: "cooking_pot" },
     { dish: "veggiesdelight:steak_and_broccoli", ingredients: ["minecraft:beef", "farmersdelight:rice", "veggiesdelight:broccoli"], cookedCount: 1, type: "smoker" },
     // // Pork
     { dish: "farmersdelight:cooked_bacon", ingredients: ["farmersdelight:bacon"], cookedCount: 1, type: "smoker" },
     { dish: "minecraft:porkchop", ingredients: ["minecraft:pork"], cookedCount: 1, type: "smoker" },
     { dish: "farmersdelight:bacon_and_eggs", ingredients: ["farmersdelight:cooked_bacon", "farmersdelight:cooked_bacon", "#c:eggs", "#c:eggs"], cookedCount: 1, type: "cooking_pot" },
-    { dish: "farmersdelight:honey_glazed_ham_block", ingredients: ["minecraft:sweet_berries", "minecraft:honey_bottle", "minecraft:sweet_berries", "minecraft:sweet_berries", "farmersdelight:smoked_ham", "minecraft:sweet_berries", "farmersdelight:cooked_rice", "minecraft:bowl", "farmersdelight:cooked_rice"], cookedCount: 1, type: "oven" },
+    { dish: "farmersdelight:honey_glazed_ham_block", ingredients: ["minecraft:sweet_berries", "minecraft:honey_bottle", "minecraft:sweet_berries", "minecraft:sweet_berries", "farmersdelight:smoked_ham", "minecraft:sweet_berries", "farmersdelight:cooked_rice", "minecraft:bowl", "minecraft:cooked_rice"], cookedCount: 1, type: "oven" },
     { dish: "farmersdelight:plate_of_honey_glazed_ham", ingredients: ["farmersdelight:honey_glazed_ham_block"], cookedCount: 4, type: "feast" },
     { dish: "farmersdelight:bacon_sandwich", ingredients: ["minecraft:bread", "farmersdelight:cooked_bacon", "#c:foods/leafy_green", "farmersdelight:tomato"], cookedCount: 1, type: "crafting_shapeless" },
     // // Mutton
-    { dish: "farmersdelight:mutton_chops", ingredients: ["minecraft:mutton"], cookedCount: 2, notDish: true, type: "chopping" },
+    { dish: "farmersdelight:mutton_chops", ingredients: ["minecraft:mutton"], cookedCount: 2, type: "chopping" },
     { dish: "minecraft:cooked_mutton", ingredients: ["minecraft:mutton"], cookedCount: 1, type: "smoker" },
     { dish: "farmersdelight:pasta_with_mutton_chop", ingredients: ["#c:foods/raw_mutton", "#c:foods/pasta", "farmersdelight:tomato_sauce"], cookedCount: 1, type: "cooking_pot" },
     { dish: "farmersdelight:roasted_mutton_chops", ingredients: ["#c:foods/raw_mutton", "minecraft:mutton", "minecraft:bowl", "farmersdelight:cooked_rice", "farmersdelight:tomato"], cookedCount: 1, type: "cooking_pot" },
@@ -138,6 +140,39 @@ const dishes = [
     { dish: "windswept:goat_stew", ingredients: ["#c:foods/raw_goat", "minecraft:potato", "farmersdelight:rice"], cookedCount: 1, type: "cooking_pot" },
     { dish: "culturaldelights:mutton_sandwich", ingredients: ["minecraft:bread", "#c:foods/cooked_mutton", "#c:eggs", "minecraft:beetroot"], cookedCount: 1, type: "crafting_shapeless" },
     { dish: "windswept:mutton_pie", ingredients: ["#c:foods/cooked_mutton", "farmersdelight:pie_crust", "minecraft:sugar", "#c:eggs"], cookedCount: 1, type: "oven" },
+    // // Venison
+    { dish: "wildernature:cooked_venison", ingredients: ["wildernature:venison"], cookedCount: 1, type: "smoker" },
+    // Enable When Art{ dish: "society:bacon_wrapped_venison_tenderloin", ingredients: ["wildernature:venison", "farmersdelight:bacon", "farmersdelight:onion", "#c:mushrooms", "veggiesdelight:garlic"], cookedCount: 1, type: "oven" },
+    // Enable When Art{ dish: "society:venison_bourguignon", ingredients: ["wildernature:venison", "minecraft:carrots", "minecraft:potato", "veggiesdelight:garlic", "farmersdelight:bacon", "meadow:alpine_salt" ], cookedCount: 1, type: "oven" },
+    // // Poultry
+    // // Frog
+    { dish: "nomansland:cooked_frog_leg", ingredients: ["nomansland:frog_leg"], cookedCount: 1, type: "smoker" },
+    // // Witch Stew, needs Cauldron?
+    { dish: "nomansland:pot_of_witch_stew", ingredients: ["#c:fish", "nomansland:frog_leg", "nomansland:duckweed", "#c:mushrooms", "farmersdelight:onion"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "nomansland:bowl_of_witch_stew", ingredients: ["nomansland:pot_of_witch_stew"], cookedCount: 4, type: "feast" },
+    // // Buffalo - Beef
+    { dish: "meadow:cooked_buffalo_meat", ingredients: ["meadow:raw_buffalo_meat"], cookedCount: 1, type: "smoker" },
+    { dish: "meadow:roasted_buffalo_ham", ingredients: ["meadow:raw_buffalo_meat", "meadow:raw_buffalo_meat", "meadow:raw_buffalo_meat", "meadow:alpine_salt", "minecraft:potato", "minecraft:carrot"], cookedCount: 2, type: "cooking_pot" },
+    { dish: "meadow:sausage_with_cheese", ingredients: ["meadow:raw_buffalo_meat", "meadow:alpine_salt", "#c:cheese"], cookedCount: 2, type: "cooking_pot" },
+    // // Chestnut
+    { dish: "windswept:roasted_chestnuts", ingredients: ["windswept:chestnuts"], cookedCount: 1, type: "smoker" },
+    { dish: "windswept:chestnut_soup", ingredients: ["windswept:roasted_chestnuts", "windswept:roasted_chestnuts", "farmersdelight:carrot", "farmersdelight:onion"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "windswept:chestnut_risotto", ingredients: ["windswept:roasted_chestnuts", "windswept:roasted_chestnuts", "windswept:roasted_chestnuts", "#c:foods/raw_chicken", "farmersdelight:rice", "farmersdelight:onion"], cookedCount: 1, type: "cooking_pot" },
+    // // Maple Syrup
+    { dish: "nomansland:pancake", ingredients: ["#c:foods/dough", "#c:society:small_milk", "#c:eggs", "society:maple_syrup"], cookedCount: 2, type: "crafting_shapeless" },
+    { dish: "nomansland:maple_tart", ingredients: ["#c:foods/dough", "#c:eggs", "society:maple_syrup"], cookedCount: 2, type: "crafting_shapeless" },
+    // // Cocoa Beans
+    { dish: "farmersdelight:chocolate_pie", ingredients: ["minecraft:cocoa_beans", "minecraft:cocoa_beans", "minecraft:cocoa_beans", "#society:small_milk", "#society:small_milk", "#society:small_milk", "minecraft:sugar", "farmersdelight:pie_crust", "minecraft:sugar"], cookedCount: 1, type: "oven" },
+    { dish: "farmersdelight:chocolate_pie_slice", ingredients: ["farmersdelight:chocolate_pie"], cookedCount: 4, type: "feast" },
+    { dish: "starcatcher_delight:chocolate_taiyaki", ingredients: ["#c:foods/dough", "#starcatcher:starcaught_fishable_fish", "minecraft:cocoa_beans"], cookedCount: 2, type: "cooking_pot" },
+    { dish: "farmersdelight:hot_cocoa", ingredients: ["#society:small_milk", "minecraft:sugar", "minecraft:cocoa_beans", "minecraft:cocoa_beans"], cookedCount: 1, type: "cooking_pot" },
+    { dish: "minecraft:cookie", ingredients: ["minecraft:wheat", "minecraft:wheat", "minecraft:cocoa_beans"], cookedCount: 8, type: "crafting_shapeless" },
+    // // Currant
+    { dish: "atmospheric:currant_muffin", ingredients: ["atmospheric:currant", "atmospheric:currant", "atmospheric:currant", "minecraft:sugar", "#c:eggs"], cookedCount: 8, type: "cooking_pot" },
+    // // Yucca
+    { dish: "atmospheric:roasted_yucca_fruit", ingredients: ["atmospheric:yucca_fruit"], cookedCount: 1, type: "smoker" },
+    { dish: "atmospheric:yucca_gateau", ingredients: ["atmospheric:roasted_yucca_fruit", "atmospheric:aloe_gel_bottle", "atmospheric:roasted_yucca_fruit", "minecraft:wheat", "atmospheric:yucca_flower", "minecraft:wheat"], cookedCount: 1, type: "oven" },
+    { dish: "atmospheric:roasted_yucca_bundle", ingredients: ["atmospheric:yucca_bundle"], cookedCount: 1, type: "smoker" },
     // Venison
     { dish: "wildernature:cooked_venison", ingredients: ["windswept_delights:goat_shanks"], cookedCount: 1, type: "smoker" },
     // Misc
@@ -146,10 +181,17 @@ const dishes = [
 ]
 // TODO: Balance last
 const tagFoodValues = {
-    '#c:foods/dough': 16,
+    "#c:foods/dough": 16,
+    "#c:mushrooms": 16,
     "#c:foods/pasta": 16,
     "#c:eggs": 16,
     "#c:raw_meat": 32,
+    "#c:fish": 32,
+    "#c:cheese": 64,
+    "#society:small_milk": 16,
+    "#society:large_milk": 64,
+    "#society:mayo": 32,
+
     "#society:nut": 6,
     "#minecraft:mushroom": 16,
     "#starcatcher_delight:filet_fishes": 32,
