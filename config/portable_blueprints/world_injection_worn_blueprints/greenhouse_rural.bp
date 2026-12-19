@@ -1514,29 +1514,29 @@
   },
   "BlocksNBT": {
     "1": {
-      "x\u003d1,y\u003d1,z\u003d12": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:-21,y:-58,z:221}",
-      "x\u003d1,y\u003d1,z\u003d14": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:-21,y:-58,z:223}",
-      "x\u003d13,y\u003d1,z\u003d18": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:-9,y:-58,z:227}",
-      "x\u003d9,y\u003d1,z\u003d18": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:-13,y:-58,z:227}"
+      "x\u003d1,y\u003d1,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e",
+      "x\u003d1,y\u003d1,z\u003d14": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d1,z\u003d18": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d1,z\u003d18": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e"
     },
     "2": {
-      "x\u003d1,y\u003d2,z\u003d14": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:-21,y:-57,z:223}",
-      "x\u003d9,y\u003d2,z\u003d18": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:-13,y:-57,z:227}",
-      "x\u003d1,y\u003d2,z\u003d12": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:-21,y:-57,z:221}",
-      "x\u003d13,y\u003d2,z\u003d18": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:-9,y:-57,z:227}"
+      "x\u003d1,y\u003d2,z\u003d14": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d2,z\u003d18": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e",
+      "x\u003d1,y\u003d2,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d2,z\u003d18": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e"
     },
     "3": {
-      "x\u003d26,y\u003d3,z\u003d8": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:4,y:-56,z:217}",
-      "x\u003d0,y\u003d3,z\u003d18": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:-22,y:-56,z:227}",
-      "x\u003d26,y\u003d3,z\u003d18": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:4,y:-56,z:227}",
-      "x\u003d0,y\u003d3,z\u003d8": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:-22,y:-56,z:217}"
+      "x\u003d26,y\u003d3,z\u003d8": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d0,y\u003d3,z\u003d18": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d26,y\u003d3,z\u003d18": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d0,y\u003d3,z\u003d8": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     },
     "5": {
-      "x\u003d21,y\u003d5,z\u003d16": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:-1,y:-54,z:225}",
-      "x\u003d13,y\u003d5,z\u003d16": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:-9,y:-54,z:225}",
-      "x\u003d5,y\u003d5,z\u003d16": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:-17,y:-54,z:225}",
-      "x\u003d9,y\u003d5,z\u003d16": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:-13,y:-54,z:225}",
-      "x\u003d17,y\u003d5,z\u003d16": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:-5,y:-54,z:225}"
+      "x\u003d21,y\u003d5,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d5,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d5,y\u003d5,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d5,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d17,y\u003d5,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     }
   }
 }

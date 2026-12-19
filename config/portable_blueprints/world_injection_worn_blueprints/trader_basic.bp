@@ -487,23 +487,23 @@
   },
   "BlocksNBT": {
     "1": {
-      "x\u003d12,y\u003d1,z\u003d8": "{ForgeCaps:{},Sheared:0b,TrackedData:{},Yaw:0.0f,id:\"supplementaries:globe\",x:876,y:-58,z:473}",
-      "x\u003d4,y\u003d1,z\u003d7": "{ForgeCaps:{},Item:{Count:1b,id:\"create:clipboard\"},TrackedData:{},id:\"create:clipboard\",x:868,y:-58,z:472}",
-      "x\u003d12,y\u003d1,z\u003d6": "{FluidHolder:{count:0b,id:\"moonlight:empty\"},ForgeCaps:{},TrackedData:{},id:\"supplementaries:goblet\",x:876,y:-58,z:471}"
+      "x\u003d12,y\u003d1,z\u003d8": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Sheared:0b,Yaw:0.0f}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d1,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Item:{Count:1,id:\"create:clipboard\"}}\u003c/nbt\u003e",
+      "x\u003d12,y\u003d1,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{FluidHolder:{count:0b,id:\"moonlight:empty\"}}\u003c/nbt\u003e"
     },
     "2": {
-      "x\u003d2,y\u003d2,z\u003d4": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:866,y:-57,z:469}",
-      "x\u003d10,y\u003d2,z\u003d10": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:874,y:-57,z:475}",
-      "x\u003d9,y\u003d2,z\u003d10": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:873,y:-57,z:475}",
-      "x\u003d2,y\u003d2,z\u003d8": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:866,y:-57,z:473}"
+      "x\u003d2,y\u003d2,z\u003d4": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d10,y\u003d2,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d2,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d2,y\u003d2,z\u003d8": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     },
     "3": {
-      "x\u003d3,y\u003d3,z\u003d5": "{ForgeCaps:{},TrackedData:{},id:\"copycats:multistate_copycat\",material_data:{bottom:{consumedItem:{Count:0b,id:\"minecraft:air\",tag:{}},enableCT:1b,material:{Name:\"create:copycat_base\"}},top:{consumedItem:{Count:1b,id:\"meadow:highland_wool\"},enableCT:1b,material:{Name:\"meadow:highland_wool\"}}},x:867,y:-56,z:470}",
-      "x\u003d8,y\u003d3,z\u003d6": "{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],ForgeCaps:{},Items:[],TrackedData:{},id:\"minecraft:campfire\",x:872,y:-56,z:471}",
-      "x\u003d5,y\u003d3,z\u003d1": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:869,y:-56,z:466}",
-      "x\u003d11,y\u003d3,z\u003d1": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:875,y:-56,z:466}",
-      "x\u003d3,y\u003d3,z\u003d7": "{ForgeCaps:{},TrackedData:{},id:\"copycats:multistate_copycat\",material_data:{bottom:{consumedItem:{Count:0b,id:\"minecraft:air\",tag:{}},enableCT:1b,material:{Name:\"create:copycat_base\"}},top:{consumedItem:{Count:1b,id:\"meadow:highland_wool\"},enableCT:1b,material:{Name:\"meadow:highland_wool\"}}},x:867,y:-56,z:472}",
-      "x\u003d3,y\u003d3,z\u003d6": "{ForgeCaps:{},TrackedData:{},id:\"copycats:multistate_copycat\",material_data:{bottom:{consumedItem:{Count:0b,id:\"minecraft:air\",tag:{}},enableCT:1b,material:{Name:\"create:copycat_base\"}},top:{consumedItem:{Count:1b,id:\"meadow:highland_wool\"},enableCT:1b,material:{Name:\"meadow:highland_wool\"}}},x:867,y:-56,z:471}"
+      "x\u003d3,y\u003d3,z\u003d5": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{material_data:{bottom:{consumedItem:{Count:0b,id:\"minecraft:air\",tag:{}},enableCT:1b,material:{Name:\"create:copycat_base\"}},top:{consumedItem:{Count:1b,id:\"meadow:highland_wool\"},enableCT:1b,material:{Name:\"meadow:highland_wool\"}}}}\u003c/nbt\u003e",
+      "x\u003d8,y\u003d3,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],Items:[]}\u003c/nbt\u003e",
+      "x\u003d5,y\u003d3,z\u003d1": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d11,y\u003d3,z\u003d1": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d3,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{material_data:{bottom:{consumedItem:{Count:0b,id:\"minecraft:air\",tag:{}},enableCT:1b,material:{Name:\"create:copycat_base\"}},top:{consumedItem:{Count:1b,id:\"meadow:highland_wool\"},enableCT:1b,material:{Name:\"meadow:highland_wool\"}}}}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d3,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{material_data:{bottom:{consumedItem:{Count:0b,id:\"minecraft:air\",tag:{}},enableCT:1b,material:{Name:\"create:copycat_base\"}},top:{consumedItem:{Count:1b,id:\"meadow:highland_wool\"},enableCT:1b,material:{Name:\"meadow:highland_wool\"}}}}\u003c/nbt\u003e"
     }
   }
 }

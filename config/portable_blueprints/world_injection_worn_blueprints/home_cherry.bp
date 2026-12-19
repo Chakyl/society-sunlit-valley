@@ -1478,19 +1478,19 @@
   },
   "BlocksNBT": {
     "2": {
-      "x\u003d9,y\u003d2,z\u003d4": "{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:\"meadow:eriophorum_tall\"}],id:\"vinery:storage\",size:1,x:-149,y:-58,z:-56}"
+      "x\u003d9,y\u003d2,z\u003d4": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[{Count:1b,Slot:0b,id:\"meadow:eriophorum_tall\"}],size:1}\u003c/nbt\u003e"
     },
     "4": {
-      "x\u003d9,y\u003d4,z\u003d17": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-149,y:-56,z:-43}",
-      "x\u003d5,y\u003d4,z\u003d17": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-153,y:-56,z:-43}",
-      "x\u003d14,y\u003d4,z\u003d4": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-144,y:-56,z:-56}",
-      "x\u003d10,y\u003d4,z\u003d4": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-148,y:-56,z:-56}",
-      "x\u003d17,y\u003d4,z\u003d9": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-141,y:-56,z:-51}"
+      "x\u003d9,y\u003d4,z\u003d17": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d5,y\u003d4,z\u003d17": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d14,y\u003d4,z\u003d4": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d10,y\u003d4,z\u003d4": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d17,y\u003d4,z\u003d9": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     },
     "5": {
-      "x\u003d4,y\u003d5,z\u003d11": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"create:polished_cut_calcite\"},Material:{Name:\"create:polished_cut_calcite\"},id:\"create:copycat\",x:-154,y:-55,z:-49}",
-      "x\u003d4,y\u003d5,z\u003d10": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"create:polished_cut_calcite\"},Material:{Name:\"create:polished_cut_calcite\"},id:\"create:copycat\",x:-154,y:-55,z:-50}",
-      "x\u003d4,y\u003d5,z\u003d12": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"create:polished_cut_calcite\"},Material:{Name:\"create:polished_cut_calcite\"},id:\"create:copycat\",x:-154,y:-55,z:-48}"
+      "x\u003d4,y\u003d5,z\u003d11": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"create:polished_cut_calcite\"},Material:{Name:\"create:polished_cut_calcite\"}}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d5,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"create:polished_cut_calcite\"},Material:{Name:\"create:polished_cut_calcite\"}}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d5,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"create:polished_cut_calcite\"},Material:{Name:\"create:polished_cut_calcite\"}}\u003c/nbt\u003e"
     }
   }
 }

@@ -1824,64 +1824,64 @@
   },
   "BlocksNBT": {
     "0": {
-      "x\u003d1,y\u003d0,z\u003d13": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:-21,y:-59,z:3}",
-      "x\u003d23,y\u003d0,z\u003d13": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:1,y:-59,z:3}"
+      "x\u003d1,y\u003d0,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e",
+      "x\u003d23,y\u003d0,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e"
     },
     "1": {
-      "x\u003d21,y\u003d1,z\u003d4": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-1,y:-58,z:-6}",
-      "x\u003d23,y\u003d1,z\u003d13": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:1,y:-58,z:3}",
-      "x\u003d20,y\u003d1,z\u003d23": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-2,y:-58,z:13}",
-      "x\u003d21,y\u003d1,z\u003d22": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-1,y:-58,z:12}",
-      "x\u003d3,y\u003d1,z\u003d22": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-19,y:-58,z:12}",
-      "x\u003d1,y\u003d1,z\u003d13": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"},TrackedData:{},id:\"copycats:copycat\",x:-21,y:-58,z:3}",
-      "x\u003d4,y\u003d1,z\u003d3": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-18,y:-58,z:-7}",
-      "x\u003d4,y\u003d1,z\u003d23": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-18,y:-58,z:13}",
-      "x\u003d20,y\u003d1,z\u003d3": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-2,y:-58,z:-7}",
-      "x\u003d3,y\u003d1,z\u003d4": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-19,y:-58,z:-6}"
+      "x\u003d21,y\u003d1,z\u003d4": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d23,y\u003d1,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e",
+      "x\u003d20,y\u003d1,z\u003d23": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d21,y\u003d1,z\u003d22": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d1,z\u003d22": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d1,y\u003d1,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:air\",tag:{}},Material:{Name:\"create:copycat_base\"}}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d1,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d1,z\u003d23": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d20,y\u003d1,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d1,z\u003d4": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     },
     "6": {
-      "x\u003d9,y\u003d6,z\u003d10": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-13,y:-53,z:0}",
-      "x\u003d9,y\u003d6,z\u003d13": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-13,y:-53,z:3}",
-      "x\u003d6,y\u003d6,z\u003d13": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-16,y:-53,z:3}",
-      "x\u003d6,y\u003d6,z\u003d16": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-16,y:-53,z:6}",
-      "x\u003d9,y\u003d6,z\u003d19": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-13,y:-53,z:9}",
-      "x\u003d18,y\u003d6,z\u003d19": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-4,y:-53,z:9}",
-      "x\u003d18,y\u003d6,z\u003d7": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-4,y:-53,z:-3}",
-      "x\u003d6,y\u003d6,z\u003d10": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-16,y:-53,z:0}",
-      "x\u003d15,y\u003d6,z\u003d10": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-7,y:-53,z:0}",
-      "x\u003d9,y\u003d6,z\u003d16": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-13,y:-53,z:6}",
-      "x\u003d18,y\u003d6,z\u003d16": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-4,y:-53,z:6}",
-      "x\u003d6,y\u003d6,z\u003d7": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-16,y:-53,z:-3}",
-      "x\u003d18,y\u003d6,z\u003d10": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-4,y:-53,z:0}",
-      "x\u003d18,y\u003d6,z\u003d13": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-4,y:-53,z:3}",
-      "x\u003d15,y\u003d6,z\u003d13": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-7,y:-53,z:3}",
-      "x\u003d15,y\u003d6,z\u003d16": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-7,y:-53,z:6}",
-      "x\u003d6,y\u003d6,z\u003d19": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-16,y:-53,z:9}",
-      "x\u003d15,y\u003d6,z\u003d19": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-7,y:-53,z:9}",
-      "x\u003d9,y\u003d6,z\u003d7": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-13,y:-53,z:-3}",
-      "x\u003d15,y\u003d6,z\u003d7": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-7,y:-53,z:-3}"
+      "x\u003d9,y\u003d6,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d6,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d6,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d6,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d6,z\u003d19": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d18,y\u003d6,z\u003d19": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d18,y\u003d6,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d6,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d15,y\u003d6,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d6,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d18,y\u003d6,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d6,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d18,y\u003d6,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d18,y\u003d6,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d15,y\u003d6,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d15,y\u003d6,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d6,z\u003d19": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d15,y\u003d6,z\u003d19": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d6,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d15,y\u003d6,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     },
     "9": {
-      "x\u003d11,y\u003d9,z\u003d12": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-11,y:-50,z:2}",
-      "x\u003d13,y\u003d9,z\u003d12": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-9,y:-50,z:2}",
-      "x\u003d11,y\u003d9,z\u003d14": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-11,y:-50,z:4}",
-      "x\u003d13,y\u003d9,z\u003d14": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-9,y:-50,z:4}"
+      "x\u003d11,y\u003d9,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d9,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d11,y\u003d9,z\u003d14": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d9,z\u003d14": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     },
     "10": {
-      "x\u003d12,y\u003d10,z\u003d7": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-10,y:-49,z:-3}",
-      "x\u003d12,y\u003d10,z\u003d16": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-10,y:-49,z:6}",
-      "x\u003d12,y\u003d10,z\u003d19": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-10,y:-49,z:9}",
-      "x\u003d12,y\u003d10,z\u003d10": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-10,y:-49,z:0}"
+      "x\u003d12,y\u003d10,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d12,y\u003d10,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d12,y\u003d10,z\u003d19": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d12,y\u003d10,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     },
     "11": {
-      "x\u003d24,y\u003d11,z\u003d13": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:2,y:-48,z:3}",
-      "x\u003d12,y\u003d11,z\u003d26": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-10,y:-48,z:16}",
-      "x\u003d23,y\u003d11,z\u003d13": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:1,y:-48,z:3}",
-      "x\u003d1,y\u003d11,z\u003d13": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-21,y:-48,z:3}",
-      "x\u003d12,y\u003d11,z\u003d25": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-10,y:-48,z:15}",
-      "x\u003d12,y\u003d11,z\u003d0": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-10,y:-48,z:-10}",
-      "x\u003d12,y\u003d11,z\u003d1": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-10,y:-48,z:-9}",
-      "x\u003d0,y\u003d11,z\u003d13": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:daylight_detector\",x:-22,y:-48,z:3}"
+      "x\u003d24,y\u003d11,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d12,y\u003d11,z\u003d26": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d23,y\u003d11,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d1,y\u003d11,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d12,y\u003d11,z\u003d25": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d12,y\u003d11,z\u003d0": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d12,y\u003d11,z\u003d1": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d0,y\u003d11,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     }
   }
 }

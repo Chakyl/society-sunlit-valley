@@ -601,15 +601,15 @@
   },
   "BlocksNBT": {
     "1": {
-      "x\u003d13,y\u003d1,z\u003d10": "{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],ForgeCaps:{},Items:[],TrackedData:{},id:\"minecraft:campfire\",x:-292,y:-59,z:464}",
-      "x\u003d14,y\u003d1,z\u003d3": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:-291,y:-59,z:457}",
-      "x\u003d15,y\u003d1,z\u003d3": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:-290,y:-59,z:457}"
+      "x\u003d13,y\u003d1,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],Items:[]}\u003c/nbt\u003e",
+      "x\u003d14,y\u003d1,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d15,y\u003d1,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     },
     "2": {
-      "x\u003d18,y\u003d2,z\u003d3": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},can_swing:0b,front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:hanging_sign\",is_waxed:0b,right_attachment:0b,x:-287,y:-58,z:457}"
+      "x\u003d18,y\u003d2,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},can_swing:0b,front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b,right_attachment:0b}\u003c/nbt\u003e"
     },
     "8": {
-      "x\u003d14,y\u003d8,z\u003d11": "{ForgeCaps:{},TrackedData:{},id:\"furniture:chimney\",x:-291,y:-52,z:465}"
+      "x\u003d14,y\u003d8,z\u003d11": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     }
   }
 }

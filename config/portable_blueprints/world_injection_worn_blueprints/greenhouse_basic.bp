@@ -686,22 +686,22 @@
   },
   "BlocksNBT": {
     "1": {
-      "x\u003d11,y\u003d1,z\u003d5": "{ForgeCaps:{},LootTable:\"minecraft:\",TrackedData:{},id:\"minecraft:decorated_pot\",sherds:[\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\"],trim:\"minecraft:air\",trim_pattern:\"clayworks:base\",x:2927,y:-53,z:-1158}",
-      "x\u003d6,y\u003d1,z\u003d12": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:decorated_pot\",sherds:[\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\"],trim:\"minecraft:air\",trim_pattern:\"clayworks:base\",x:2922,y:-53,z:-1151}"
+      "x\u003d11,y\u003d1,z\u003d5": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{LootTable:\"minecraft:\",sherds:[\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\"],trim:\"minecraft:air\",trim_pattern:\"clayworks:base\"}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d1,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{sherds:[\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\",\"minecraft:brick\"],trim:\"minecraft:air\",trim_pattern:\"clayworks:base\"}\u003c/nbt\u003e"
     },
     "5": {
-      "x\u003d5,y\u003d5,z\u003d12": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:2921,y:-49,z:-1151}",
-      "x\u003d9,y\u003d5,z\u003d2": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:2925,y:-49,z:-1161}",
-      "x\u003d5,y\u003d5,z\u003d2": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:2921,y:-49,z:-1161}",
-      "x\u003d9,y\u003d5,z\u003d12": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:2925,y:-49,z:-1151}"
+      "x\u003d5,y\u003d5,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d5,z\u003d2": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d5,y\u003d5,z\u003d2": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d5,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     },
     "7": {
-      "x\u003d4,y\u003d7,z\u003d11": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"},TrackedData:{},id:\"copycats:copycat\",x:2920,y:-47,z:-1152}",
-      "x\u003d10,y\u003d7,z\u003d7": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"},TrackedData:{},id:\"copycats:copycat\",x:2926,y:-47,z:-1156}",
-      "x\u003d10,y\u003d7,z\u003d11": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"},TrackedData:{},id:\"copycats:copycat\",x:2926,y:-47,z:-1152}",
-      "x\u003d4,y\u003d7,z\u003d7": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"},TrackedData:{},id:\"copycats:copycat\",x:2920,y:-47,z:-1156}",
-      "x\u003d4,y\u003d7,z\u003d3": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"},TrackedData:{},id:\"copycats:copycat\",x:2920,y:-47,z:-1160}",
-      "x\u003d10,y\u003d7,z\u003d3": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"},TrackedData:{},id:\"copycats:copycat\",x:2926,y:-47,z:-1160}"
+      "x\u003d4,y\u003d7,z\u003d11": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"}}\u003c/nbt\u003e",
+      "x\u003d10,y\u003d7,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"}}\u003c/nbt\u003e",
+      "x\u003d10,y\u003d7,z\u003d11": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"}}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d7,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"}}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d7,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"}}\u003c/nbt\u003e",
+      "x\u003d10,y\u003d7,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"minecraft:white_stained_glass\"},Material:{Name:\"minecraft:white_stained_glass\"}}\u003c/nbt\u003e"
     }
   }
 }

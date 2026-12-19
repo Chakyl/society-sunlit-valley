@@ -997,37 +997,37 @@
   },
   "BlocksNBT": {
     "1": {
-      "x\u003d8,y\u003d1,z\u003d1": "{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],ForgeCaps:{},Items:[],TrackedData:{},id:\"minecraft:campfire\",x:-57,y:-58,z:210}",
-      "x\u003d13,y\u003d1,z\u003d7": "{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:\"minecraft:lilac\"}],TrackedData:{},id:\"vinery:storage\",size:1,x:-52,y:-58,z:216}",
-      "x\u003d13,y\u003d1,z\u003d8": "{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:\"minecraft:rose_bush\"}],TrackedData:{},id:\"vinery:storage\",size:1,x:-52,y:-58,z:217}"
+      "x\u003d8,y\u003d1,z\u003d1": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],Items:[]}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d1,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[{Count:1b,Slot:0b,id:\"minecraft:lilac\"}],size:1}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d1,z\u003d8": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[{Count:1b,Slot:0b,id:\"minecraft:rose_bush\"}],size:1}\u003c/nbt\u003e"
     },
     "2": {
-      "x\u003d6,y\u003d2,z\u003d3": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:6,x:-59,y:-57,z:212}",
-      "x\u003d8,y\u003d2,z\u003d10": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"meadow:storage\",size:1,x:-57,y:-57,z:219}",
-      "x\u003d14,y\u003d2,z\u003d1": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:sign\",is_waxed:0b,x:-51,y:-57,z:210}",
-      "x\u003d6,y\u003d2,z\u003d6": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:6,x:-59,y:-57,z:215}",
-      "x\u003d6,y\u003d2,z\u003d4": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:6,x:-59,y:-57,z:213}",
-      "x\u003d6,y\u003d2,z\u003d5": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:6,x:-59,y:-57,z:214}",
-      "x\u003d1,y\u003d2,z\u003d2": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:sign\",is_waxed:0b,x:-64,y:-57,z:211}",
-      "x\u003d2,y\u003d2,z\u003d1": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:sign\",is_waxed:0b,x:-63,y:-57,z:210}",
-      "x\u003d4,y\u003d2,z\u003d6": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:-61,y:-57,z:215}",
-      "x\u003d1,y\u003d2,z\u003d9": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:sign\",is_waxed:0b,x:-64,y:-57,z:218}",
-      "x\u003d4,y\u003d2,z\u003d5": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:-61,y:-57,z:214}",
-      "x\u003d6,y\u003d2,z\u003d10": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"meadow:storage\",size:1,x:-59,y:-57,z:219}",
-      "x\u003d3,y\u003d2,z\u003d6": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:-62,y:-57,z:215}",
-      "x\u003d2,y\u003d2,z\u003d10": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:sign\",is_waxed:0b,x:-63,y:-57,z:219}",
-      "x\u003d3,y\u003d2,z\u003d5": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:-62,y:-57,z:214}",
-      "x\u003d15,y\u003d2,z\u003d2": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:sign\",is_waxed:0b,x:-50,y:-57,z:211}"
+      "x\u003d6,y\u003d2,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:6}\u003c/nbt\u003e",
+      "x\u003d8,y\u003d2,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:1}\u003c/nbt\u003e",
+      "x\u003d14,y\u003d2,z\u003d1": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d2,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:6}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d2,z\u003d4": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:6}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d2,z\u003d5": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:6}\u003c/nbt\u003e",
+      "x\u003d1,y\u003d2,z\u003d2": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e",
+      "x\u003d2,y\u003d2,z\u003d1": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d2,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d1,y\u003d2,z\u003d9": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d2,z\u003d5": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d2,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:1}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d2,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d2,y\u003d2,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d2,z\u003d5": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d15,y\u003d2,z\u003d2": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e"
     },
     "3": {
-      "x\u003d14,y\u003d3,z\u003d10": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},can_swing:0b,front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:hanging_sign\",is_waxed:0b,x:-51,y:-56,z:219}",
-      "x\u003d11,y\u003d3,z\u003d10": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:sign\",is_waxed:0b,x:-54,y:-56,z:219}"
+      "x\u003d14,y\u003d3,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},can_swing:0b,front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e",
+      "x\u003d11,y\u003d3,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e"
     },
     "4": {
-      "x\u003d9,y\u003d4,z\u003d8": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:-56,y:-55,z:217}"
+      "x\u003d9,y\u003d4,z\u003d8": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     },
     "9": {
-      "x\u003d8,y\u003d9,z\u003d1": "{ForgeCaps:{},TrackedData:{},id:\"furniture:chimney\",x:-57,y:-50,z:210}"
+      "x\u003d8,y\u003d9,z\u003d1": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     }
   }
 }

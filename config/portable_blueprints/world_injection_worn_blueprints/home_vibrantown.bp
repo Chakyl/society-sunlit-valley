@@ -1157,15 +1157,15 @@
   },
   "BlocksNBT": {
     "1": {
-      "x\u003d13,y\u003d1,z\u003d10": "{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],ForgeCaps:{},Items:[],id:\"minecraft:campfire\",x:5,y:-59,z:21}",
-      "x\u003d13,y\u003d1,z\u003d9": "{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],ForgeCaps:{},Items:[],id:\"minecraft:campfire\",x:5,y:-59,z:20}"
+      "x\u003d13,y\u003d1,z\u003d10": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],Items:[]}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d1,z\u003d9": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],Items:[]}\u003c/nbt\u003e"
     },
     "3": {
-      "x\u003d1,y\u003d3,z\u003d6": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-7,y:-57,z:17}",
-      "x\u003d6,y\u003d3,z\u003d5": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-2,y:-57,z:16}"
+      "x\u003d1,y\u003d3,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d3,z\u003d5": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     },
     "15": {
-      "x\u003d13,y\u003d15,z\u003d9": "{ForgeCaps:{},id:\"furniture:chimney\",x:5,y:-45,z:20}"
+      "x\u003d13,y\u003d15,z\u003d9": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     }
   }
 }

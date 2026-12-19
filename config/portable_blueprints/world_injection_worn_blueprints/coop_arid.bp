@@ -397,16 +397,16 @@
   },
   "BlocksNBT": {
     "0": {
-      "x\u003d6,y\u003d0,z\u003d11": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"atmospheric:smooth_arid_sandstone\"},Material:{Name:\"atmospheric:smooth_arid_sandstone\"},id:\"copycats:copycat\",x:-151,y:-40,z:3}",
-      "x\u003d7,y\u003d0,z\u003d11": "{EnableCT:1b,ForgeCaps:{},Item:{Count:1b,id:\"atmospheric:smooth_arid_sandstone\"},Material:{Name:\"atmospheric:smooth_arid_sandstone\"},id:\"copycats:copycat\",x:-150,y:-40,z:3}"
+      "x\u003d6,y\u003d0,z\u003d11": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"atmospheric:smooth_arid_sandstone\"},Material:{Name:\"atmospheric:smooth_arid_sandstone\"}}\u003c/nbt\u003e",
+      "x\u003d7,y\u003d0,z\u003d11": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{EnableCT:1b,Item:{Count:1,id:\"atmospheric:smooth_arid_sandstone\"},Material:{Name:\"atmospheric:smooth_arid_sandstone\"}}\u003c/nbt\u003e"
     },
     "2": {
-      "x\u003d0,y\u003d2,z\u003d0": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-157,y:-38,z:-8}",
-      "x\u003d13,y\u003d2,z\u003d0": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-144,y:-38,z:-8}",
-      "x\u003d9,y\u003d2,z\u003d12": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-148,y:-38,z:4}",
-      "x\u003d4,y\u003d2,z\u003d12": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-153,y:-38,z:4}",
-      "x\u003d13,y\u003d2,z\u003d12": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-144,y:-38,z:4}",
-      "x\u003d0,y\u003d2,z\u003d12": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},id:\"amendments:wall_lantern\",x:-157,y:-38,z:4}"
+      "x\u003d0,y\u003d2,z\u003d0": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d2,z\u003d0": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d2,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d2,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d13,y\u003d2,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d0,y\u003d2,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     }
   }
 }

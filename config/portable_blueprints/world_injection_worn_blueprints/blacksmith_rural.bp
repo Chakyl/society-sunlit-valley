@@ -1250,27 +1250,27 @@
   },
   "BlocksNBT": {
     "1": {
-      "x\u003d6,y\u003d1,z\u003d11": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:3,x:-61,y:-58,z:196}",
-      "x\u003d6,y\u003d1,z\u003d12": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:3,x:-61,y:-58,z:197}"
+      "x\u003d6,y\u003d1,z\u003d11": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:3}\u003c/nbt\u003e",
+      "x\u003d6,y\u003d1,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:3}\u003c/nbt\u003e"
     },
     "3": {
-      "x\u003d14,y\u003d3,z\u003d16": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:-53,y:-56,z:201}",
-      "x\u003d12,y\u003d3,z\u003d7": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:hanging_sign\",is_waxed:0b,x:-55,y:-56,z:192}",
-      "x\u003d10,y\u003d3,z\u003d7": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:hanging_sign\",is_waxed:0b,x:-57,y:-56,z:192}",
-      "x\u003d14,y\u003d3,z\u003d7": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:-53,y:-56,z:192}",
-      "x\u003d11,y\u003d3,z\u003d7": "{ForgeCaps:{\"supplementaries:antique_ink\":{ink:0b}},TrackedData:{},back_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},front_text:{color:\"black\",has_glowing_text:0b,messages:[\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027,\u0027{\"text\":\"\"}\u0027]},id:\"minecraft:hanging_sign\",is_waxed:0b,x:-56,y:-56,z:192}"
+      "x\u003d14,y\u003d3,z\u003d16": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d12,y\u003d3,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e",
+      "x\u003d10,y\u003d3,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e",
+      "x\u003d14,y\u003d3,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"meadow:oil_lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d11,y\u003d3,z\u003d7": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{back_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},front_text:{color:\"black\",has_glowing_text:0b,messages:['{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}','{\"text\":\"\"}']},is_waxed:0b}\u003c/nbt\u003e"
     },
     "5": {
-      "x\u003d3,y\u003d5,z\u003d14": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:-64,y:-54,z:199}",
-      "x\u003d3,y\u003d5,z\u003d15": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:-64,y:-54,z:200}",
-      "x\u003d4,y\u003d5,z\u003d15": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:-63,y:-54,z:200}",
-      "x\u003d3,y\u003d5,z\u003d8": "{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:\"minecraft:rose_bush\"}],TrackedData:{},id:\"vinery:storage\",size:1,x:-64,y:-54,z:193}",
-      "x\u003d4,y\u003d5,z\u003d14": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:-63,y:-54,z:199}",
-      "x\u003d8,y\u003d5,z\u003d12": "{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],ForgeCaps:{},Items:[],TrackedData:{},id:\"minecraft:campfire\",x:-59,y:-54,z:197}"
+      "x\u003d3,y\u003d5,z\u003d14": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d5,z\u003d15": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d5,z\u003d15": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d5,z\u003d8": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[{Count:1b,Slot:0b,id:\"minecraft:rose_bush\"}],size:1}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d5,z\u003d14": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d8,y\u003d5,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],Items:[]}\u003c/nbt\u003e"
     },
     "14": {
-      "x\u003d9,y\u003d14,z\u003d11": "{ForgeCaps:{},TrackedData:{},id:\"furniture:chimney\",x:-58,y:-45,z:196}",
-      "x\u003d9,y\u003d14,z\u003d12": "{ForgeCaps:{},TrackedData:{},id:\"furniture:chimney\",x:-58,y:-45,z:197}"
+      "x\u003d9,y\u003d14,z\u003d11": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d9,y\u003d14,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     }
   }
 }

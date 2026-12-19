@@ -881,36 +881,36 @@
   },
   "BlocksNBT": {
     "0": {
-      "x\u003d7,y\u003d0,z\u003d6": "{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],ForgeCaps:{},Items:[],TrackedData:{},id:\"minecraft:campfire\",x:242,y:-60,z:-7}",
-      "x\u003d7,y\u003d0,z\u003d5": "{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],ForgeCaps:{},Items:[],TrackedData:{},id:\"minecraft:campfire\",x:242,y:-60,z:-8}",
-      "x\u003d7,y\u003d0,z\u003d4": "{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],ForgeCaps:{},Items:[],TrackedData:{},id:\"minecraft:campfire\",x:242,y:-60,z:-9}"
+      "x\u003d7,y\u003d0,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],Items:[]}\u003c/nbt\u003e",
+      "x\u003d7,y\u003d0,z\u003d5": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],Items:[]}\u003c/nbt\u003e",
+      "x\u003d7,y\u003d0,z\u003d4": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{CookingTimes:[I;0,0,0,0],CookingTotalTimes:[I;0,0,0,0],Items:[]}\u003c/nbt\u003e"
     },
     "1": {
-      "x\u003d8,y\u003d1,z\u003d13": "{ForgeCaps:{},TrackedData:{},id:\"littlejoys:fishing_spot\",recipe:\"littlejoys:fishing_spot/water\",x:243,y:-59,z:0}"
+      "x\u003d8,y\u003d1,z\u003d13": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{recipe:\"littlejoys:fishing_spot/water\"}\u003c/nbt\u003e"
     },
     "2": {
-      "x\u003d11,y\u003d2,z\u003d2": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"meadow:storage\",size:1,x:246,y:-58,z:-11}"
+      "x\u003d11,y\u003d2,z\u003d2": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:1}\u003c/nbt\u003e"
     },
     "3": {
-      "x\u003d8,y\u003d3,z\u003d6": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:3,x:243,y:-57,z:-7}",
-      "x\u003d8,y\u003d3,z\u003d5": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:3,x:243,y:-57,z:-8}",
-      "x\u003d8,y\u003d3,z\u003d4": "{ForgeCaps:{},Items:[],TrackedData:{},id:\"doapi:storage\",size:3,x:243,y:-57,z:-9}",
-      "x\u003d4,y\u003d3,z\u003d3": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:239,y:-57,z:-10}",
-      "x\u003d3,y\u003d3,z\u003d9": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:238,y:-57,z:-4}",
-      "x\u003d5,y\u003d3,z\u003d9": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:240,y:-57,z:-4}"
+      "x\u003d8,y\u003d3,z\u003d6": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:3}\u003c/nbt\u003e",
+      "x\u003d8,y\u003d3,z\u003d5": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:3}\u003c/nbt\u003e",
+      "x\u003d8,y\u003d3,z\u003d4": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[],size:3}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d3,z\u003d3": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d3,z\u003d9": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d5,y\u003d3,z\u003d9": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     },
     "5": {
-      "x\u003d5,y\u003d5,z\u003d12": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:240,y:-55,z:-1}",
-      "x\u003d5,y\u003d5,z\u003d11": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:240,y:-55,z:-2}",
-      "x\u003d3,y\u003d5,z\u003d11": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:238,y:-55,z:-2}",
-      "x\u003d3,y\u003d5,z\u003d12": "{ForgeCaps:{},TrackedData:{},id:\"minecraft:bed\",x:238,y:-55,z:-1}"
+      "x\u003d5,y\u003d5,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d5,y\u003d5,z\u003d11": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d5,z\u003d11": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e",
+      "x\u003d3,y\u003d5,z\u003d12": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{}\u003c/nbt\u003e"
     },
     "6": {
-      "x\u003d6,y\u003d6,z\u003d2": "{ForgeCaps:{},Items:[{Count:1b,Slot:0b,id:\"minecraft:sunflower\"}],TrackedData:{},id:\"vinery:storage\",size:1,x:241,y:-54,z:-11}"
+      "x\u003d6,y\u003d6,z\u003d2": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{Items:[{Count:1b,Slot:0b,id:\"minecraft:sunflower\"}],size:1}\u003c/nbt\u003e"
     },
     "8": {
-      "x\u003d4,y\u003d8,z\u003d0": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:239,y:-52,z:-13}",
-      "x\u003d4,y\u003d8,z\u003d14": "{ForgeCaps:{},IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}},TrackedData:{},id:\"amendments:wall_lantern\",x:239,y:-52,z:1}"
+      "x\u003d4,y\u003d8,z\u003d0": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e",
+      "x\u003d4,y\u003d8,z\u003d14": "\u003ccomponents\u003e{}\u003c/components\u003e\u003cnbt\u003e{IsRedstone:0b,Lantern:{Name:\"minecraft:lantern\",Properties:{hanging:\"false\",waterlogged:\"false\"}}}\u003c/nbt\u003e"
     }
   }
 }
