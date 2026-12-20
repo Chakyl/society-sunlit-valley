@@ -133,24 +133,21 @@
     },
     {
       "offer": {
-        "id": "society:carrot_seeds",
+        "id": "farmersdelight:cabbage_seeds",
         "count": 1
       },
       "request": {
-        "id": "numismatics:spur",
-        "count": 2
+        "id": "numismatics:cog",
+        "count": 1
       },
-      "numismatics_cost": 2,
+      "numismatics_cost": 64,
       "seasons_required": [
         "early_spring",
         "mid_spring",
-        "late_spring",
-        "early_autumn",
-        "mid_autumn",
-        "late_autumn"
+        "late_spring"
       ],
       "stage_override": "universal_methods_of_farming",
-      "trade_id": "market_carrot_seeds"
+      "trade_id": "market_cabbage_seeds_for_cog"
     },
     {
       "offer": {
@@ -241,6 +238,24 @@
       ],
       "stage_override": "universal_methods_of_farming",
       "trade_id": "market_garlic_seeds_for_cog"
+    },
+    {
+      "offer": {
+        "id": "society:carrot_seeds",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:spur",
+        "count": 2
+      },
+      "numismatics_cost": 2,
+      "seasons_required": [
+        "early_summer",
+        "mid_summer",
+        "late_summer"
+      ],
+      "stage_override": "universal_methods_of_farming",
+      "trade_id": "market_carrot_seeds"
     },
     {
       "offer": {
@@ -453,31 +468,6 @@
       ],
       "stage_override": "universal_methods_of_farming",
       "trade_id": "market_pumpkin_seeds"
-    },
-    {
-      "offer": {
-        "id": "farmersdelight:cabbage_seeds",
-        "count": 1
-      },
-      "request": {
-        "id": "numismatics:cog",
-        "count": 1
-      },
-      "numismatics_cost": 64,
-      "seasons_required": [
-        "early_autumn",
-        "mid_autumn",
-        "late_autumn",
-        "early_winter",
-        "mid_winter",
-        "late_winter"
-      ],
-      "stage_required": "advanced_crops_unlocked",
-      "stage_override": "universal_methods_of_farming",
-      "unlock_description": {
-        "translate": "jei.society_trading.advanced_crops_unlocked"
-      },
-      "trade_id": "market_cabbage_seeds_for_cog"
     },
     {
       "offer": {

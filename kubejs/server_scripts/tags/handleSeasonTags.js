@@ -13,6 +13,7 @@ ServerEvents.tags("item", (e) => {
     if (cropDef.seasons) {
       cropDef.seasons.forEach((season) => {
         e.add(`sereneseasons:${season}_crops`, cropDef.item);
+        e.add(`sereneseasons:${season}_crops`, cropDef.seed);
       })
     }
   })

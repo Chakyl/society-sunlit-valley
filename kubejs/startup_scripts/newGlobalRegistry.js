@@ -105,6 +105,7 @@ global.FORAGE_CROPS = [
     { item: "nomansland:pine_nuts", value: 4, products: [], classifications: ["forage_crop", "nut", "tree_crop"], cropBlock: "orchard:_bud" },
     { item: "windswept:chestnuts", value: 2, storageBlock: 'windswept:chestnut_crate', products: [], classifications: ["forage_crop", "nut", "tree_crop"], cropBlock: "orchard:_bud" },
     { item: "windswept:holly_berries", value: 3, storageBlock: 'windswept:holly_berry_basket', products: [], classifications: ["forage_crop", "tree_crop"], cropBlock: "orchard:_bud" },
+    { item: 'nomansland:duckweed', value: 4, products: [], classifications: ["forage_crop"] },
 ]
 global.MUSHROOMS = [
     { item: "minecraft:brown_mushroom", value: 8, classifications: ["forage_crop", "mushroom"] },
@@ -122,6 +123,7 @@ global.MUSHROOMS = [
 ]
 global.MISC_FOOD = [
     { item: "minecraft:sugar", value: 4 },
+    { item: "meadow:alpine_salt", value: 4 }
 ]
 global.EGGS = [
     // Eggs
@@ -173,8 +175,7 @@ global.MEAT = [
     // { item: "crabbersdelight:squid_barrel", value: 144 },
     // { item: "crabbersdelight:raw_glow_squid_tentacles", value: 32 },
     // { item: "crabbersdelight:glow_squid_barrel", value: 288 },
-    // { item: "crabbersdelight:raw_frog_leg", value: 40 },
-    // { item: "crabbersdelight:frog_leg_barrel", value: 360 },
+    { item: "nomansland:frog_leg", value: 120 },
     { item: "wildernature:cassowary_meat", value: 90 },
     { item: "wildernature:venison", value: 48 },
     { item: "wildernature:bison_meat", value: 64 },
