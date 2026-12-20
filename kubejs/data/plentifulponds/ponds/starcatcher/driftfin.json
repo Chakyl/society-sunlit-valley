@@ -9,15 +9,7 @@
 			"population": 3,
 			"requested_items": [
 				{
-					"id": "starcatcher:worm",
-					"count": 10
-				},
-				{
-					"id": "farmersdelight:wheat_dough",
-					"count": 16
-				},
-				{
-					"id": "minecraft:poppy",
+					"id": "nomansland:syruped_pear",
 					"count": 4
 				}
 			]
@@ -26,20 +18,8 @@
 			"population": 5,
 			"requested_items": [
 				{
-					"id": "minecraft:raw_gold",
-					"count": 4
-				},
-				{
-					"id": "society:oak_resin",
+					"id": "society:large_duck_mayonnaise",
 					"count": 1
-				},
-				{
-					"id": "farmersdelight:tomato",
-					"count": 1
-				},
-				{
-					"id": "society:sap",
-					"count": 4
 				}
 			]
 		},
@@ -47,22 +27,40 @@
 			"population": 7,
 			"requested_items": [
 				{
-					"id": "herbalbrews:green_tea",
-					"count": 1
-				},
-				{
-					"id": "minecraft:honey_bottle",
+					"id": "society:dried_field_mushroom",
 					"count": 4
 				},
 				{
-					"id": "herbalbrews:lavender_tea",
-					"count": 2
-				},
-				{
-					"id": "meadow:alpine_poppy",
-					"count": 4
+					"id": "nomansland:field_mushroom",
+					"count": 64
 				}
 			]
+		}
+	],
+	"drops": [
+		{
+			"min_population": 4,
+			"drop": {
+				"id": "nomansland:pear",
+				"count": 4
+			},
+			"chance": 0.22
+		},
+		{
+			"min_population": 6,
+			"drop": {
+				"id": "nomansland:duckweed",
+				"count": 8
+			},
+			"chance": 0.42
+		},
+		{
+			"min_population": 8,
+			"drop": {
+				"id": "nomansland:field_mushroom",
+				"count": 8
+			},
+			"chance": 0.8
 		}
 	]
 }

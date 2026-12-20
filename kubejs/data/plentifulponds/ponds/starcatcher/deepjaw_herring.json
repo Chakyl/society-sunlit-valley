@@ -1,6 +1,6 @@
 {
 	"color": "#ffffff",
-	"fish": "starcatcher:willish",
+	"fish": "starcatcher:deepjaw_herring",
 	"max_population": 10,
 	"max_roe": 1,
 	"reproduction_rate": 4,
@@ -9,12 +9,12 @@
 			"population": 3,
 			"requested_items": [
 				{
-					"id": "minecraft:nether_bricks",
+					"id": "create:raw_zinc",
 					"count": 16
 				},
 				{
-					"id": "minecraft:wither_skeleton_skull",
-					"count": 1
+					"id": "create:zinc_ingot",
+					"count": 48
 				}
 			]
 		},
@@ -26,12 +26,12 @@
 					"count": 1
 				},
 				{
-					"id": "society:nether_jelly",
-					"count": 4
+					"id": "create:brass_ingot",
+					"count": 16
 				},
 				{
-					"id": "society:magma_geode",
-					"count": 16
+					"id": "windswept:ginger",
+					"count": 30
 				}
 			]
 		},
@@ -39,12 +39,16 @@
 			"population": 7,
 			"requested_items": [
 				{
-					"id": "minecraft:nether_star",
+					"id": "society:furniture_box",
 					"count": 1
 				},
 				{
-					"id": "minecraft:netherite_ingot",
-					"count": 1
+					"id": "society:battery",
+					"count": 4
+				},
+				{
+					"id": "society:canvas",
+					"count": 16
 				}
 			]
 		}
@@ -53,26 +57,26 @@
 		{
 			"min_population": 4,
 			"drop": {
-				"id": "netherdepthsupgrade:fortress_grouper_plate",
-				"count": 8
+				"id": "minecraft:granite",
+				"count": 64
 			},
-			"chance": 0.32
+			"chance": 0.69
 		},
 		{
 			"min_population": 6,
 			"drop": {
-				"id": "society:ruby",
-				"count": 1
+				"id": "create:brass_ingot",
+				"count": 2
 			},
 			"chance": 0.22
 		},
 		{
 			"min_population": 8,
 			"drop": {
-				"id": "minecraft:netherite_scrap",
+				"id": "furniture:display",
 				"count": 1
 			},
-			"chance": 0.09
+			"chance": 0.16
 		}
 	]
 }

@@ -8,9 +8,6 @@ ItemEvents.modifyTooltips((tooltip) => {
     tooltip.add("#society:unimplemented_fish", Text.translatable("Not yet implemented!").red());
 
     ['starcatcher:driftfin', 'starcatcher:pale_carp', 'starcatcher:coggill', 'starcatcher:valve', 'starcatcher:mechanical_brass_snail', 'starcatcher:mechanical_snail', 'starcatcher:pipehead'].forEach((fish) => {
-        tooltip.add(fish, Text.translatable("desc.sereneseasons.spring").green())
-        tooltip.add(fish, Text.translatable("desc.sereneseasons.summer").yellow())
-        tooltip.add(fish, Text.translatable("desc.sereneseasons.autumn").gold())
-        tooltip.add(fish, Text.translatable("desc.sereneseasons.winter").aqua())
+        tooltip.add(fish, Text.translatable("desc.sereneseasons.year_round").lightPurple())
     });
 });

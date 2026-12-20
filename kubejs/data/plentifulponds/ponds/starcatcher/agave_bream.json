@@ -9,16 +9,12 @@
 			"population": 3,
 			"requested_items": [
 				{
-					"id": "minecraft:raw_iron",
+					"id": "society:furniture_box",
+					"count": 1
+				},
+				{
+					"id": "society:battery",
 					"count": 16
-				},
-				{
-					"id": "minecraft:iron_block",
-					"count": 8
-				},
-				{
-					"id": "society:earth_crystal",
-					"count": 2
 				}
 			]
 		},
@@ -26,12 +22,12 @@
 			"population": 5,
 			"requested_items": [
 				{
-					"id": "society:placeholder",
-					"count": 3
+					"id": "society:furniture_box",
+					"count": 4
 				},
 				{
-					"id": "nomansland:sweet_tart",
-					"count": 1
+					"id": "society:mocha",
+					"count": 16
 				}
 			]
 		},
@@ -39,40 +35,36 @@
 			"population": 7,
 			"requested_items": [
 				{
-					"id": "kaleidoscope_tavern:riesling_dry_white",
-					"count": 16
-				},
-				{
-					"id": "vintagedelight:glow_berry_mason_jar",
-					"count": 3
+					"id": "society:dirty_chai",
+					"count": 8
 				}
 			]
 		}
 	],
 	"drops": [
 		{
-			"min_population": 4,
-			"drop": {
-				"id": "minecraft:raw_iron",
-				"count": 32
-			},
-			"chance": 0.54
-		},
-		{
 			"min_population": 6,
 			"drop": {
-				"id": "society:earth_crystal",
-				"count": 4
+				"id": "society:furniture_box",
+				"count": 1
 			},
-			"chance": 0.42
+			"chance": 0.22
 		},
 		{
 			"min_population": 8,
 			"drop": {
-				"id": "meadow:alpine_salt",
-				"count": 32
+				"id": "atmospheric:agave",
+				"count": 8
 			},
-			"chance": 0.32
+			"chance": 0.72
+		},
+		{
+			"min_population": 8,
+			"drop": {
+				"id": "artisan_machines:tiny_gnome",
+				"count": 1
+			},
+			"chance": 0.02
 		}
 	]
 }
