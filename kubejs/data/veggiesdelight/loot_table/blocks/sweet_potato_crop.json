@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "veggiesdelight:sweet_potato",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "veggiesdelight:sweet_potato_crop",
+                  "properties": {
+                    "age": "5"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "veggiesdelight:blocks/sweet_potato_crop"
+}

@@ -24,7 +24,7 @@ ServerEvents.recipes((e) => {
             result: [
                 {
                     item: {
-                        count: count ? count : 11,
+                        count: count ? count : 1,
                         id: output
                     }
                 }
