@@ -44,7 +44,11 @@
 			"requested_items": [
 				{
 					"id": "veggiesdelight:stuffed_bellpeppers_block",
-					"count": 16
+					"count": 4
+				},
+				{
+					"id": "minecraft:sulfur_spike",
+					"count": 4
 				}
 			]
 		}
@@ -83,12 +87,12 @@
 			"chance": 0.43
 		},
 		{
-			"min_population": 9,
+			"min_population": 8,
 			"drop": {
-				"id": "society:placeholder",
-				"count": 1
+				"id": "minecraft:sulfur_spike",
+				"count": 32
 			},
-			"chance": 0.06
+			"chance": 0.6
 		}
 	]
 }

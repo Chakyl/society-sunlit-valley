@@ -1,0 +1,70 @@
+{
+	"color": "#999999",
+	"fish": "starcatcher:dusktail_snapper",
+	"max_population": 10,
+	"max_roe": 1,
+	"reproduction_rate": 4,
+	"quests": [
+		{
+			"population": 3,
+			"requested_items": [
+				{
+					"id": "etcetera:black_sweater",
+					"count": 1
+				},
+				{
+					"id": "minecraft:black_cushion",
+					"count": 16
+				}
+			]
+		},
+		{
+			"population": 5,
+			"requested_items": [
+				{
+					"id": "farmersdelight:apple_cider",
+					"count": 1
+				},
+				{
+					"id": "society:cinnamon_coffee",
+					"count": 1
+				}
+			]
+		},
+		{
+			"population": 7,
+			"requested_items": [
+				{
+					"id": "society:bowl_of_soul",
+					"count": 3
+				}
+			]
+		}
+	],
+	"drops": [
+		{
+			"min_population": 2,
+			"drop": {
+				"id": "etcetera:rubber",
+				"count": 4
+			},
+			"chance": 0.74
+		},
+		{
+			"min_population": 3,
+			"drop": {
+				"id": "minecraft:cinnabar",
+				"count": 32
+			},
+			"chance": 0.42
+		},
+		{
+			"min_population": 6,
+			"drop": {
+				"id": "orchard:cinnamon",
+				"count": 4
+			},
+			"chance": 0.32
+		}
+	]
+}

@@ -673,6 +673,7 @@ global.FISH = [
     // Overworld Underground
     { item: "starcatcher:stonefish", value: 160 },
     { item: "starcatcher:the_quarrish", value: 172 },
+    { item: "culturaldelights:glow_squid", value: 190 },
     { item: "starcatcher:deepslatefish", value: 200 },
     { item: "starcatcher:fossilized_angelfish", value: 256 },
     { item: "starcatcher:geode_eel", value: 324 },

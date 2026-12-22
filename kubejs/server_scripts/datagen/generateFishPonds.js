@@ -287,7 +287,8 @@ let fishPondDefinitions = new Map([
                 {
                     population: 7,
                     requestedItems: [
-                        { item: "veggiesdelight:stuffed_bellpeppers_block", count: 16 },
+                        { item: "veggiesdelight:stuffed_bellpeppers_block", count: 4 },
+                        { item: 'minecraft:sulfur_spike', count: 4 },
                     ],
                 },
             ],
@@ -317,16 +318,16 @@ let fishPondDefinitions = new Map([
                     chance: 0.43,
                 },
                 {
-                    minPopulation: 9,
-                    item: "society:placeholder", // was Spore Sac
-                    count: 1,
-                    chance: 0.06,
+                    minPopulation: 8,
+                    item: 'minecraft:sulfur_spike',
+                    count: 32,
+                    chance: 0.60,
                 },
             ],
         },
     ],
     [
-        'starcatcher:ironjaw_herring',
+        'starcatcher:dusktail_snapper',
         {
             quests: [
                 {
@@ -3453,10 +3454,11 @@ const fishRoeMapping = [
     { item: "culturaldelights:squid", hex: "#6f8697" },
     { item: "culturaldelights:glow_squid", hex: "#a3fcca" },
 
-    { item: "starcatcher:blue_herring", hex: "#999999" },
-    { item: "starcatcher:bluegigi", hex: "#999999" },
-    { item: "starcatcher:garnet_mackerel", hex: "#999999" },
-    { item: "starcatcher:ironjaw_herring", hex: "#999999" },
+    { item: "starcatcher:blue_herring", hex: "#9fd9ea" },
+    { item: "starcatcher:bluegigi", hex: "#d4d166" },
+    { item: "starcatcher:garnet_mackerel", hex: "#874343" },
+    { item: "starcatcher:ironjaw_herring", hex: "#d8d7d6" },
+    // Bookmark
     { item: "starcatcher:petal_bass", hex: "#999999" },
     { item: "starcatcher:pink_koi", hex: "#999999" },
     { item: "starcatcher:silverveil_perch", hex: "#999999" },
