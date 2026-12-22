@@ -11,3 +11,29 @@
 	hot_hands_stage = "hot_hands"
 	#Requires KubeJs. The stage name with the following impact: Fish Pond quests will accept half the required items. Can be added to the player using the command e.g, /kubejs stages add playerName pond_house_five
 	quest_reduction_stage = "pond_house_five"
+
+[ranges]
+	#X-axis Reach of the Fish Pond Basket
+	# Default: 1
+	# Range: 0 ~ 32
+	basketRangeX = 1
+	#Y-axis Reach of the Fish Pond Basket
+	# Default: 1
+	# Range: 0 ~ 32
+	basketRangeY = 1
+	#Z-axis Reach of the Fish Pond Basket
+	# Default: 1
+	# Range: 0 ~ 32
+	basketRangeZ = 1
+	#X-axis Reach of the Fish Pond Hatchery
+	# Default: 2
+	# Range: 0 ~ 32
+	hatcheryRangeX = 2
+	#Y-axis Reach of the Fish Pond Hatchery
+	# Default: 1
+	# Range: 0 ~ 32
+	hatcheryRangeY = 1
+	#Z-axis Reach of the Fish Pond Hatchery
+	# Default: 2
+	# Range: 0 ~ 32
+	hatcheryRangeZ = 2

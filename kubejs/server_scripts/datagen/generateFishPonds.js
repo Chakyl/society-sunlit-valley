@@ -3372,6 +3372,6 @@ Array.from(fishPondDefinitions.keys()).forEach((fishID) => {
             "chance": reward.chance
         }));
     }
-
-    JsonIO.write(`kubejs/data/plentifulponds/ponds/${fishID.replace(":", "/")}.json`, pondJson);
+    let splitId = fishID.split(":")
+    JsonIO.write(`kubejs/data/${splitId[0]}/plentifulponds/ponds/${splitId[1]}.json`, pondJson);
 });
