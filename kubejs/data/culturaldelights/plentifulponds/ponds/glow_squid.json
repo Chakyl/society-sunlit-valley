@@ -1,0 +1,74 @@
+{
+	"color": "#a3fcca",
+	"fish": "culturaldelights:glow_squid",
+	"max_population": 10,
+	"max_roe": 1,
+	"reproduction_rate": 4,
+	"quests": [
+		{
+			"population": 3,
+			"requested_items": [
+				{
+					"id": "minecraft:glow_berries",
+					"count": 4
+				},
+				{
+					"id": "berry_good:glowgurt",
+					"count": 1
+				}
+			]
+		},
+		{
+			"population": 5,
+			"requested_items": [
+				{
+					"id": "darkerdepths:glowshroom",
+					"count": 4
+				},
+				{
+					"id": "society:cave_carrot",
+					"count": 4
+				}
+			]
+		},
+		{
+			"population": 7,
+			"requested_items": [
+				{
+					"id": "minecraft:glowstone_dust",
+					"count": 16
+				},
+				{
+					"id": "farmersdelight:glow_berry_custard",
+					"count": 1
+				}
+			]
+		}
+	],
+	"drops": [
+		{
+			"min_population": 4,
+			"drop": {
+				"id": "minecraft:glow_ink_sac",
+				"count": 4
+			},
+			"chance": 0.5
+		},
+		{
+			"min_population": 6,
+			"drop": {
+				"id": "darkerdepths:glowshroom",
+				"count": 8
+			},
+			"chance": 0.31
+		},
+		{
+			"min_population": 8,
+			"drop": {
+				"id": "society:legendary_ink",
+				"count": 1
+			},
+			"chance": 0.12
+		}
+	]
+}

@@ -1,0 +1,82 @@
+{
+	"color": "#6f8697",
+	"fish": "culturaldelights:squid",
+	"max_population": 10,
+	"max_roe": 1,
+	"reproduction_rate": 4,
+	"quests": [
+		{
+			"population": 3,
+			"requested_items": [
+				{
+					"id": "society:juniper",
+					"count": 4
+				},
+				{
+					"id": "nomansland:duckweed",
+					"count": 4
+				}
+			]
+		},
+		{
+			"population": 5,
+			"requested_items": [
+				{
+					"id": "society:river_jelly",
+					"count": 1
+				},
+				{
+					"id": "nomansland:cattail",
+					"count": 4
+				}
+			]
+		},
+		{
+			"population": 7,
+			"requested_items": [
+				{
+					"id": "society:black_sheet",
+					"count": 3
+				},
+				{
+					"id": "farmersdelight:squid_ink_pasta",
+					"count": 4
+				}
+			]
+		}
+	],
+	"drops": [
+		{
+			"min_population": 4,
+			"drop": {
+				"id": "minecraft:ink_sac",
+				"count": 4
+			},
+			"chance": 0.5
+		},
+		{
+			"min_population": 6,
+			"drop": {
+				"id": "atmospheric:currant",
+				"count": 8
+			},
+			"chance": 0.31
+		},
+		{
+			"min_population": 8,
+			"drop": {
+				"id": "supplementaries:antique_ink",
+				"count": 1
+			},
+			"chance": 0.12
+		},
+		{
+			"min_population": 10,
+			"drop": {
+				"id": "nomansland:ink_bomb",
+				"count": 1
+			},
+			"chance": 0.1
+		}
+	]
+}
