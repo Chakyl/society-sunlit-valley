@@ -69,6 +69,7 @@ ServerEvents.recipes((e) => {
     { egg: "species:treeper_spawn_egg", mineral: "society:giant_bandolier_belt", coin: "crown" },
     { egg: "minecraft:sulfur_cube_spawn_egg", mineral: "society:amulet_of_light", coin: "crown" },
     { egg: "minecraft:armadillo_spawn_egg", mineral: "society:green_tea_honeycomb", coin: "crown" },
+    { egg: 'minecraft:nautilus_spawn_egg', mineral: "society:magic_conch", coin: "sun" },
   ];
 
   recipes.forEach((recipe) => {
