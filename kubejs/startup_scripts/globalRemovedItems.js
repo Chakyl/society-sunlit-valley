@@ -1,4 +1,5 @@
 global.removedItems = [
+  "farmingforblockheads:market",
   "minecraft:copper_grate",
   "minecraft:exposed_copper_grate",
   "minecraft:weathered_copper_grate",
