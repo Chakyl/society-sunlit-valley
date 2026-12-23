@@ -1,6 +1,6 @@
 ^^^
 ## Sunlit Cobblemon
-### 1.1.6-SSV4.2.2
+### 1.1.7-SSV4.2.3
 ^^^
 --- 
 - Gourgeist now drops pumpkins relative to how big its pumpkin size is
