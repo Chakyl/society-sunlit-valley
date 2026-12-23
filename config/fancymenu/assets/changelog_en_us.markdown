@@ -4,8 +4,12 @@
 ^^^
 ---
 - Fixed world loading time being excessive
+- Fixed Parched spawning above ground
+- Fixed critical crash with the waypoint_transmit_range attribute
 - Fixed Cozy Cafe not taking into account shipping bin multipliers and Brine and Punishment
 - Fixed Copper trapdoor/bar recipe conflict
+- Fixed crash with Splendid Slimes
+- Fixed Splendid Slimes owner offline check not working (Thanks Kamilkime!)
 
 # 4.2.0
 - Added and integrated backport content from MC updates: Copper Age, Mounts of Mayhem, and Wilderness Bound
