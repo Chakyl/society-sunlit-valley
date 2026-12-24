@@ -1,0 +1,85 @@
+[generation]
+	remove_small_glow_lichen_growths = true
+	colored_lichens_generate = true
+	grus_replaces_deepslate_gravel = true
+	dripstone_caves_arkose_strata_can_generate = true
+
+[redstone]
+	redstone_heart_pulses = true
+	# Default: 15
+	# Range: 7 ~ 63
+	redstone_node_range = 15
+	# Default: 15
+	# Range: 1 ~ 200
+	transponder_compass_update_interval = 15
+	# Default: 512
+	# Range: 1 ~ 2048
+	transponder_compass_pet_radius = 512
+	# Default: 16
+	# Range: 1 ~ 64
+	ledger_node_query_radius = 16
+	# Default: 64
+	# Range: 1 ~ 256
+	ledger_node_query_limit = 64
+
+[lush_caves]
+	virid_wood_azalea_trees = true
+	overhauled_lush_caves_vegetation = true
+	white_yellow_azaleas_can_generate = true
+	azalea_lilies_can_generate = true
+	conferva_can_generate = true
+	azalea_collision_changes = true
+	big_dripleaf_collision_changes = true
+
+[amethyst_and_citrine]
+	citrine_geodes_can_generate = true
+	ametrine_geodes_can_generate = true
+	budding_ametrine_can_convert = true
+
+	[amethyst_and_citrine.citrine_spectacles]
+		# Default: 256
+		# Range: 16 ~ 640
+		citrine_spectacles_max_charge = 256
+
+	[amethyst_and_citrine.citrine_roses]
+		glimmering_rosebud_can_generate = true
+		# Default: 16
+		# Range: 0 ~ 48
+		citrine_rose_radius = 16
+		# Default: 10
+		# Range: 0 ~ 100
+		citrine_rose_charge_depletion_chance = 10
+
+[misc]
+	more_water_lava_stone_generation = true
+	#Allowed Values: TICKS, SECONDS
+	stopwatch_time_display_mode = "SECONDS"
+
+	[misc.throwing_picks]
+		# Default: 15
+		# Range: 0 ~ 40
+		throwing_pick_cooldown_amount = 15
+		# Default: 13
+		# Range: 5 ~ 25
+		throwing_pick_throw_distance = 13
+		# Default: 0
+		# Range: 0 ~ 100
+		throwing_pick_break_chance = 0
+		# Default: 5
+		# Range: 0 ~ 10
+		throwing_pick_max_time_in_block = 5
+		throwing_pick_direct_pickup = false
+
+	[misc.bulwarks]
+		# Default: 16
+		# Range: 5 ~ 40
+		bulwark_deploy_time = 16
+		# Default: 100
+		# Range: 20 ~ 256
+		bulwark_bash_cooldown = 100
+		# Default: 3.0
+		# Range: 0.0 ~ 20.0
+		bulwark_bash_base_damage = 3.0
+		# Default: 1.5
+		# Range: 0.0 ~ 5.0
+		battering_damage_per_level = 1.5
