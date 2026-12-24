@@ -1,5 +1,5 @@
 {
-	"color": "#bea39a",
+	"color": "#e6bfa8",
 	"fish": "unusualfishmod:raw_blind_sailfin",
 	"max_population": 10,
 	"max_roe": 1,
@@ -26,12 +26,8 @@
 					"count": 16
 				},
 				{
-					"id": "beautify:crimson_blinds",
-					"count": 32
-				},
-				{
 					"id": "society:bowl_of_soul",
-					"count": 8
+					"count": 1
 				}
 			]
 		},
@@ -39,8 +35,8 @@
 			"population": 7,
 			"requested_items": [
 				{
-					"id": "society:aged_forks_of_blue",
-					"count": 4
+					"id": "starcatcher:oculi",
+					"count": 7
 				}
 			]
 		}
@@ -52,7 +48,7 @@
 				"id": "minecraft:sand",
 				"count": 64
 			},
-			"chance": 0.34
+			"chance": 0.54
 		},
 		{
 			"min_population": 6,
@@ -61,14 +57,6 @@
 				"count": 32
 			},
 			"chance": 0.31
-		},
-		{
-			"min_population": 8,
-			"drop": {
-				"id": "society:architects_digest",
-				"count": 1
-			},
-			"chance": 0.15
 		}
 	]
 }

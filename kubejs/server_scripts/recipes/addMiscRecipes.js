@@ -450,7 +450,7 @@ ServerEvents.recipes((e) => {
   // e.shaped("society:auto_tapper", [" F ", "bTb", "fPf"], {
   //   f: "create_factory_logistics:fluid_mechanism",
   //   F: "create:fluid_tank",
-  //   T: "society:tapper",
+  //   T: "artisanmachines:tapper",
   //   b: "society:battery",
   //   P: "create:precision_mechanism",
   // });

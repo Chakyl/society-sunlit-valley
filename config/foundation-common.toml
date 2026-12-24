@@ -14,3 +14,76 @@
 	enableAttributeIcons = true
 	#Shows short step-by-step tips at the top of the screen. Each tip appears only once.
 	showTutorials = true
+	#Shows what is inside a Wine Cooler while you look at it.
+	showWineCoolerInfo = true
+	#Shows what you can do with Toy Bricks and the Toy Brick Box while you look at them.
+	showToyBrickInfo = true
+
+#Lets players claim land and protects it from others.
+[Claims]
+	#Players can claim territories they marked on their map. Nobody else can change anything inside a claim.
+	enableClaims = false
+	#How many territories each player may claim.
+	# Default: 3
+	# Range: 1 ~ 64
+	claimMaxCount = 3
+	#Largest size of one claim in chunks. One chunk is 16 × 16 blocks.
+	# Default: 256
+	# Range: 1 ~ 4096
+	claimMaxChunks = 256
+	#Others cannot break or place blocks or trample farmland inside a claim.
+	claimProtectBlocks = true
+	#Others cannot use chests, doors, buttons or other blocks inside a claim. Crafting tables and similar blocks stay usable.
+	claimProtectInteractions = true
+	#Others cannot hurt, ride, shear, milk or leash animals, use boats and minecarts, or touch item frames and armor stands inside a claim, also not with arrows or fishing rods. Villagers can still be traded with, and monsters can always be fought.
+	claimProtectEntities = true
+	#Explosions do not destroy blocks, animals or decorations inside a claim.
+	claimProtectExplosions = true
+	#Players in the same team as the owner may do everything inside the claim.
+	claimAllowTeam = true
+	#How many friends each player may add. Friends may do everything inside all claims of that player.
+	# Default: 16
+	# Range: 1 ~ 64
+	claimMaxFriends = 16
+	#Players cannot hurt each other inside a claim, not even with arrows. The owner can allow fighting in single claims.
+	claimProtectPvp = true
+	#Ravagers, withers, silverfish and zombies cannot break blocks or doors inside a claim, and animals cannot trample farmland.
+	claimProtectMobGriefing = true
+	#Other players cannot get into a claim with ender pearls or chorus fruit.
+	claimProtectTeleports = true
+	#After how many days without logging in a player loses their claims. 0 = claims never expire.
+	# Default: 0
+	# Range: 0 ~ 3650
+	claimExpiryDays = 0
+	#How many chunks of their claims each player can keep loaded at all times. 0 = only players who got extra chunks with /claims limit.
+	# Default: 2
+	# Range: 0 ~ 64
+	claimMaxLoadedChunks = 2
+	#Loaded chunks stay loaded while their owner is offline. When this is off, they only stay loaded while the owner is online.
+	enableOfflineChunkLoading = true
+	#Players can share the territories they marked on their map, so everyone sees their names. Shared territories are not protected.
+	enableAreaSharing = true
+	#Dimensions where players can't claim land, listed by their id, for example minecraft:the_end. Use othermod:* for every dimension of a mod.
+	claimDimensionBlacklist = []
+	#If this list is not empty, players can only claim land in these dimensions. Same format as Blocked Dimensions.
+	claimDimensionWhitelist = []
+	#No Nether portal is created inside a claim where the traveller is not allowed to build. The traveller then stays where they are.
+	claimProtectPortals = true
+	#Players can only build and use blocks inside claims where they are allowed. Blocks in the claim_public tag stay usable everywhere.
+	enableNoWilderness = false
+	#Dimensions where players can only build inside claims, listed by their id. If this list is not empty, it is used instead of Build Only in Claims.
+	noWildernessDimensions = []
+	#How many chunks all members of a scoreboard team can claim together. 0 = no team limit.
+	# Default: 0
+	# Range: 0 ~ 100000
+	claimTeamMaxChunks = 0
+	#Names of machine players from other mods that may work in every claim, for example [Mining Turtle].
+	claimTrustedMachines = []
+	#How many days blocked machine actions stay in the log that /claims machines shows.
+	# Default: 7
+	# Range: 1 ~ 90
+	claimMachineLogDays = 7
+	#After how many days without logging in a player's loaded chunks stop being loaded. Their claims stay. 0 = never.
+	# Default: 0
+	# Range: 0 ~ 3650
+	claimLoadedChunkExpiryDays = 0

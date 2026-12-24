@@ -66,6 +66,10 @@
 			currant = true
 			grimwood = true
 
+		[types.leaves_type.subterrous]
+			yellow_azalea = true
+			white_azalea = true
+
 		[types.wood_type.quark]
 			azalea = true
 			ancient = true
@@ -116,6 +120,10 @@
 		[types.wood_type.culturaldelights]
 			beanstalk = true
 
+		[types.wood_type.subterrous]
+			rootwood = true
+			virid = true
+
 		[types.cake.veggiesdelight]
 			carrot_cake = true
 
@@ -141,6 +149,9 @@
 
 		[types.lantern.windswept]
 			ice_lantern = true
+
+		[types.lantern.subterrous]
+			redstone_lantern = true
 
 		[entries.leaves_type.quark]
 			hedge = false

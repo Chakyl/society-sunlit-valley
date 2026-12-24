@@ -1,5 +1,5 @@
 {
-	"color": "#999999",
+	"color": "#fccfce",
 	"fish": "starcatcher:pink_koi",
 	"max_population": 10,
 	"max_roe": 1,
@@ -17,7 +17,7 @@
 					"count": 16
 				},
 				{
-					"id": "nomansland:pink_lupine",
+					"id": "society:fluorapatite",
 					"count": 1
 				}
 			]
@@ -34,7 +34,7 @@
 					"count": 1
 				},
 				{
-					"id": "society:fluorapatite",
+					"id": "nomansland:pink_lupine",
 					"count": 1
 				}
 			]
@@ -64,7 +64,7 @@
 				"id": "minecraft:pink_dye",
 				"count": 64
 			},
-			"chance": 0.64
+			"chance": 0.44
 		},
 		{
 			"min_population": 3,
@@ -89,14 +89,6 @@
 				"count": 5
 			},
 			"chance": 0.32
-		},
-		{
-			"min_population": 8,
-			"drop": {
-				"id": "society:spinel",
-				"count": 1
-			},
-			"chance": 0.12
 		}
 	]
 }

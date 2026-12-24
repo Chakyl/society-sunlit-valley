@@ -414,7 +414,6 @@ let fishPondDefinitions = new Map([
                 {
                     population: 7,
                     requestedItems: [
-                        { item: "simplehats:clockface", count: 1 },
                         { item: "artisan_machines:broken_clock", count: 1 },
                         { item: "supplementaries:hourglass", count: 64 },
                     ],
@@ -437,49 +436,103 @@ let fishPondDefinitions = new Map([
                     minPopulation: 8,
                     item: "furniture:oak_clock",
                     count: 1,
-                    chance: 0.08,
+                    chance: 0.04,
                 },
                 {
                     minPopulation: 8,
                     item: "furniture:spruce_clock",
                     count: 1,
-                    chance: 0.08,
+                    chance: 0.04,
                 },
                 {
                     minPopulation: 8,
                     item: "furniture:birch_clock",
                     count: 1,
-                    chance: 0.08,
+                    chance: 0.04,
                 },
                 {
                     minPopulation: 8,
                     item: "furniture:jungle_clock",
                     count: 1,
-                    chance: 0.08,
+                    chance: 0.04,
                 },
                 {
                     minPopulation: 8,
                     item: "furniture:acacia_clock",
                     count: 1,
-                    chance: 0.08,
+                    chance: 0.04,
                 },
                 {
                     minPopulation: 8,
                     item: "furniture:dark_oak_clock",
                     count: 1,
-                    chance: 0.08,
+                    chance: 0.04,
                 },
                 {
                     minPopulation: 8,
                     item: "furniture:mangrove_clock",
                     count: 1,
-                    chance: 0.08,
+                    chance: 0.04,
                 },
                 {
                     minPopulation: 8,
                     item: "furniture:cherry_clock",
                     count: 1,
-                    chance: 0.08,
+                    chance: 0.04,
+                },
+            ],
+        },
+    ],
+    [
+        'starcatcher:sludge_catfish',
+        {
+            quests: [
+                {
+                    population: 3,
+                    requestedItems: [
+                        { item: "meadow:pine_log", count: 64 },
+                        { item: "society:salmonberry", count: 16 },
+                        { item: "meadow:alpine_poppy", count: 3 },
+                    ],
+                },
+                {
+                    population: 5,
+                    requestedItems: [
+                        { item: 'starcatcher:almighty_worm', count: 16 },
+                        { item: 'starcatcher:seeking_worm', count: 16 },
+                    ],
+                },
+                {
+                    population: 7,
+                    requestedItems: [
+                        { item: 'society:plant_nutrients', count: 64 }
+                    ],
+                },
+            ],
+            additionalRewards: [
+                {
+                    minPopulation: 4,
+                    item: 'starcatcher:worm',
+                    count: 8,
+                    chance: 0.25,
+                },
+                {
+                    minPopulation: 6,
+                    item: 'furniture:trash_bag',
+                    count: 1,
+                    chance: 0.20,
+                },
+                {
+                    minPopulation: 8,
+                    item: 'starcatcher:seeking_worm',
+                    count: 4,
+                    chance: 0.22,
+                },
+                {
+                    minPopulation: 10,
+                    item: 'society:plant_nutrients',
+                    count: 8,
+                    chance: 0.2,
                 },
             ],
         },
@@ -500,7 +553,7 @@ let fishPondDefinitions = new Map([
                     population: 5,
                     requestedItems: [
                         { item: "minecraft:oak_log", count: 64 },
-                        { item: "society:tapper", count: 8 },
+                        { item: "artisanmachines:tapper", count: 8 },
                         { item: "minecraft:dark_oak_log", count: 64 },
                     ],
                 },
@@ -726,12 +779,13 @@ let fishPondDefinitions = new Map([
         },
     ],
     [
-        'starcatcher:sea_bass',
+        // TODO
+        'starcatcher:petal_bass',
         {
             quests: [
                 {
                     population: 3,
-                    requestedItems: [{ item: "minecraft:experience_bottle", count: 16 }],
+                    requestedItems: [{ item: 'minecraft:pink_petals', count: 16 }],
                 },
                 {
                     population: 5,
@@ -744,10 +798,6 @@ let fishPondDefinitions = new Map([
                 {
                     population: 7,
                     requestedItems: [
-                        {
-                            item: "create_enchantment_industry:hyper_experience_bottle",
-                            count: 4,
-                        },
                         { item: 'kaleidoscope_tavern:vodka', count: 1 },
                     ],
                 },
@@ -928,7 +978,7 @@ let fishPondDefinitions = new Map([
                     requestedItems: [
                         { item: "supplementaries:candle_holder_pink", count: 4 },
                         { item: "minecraft:pink_dye", count: 16 },
-                        { item: 'nomansland:pink_lupine', count: 1 },
+                        { item: "society:fluorapatite", count: 1 },
                     ],
                 },
                 {
@@ -936,7 +986,7 @@ let fishPondDefinitions = new Map([
                     requestedItems: [
                         { item: "minecraft:pink_petals", count: 4 },
                         { item: "minecraft:pink_tulip", count: 1 },
-                        { item: "society:fluorapatite", count: 1 },
+                        { item: 'nomansland:pink_lupine', count: 1 },
                     ],
                 },
                 {
@@ -953,7 +1003,7 @@ let fishPondDefinitions = new Map([
                     minPopulation: 2,
                     item: "minecraft:pink_dye",
                     count: 64,
-                    chance: 0.64,
+                    chance: 0.44,
                 },
                 {
                     minPopulation: 3,
@@ -972,13 +1022,7 @@ let fishPondDefinitions = new Map([
                     item: "orchard:passion_fruit",
                     count: 5,
                     chance: 0.32,
-                },
-                {
-                    minPopulation: 8,
-                    item: "society:spinel",
-                    count: 1,
-                    chance: 0.12,
-                },
+                }
             ],
         },
     ],
@@ -2485,7 +2529,7 @@ let fishPondDefinitions = new Map([
                 {
                     minPopulation: 6,
                     item: "create:raw_zinc",
-                    count: 32,
+                    count: 16,
                     chance: 0.22,
                 },
                 {
@@ -2765,7 +2809,7 @@ let fishPondDefinitions = new Map([
                     population: 5,
                     requestedItems: [
                         { item: "minecraft:oak_log", count: 64 },
-                        { item: "society:tapper", count: 8 },
+                        { item: "artisanmachines:tapper", count: 8 },
                         { item: "minecraft:dark_oak_log", count: 64 },
                     ],
                 },
@@ -2993,13 +3037,12 @@ let fishPondDefinitions = new Map([
                     population: 5,
                     requestedItems: [
                         { item: "etcetera:rubber", count: 16 },
-                        { item: "beautify:crimson_blinds", count: 32 },
-                        { item: "society:bowl_of_soul", count: 8 },
+                        { item: "society:bowl_of_soul", count: 1 },
                     ],
                 },
                 {
                     population: 7,
-                    requestedItems: [{ item: "society:aged_forks_of_blue", count: 4 }],
+                    requestedItems: [{ item: 'starcatcher:oculi', count: 7 }],
                 },
             ],
             additionalRewards: [
@@ -3007,20 +3050,14 @@ let fishPondDefinitions = new Map([
                     minPopulation: 4,
                     item: "minecraft:sand",
                     count: 64,
-                    chance: 0.34,
+                    chance: 0.54,
                 },
                 {
                     minPopulation: 6,
                     item: "minecraft:sandstone",
                     count: 32,
                     chance: 0.31,
-                },
-                {
-                    minPopulation: 8,
-                    item: "society:architects_digest",
-                    count: 1,
-                    chance: 0.15,
-                },
+                }
             ],
         },
     ],
@@ -3450,19 +3487,19 @@ let fishPondDefinitions = new Map([
 
 const fishRoeMapping = [
     { item: "crittersandcompanions:koi_fish", hex: "#ef7639" },
-
     { item: "culturaldelights:squid", hex: "#6f8697" },
     { item: "culturaldelights:glow_squid", hex: "#a3fcca" },
-
     { item: "starcatcher:blue_herring", hex: "#9fd9ea" },
     { item: "starcatcher:bluegigi", hex: "#d4d166" },
     { item: "starcatcher:garnet_mackerel", hex: "#874343" },
     { item: "starcatcher:ironjaw_herring", hex: "#d8d7d6" },
-    // Bookmark
-    { item: "starcatcher:petal_bass", hex: "#999999" },
-    { item: "starcatcher:pink_koi", hex: "#999999" },
-    { item: "starcatcher:silverveil_perch", hex: "#999999" },
-    { item: "starcatcher:sludge_catfish", hex: "#999999" },
+    { item: "starcatcher:petal_bass", hex: "#d6afc7" },
+    { item: "starcatcher:pink_koi", hex: "#fccfce" },
+    { item: "starcatcher:silverveil_perch", hex: "#d8c7c2" },
+    { item: "starcatcher:sludge_catfish", hex: "#824545" },
+    { item: "unusualfishmod:raw_beaked_herring", hex: "#7ffae5" },
+    { item: "unusualfishmod:raw_blind_sailfin", hex: "#e6bfa8" },
+    // TODO
     { item: "starcatcher:bigeye_tuna", hex: "#999999" },
     { item: "starcatcher:deepjaw_herring", hex: "#999999" },
     { item: "starcatcher:dripfin", hex: "#999999" },
@@ -3501,7 +3538,6 @@ const fishRoeMapping = [
     { item: "starcatcher:crystalback_sturgeon", hex: "#999999" },
     { item: "starcatcher:azure_crystalback_minnow", hex: "#999999" },
     { item: "starcatcher:joel", hex: "#999999" },
-    { item: "starcatcher:sea_bass", hex: "#999999" },
     { item: "starcatcher:amethystback", hex: "#999999" },
     { item: "starcatcher:stonefish", hex: "#999999" },
     { item: "starcatcher:fossilized_angelfish", hex: "#999999" },
@@ -3579,14 +3615,12 @@ const fishRoeMapping = [
     { item: "unusualfishmod:raw_sneep_snorp", hex: "#19228e" },
     { item: "unusualfishmod:raw_picklefish", hex: "#6f7a41" },
     { item: "unusualfishmod:raw_forkfish", hex: "#9f9734" },
-    { item: "unusualfishmod:raw_beaked_herring", hex: "#718c8a" },
     { item: "unusualfishmod:raw_sailor_barb", hex: "#bac990" },
     { item: "unusualfishmod:raw_demon_herring", hex: "#ec782f" },
     { item: "unusualfishmod:raw_triple_twirl_pleco", hex: "#415668" },
     { item: "unusualfishmod:raw_copperflame_anthias", hex: "#45c380" },
     { item: "unusualfishmod:raw_drooping_gourami", hex: "#a61377" },
     { item: "unusualfishmod:raw_duality_damselfish", hex: "#afb3b6" },
-    { item: "unusualfishmod:raw_blind_sailfin", hex: "#bea39a" },
     { item: "unusualfishmod:raw_circus_fish", hex: "#9b3c2b" },
     { item: "unusualfishmod:raw_frosty_fin", hex: "#91b2c8" },
     { item: "unusualfishmod:raw_aero_mono", hex: "#617c92" },

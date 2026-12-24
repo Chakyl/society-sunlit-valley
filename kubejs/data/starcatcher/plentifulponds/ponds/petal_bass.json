@@ -1,0 +1,62 @@
+{
+	"color": "#d6afc7",
+	"fish": "starcatcher:petal_bass",
+	"max_population": 10,
+	"max_roe": 1,
+	"reproduction_rate": 4,
+	"quests": [
+		{
+			"population": 3,
+			"requested_items": [
+				{
+					"id": "minecraft:pink_petals",
+					"count": 16
+				}
+			]
+		},
+		{
+			"population": 5,
+			"requested_items": [
+				{
+					"id": "minecraft:zombie_head",
+					"count": 1
+				},
+				{
+					"id": "minecraft:bone",
+					"count": 16
+				},
+				{
+					"id": "kaleidoscope_tavern:vodka",
+					"count": 1
+				}
+			]
+		},
+		{
+			"population": 7,
+			"requested_items": [
+				{
+					"id": "kaleidoscope_tavern:vodka",
+					"count": 1
+				}
+			]
+		}
+	],
+	"drops": [
+		{
+			"min_population": 4,
+			"drop": {
+				"id": "create:experience_nugget",
+				"count": 64
+			},
+			"chance": 0.64
+		},
+		{
+			"min_population": 6,
+			"drop": {
+				"id": "create:experience_block",
+				"count": 8
+			},
+			"chance": 0.32
+		}
+	]
+}

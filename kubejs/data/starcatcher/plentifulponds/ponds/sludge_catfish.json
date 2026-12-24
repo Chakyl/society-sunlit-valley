@@ -1,0 +1,82 @@
+{
+	"color": "#824545",
+	"fish": "starcatcher:sludge_catfish",
+	"max_population": 10,
+	"max_roe": 1,
+	"reproduction_rate": 4,
+	"quests": [
+		{
+			"population": 3,
+			"requested_items": [
+				{
+					"id": "meadow:pine_log",
+					"count": 64
+				},
+				{
+					"id": "society:salmonberry",
+					"count": 16
+				},
+				{
+					"id": "meadow:alpine_poppy",
+					"count": 3
+				}
+			]
+		},
+		{
+			"population": 5,
+			"requested_items": [
+				{
+					"id": "starcatcher:almighty_worm",
+					"count": 16
+				},
+				{
+					"id": "starcatcher:seeking_worm",
+					"count": 16
+				}
+			]
+		},
+		{
+			"population": 7,
+			"requested_items": [
+				{
+					"id": "society:plant_nutrients",
+					"count": 64
+				}
+			]
+		}
+	],
+	"drops": [
+		{
+			"min_population": 4,
+			"drop": {
+				"id": "starcatcher:worm",
+				"count": 8
+			},
+			"chance": 0.25
+		},
+		{
+			"min_population": 6,
+			"drop": {
+				"id": "furniture:trash_bag",
+				"count": 1
+			},
+			"chance": 0.2
+		},
+		{
+			"min_population": 8,
+			"drop": {
+				"id": "starcatcher:seeking_worm",
+				"count": 4
+			},
+			"chance": 0.22
+		},
+		{
+			"min_population": 10,
+			"drop": {
+				"id": "society:plant_nutrients",
+				"count": 8
+			},
+			"chance": 0.2
+		}
+	]
+}
