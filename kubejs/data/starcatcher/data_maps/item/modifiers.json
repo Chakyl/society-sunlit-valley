@@ -113,6 +113,9 @@
     "starcatcher:slimed_rod": [
       {
         "type": "starcatcher:bounce_back"
+      },
+      {
+        "type": "starcatcher:rebound"
       }
     ],
     "starcatcher:magmaforged_rod": [
@@ -141,6 +144,12 @@
     "starcatcher:amethyst_hook": [
       {
         "type": "starcatcher:survives_lava"
+      }
+    ],
+    "starcatcher:blue_herring": [
+      {
+        "type": "starcatcher:mora_jai_treasure",
+        "chance": 1.0
       }
     ],
     "starcatcher:cherry_bait": [
@@ -204,7 +213,9 @@
         "increase": 15
       },
       {
-        "type": "starcatcher:deep_dark"
+        "type": "starcatcher:deep_dark",
+        "other_darkness": 10,
+        "sculk_darkness": 10
       }
     ],
     "starcatcher:exposed_copper_hook": [
@@ -221,6 +232,10 @@
       },
       {
         "type": "starcatcher:cancel_golden"
+      },
+      {
+        "type": "starcatcher:hide_catch",
+        "weight": 1.0
       },
       {
         "type": "starcatcher:adjust_penalty_rate",
@@ -241,108 +256,63 @@
     ],
     "starcatcher:fisherman_hat_blue": [
       {
-        "type": "starcatcher:ignore_weather_restrictions",
-        "weight": 0.5
-      },
-      {
-        "type": "starcatcher:flip_every_hit"
-      },
-      {
-        "type": "starcatcher:adjust_handle_speed",
-        "multiplier": 0.75
+        "type": "starcatcher:storm_chaser",
+        "rain_lure_multiplier": 0.6,
+        "thunder_treasure_chance": 1.0
       }
     ],
     "starcatcher:fisherman_hat_brown": [
       {
         "type": "starcatcher:boost_throw_speed",
         "multiplier": 2.5
+      },
+      {
+        "type": "starcatcher:treasure_on_distance",
+        "chance_per_block": 0.005,
+        "max_chance": 0.4
       }
     ],
     "starcatcher:fisherman_hat_cyan": [
       {
-        "type": "starcatcher:adjust_decay_rate",
-        "multiplier": 0.7
-      },
-      {
-        "type": "starcatcher:adjust_penalty_rate",
-        "multiplier": 0.7
+        "type": "starcatcher:fishing_frenzy",
+        "bite_ticks": 20,
+        "golden_chance_per_catch": 0.002,
+        "speed_per_catch": 0.1
       }
     ],
     "starcatcher:fisherman_hat_gray": [
       {
-        "type": "starcatcher:extra_base_catch",
-        "count": 3,
-        "only_for_perfect_catch": true
-      },
-      {
-        "type": "starcatcher:cancel_golden"
-      },
-      {
-        "type": "starcatcher:adjust_penalty_rate",
-        "multiplier": 5.0
+        "type": "starcatcher:extra_catch_on_perfect_streak",
+        "max_extra": 10
       }
     ],
     "starcatcher:fisherman_hat_green": [
       {
-        "type": "starcatcher:restricted_rarities",
-        "rarities": [
-          "epic",
-          "legendary"
-        ]
-      },
-      {
-        "type": "starcatcher:adjust_hp",
-        "multiplier": 0.5
-      },
-      {
-        "type": "starcatcher:adjust_decay_rate",
-        "multiplier": 1.5
+        "type": "starcatcher:familiar_fish",
+        "decrease_per_catch": 0.01,
+        "max_decrease": 0.25
       }
     ],
     "starcatcher:fisherman_hat_light_blue": [
       {
-        "type": "starcatcher:adjust_lure_time",
-        "chance_every_tick_multiplier": 1.4,
-        "max_ticks_multiplier": 1.4,
-        "min_ticks_multiplier": 1.4
+        "type": "starcatcher:freeze_fish_on_miss",
+        "length": 100
       },
       {
-        "type": "starcatcher:add_basic_sweetspot",
-        "sweetspot_to_add": {
-          "color_as_int": -2114175,
-          "hitbox_size_in_pixels": 22,
-          "is_flip": false,
-          "moving_rate": 0.0,
-          "reward": 10,
-          "sweetspot_type": "starcatcher:dripstone",
-          "texture_path": "starcatcher:textures/gui/minigame/spots/dripstone.png",
-          "vanishing_rate": 0.0
-        },
-        "translation_override": "tooltip.modifier.starcatcher.dripstone_bobber"
-      },
-      {
-        "type": "starcatcher:freeze_on_miss",
-        "length": 40,
-        "rampTime": 10
+        "type": "starcatcher:adjust_penalty_rate",
+        "multiplier": 0.75
       }
     ],
     "starcatcher:fisherman_hat_light_gray": [
       {
-        "type": "starcatcher:extra_base_catch",
-        "count": 1,
-        "only_for_perfect_catch": false
-      },
-      {
-        "type": "starcatcher:cancel_golden"
-      },
-      {
-        "type": "starcatcher:hide_catch",
-        "weight": 1.0
+        "type": "starcatcher:one_that_got_away",
+        "extra_progress": 0.25
       }
     ],
     "starcatcher:fisherman_hat_lime": [
       {
         "type": "starcatcher:force_select_fish_from_entry",
+        "chance": 0.3,
         "entry": "minecraft:creeper",
         "translation_override": "tooltip.modifier.starcatcher.add_creeper"
       },
@@ -355,30 +325,22 @@
     ],
     "starcatcher:fisherman_hat_magenta": [
       {
-        "type": "starcatcher:adjust_handle_speed",
-        "multiplier": 1.25
+        "type": "starcatcher:combo",
+        "max_hits": 10,
+        "reward_per_hit": 0.1,
+        "speed_per_hit": 0.05
       }
     ],
     "starcatcher:fisherman_hat_orange": [
       {
-        "type": "starcatcher:add_basic_sweetspot",
-        "sweetspot_to_add": {
-          "color_as_int": -133793,
-          "hitbox_size_in_pixels": 20,
-          "is_flip": false,
-          "moving_rate": 0.0,
-          "reward": 0,
-          "sweetspot_type": "starcatcher:glowing",
-          "texture_path": "starcatcher:textures/gui/minigame/spots/glowing.png",
-          "vanishing_rate": 0.0
-        },
-        "translation_override": "tooltip.modifier.starcatcher.glowing_bobber"
+        "type": "starcatcher:last_stand",
+        "multiplier": 2.0,
+        "threshold": 0.2
       }
     ],
     "starcatcher:fisherman_hat_pink": [
       {
-        "type": "starcatcher:adjust_penalty_rate",
-        "multiplier": 0.4
+        "type": "starcatcher:forgive_first_miss"
       }
     ],
     "starcatcher:fisherman_hat_purple": [
@@ -389,17 +351,18 @@
     ],
     "starcatcher:fisherman_hat_red": [
       {
-        "type": "starcatcher:ignore_daytime_restrictions",
-        "weight": 0.5
-      },
-      {
-        "type": "starcatcher:flip_every_hit"
+        "type": "starcatcher:hot_spot",
+        "multiplier": 2.0
       }
     ],
     "starcatcher:fisherman_hat_white": [
       {
-        "type": "starcatcher:roll_percentile",
-        "rolls": 2
+        "type": "starcatcher:bigger_fish_on_hits",
+        "hits_per_roll": 3,
+        "max_rolls": 5
+      },
+      {
+        "type": "starcatcher:extra_exp_based_on_performance"
       }
     ],
     "starcatcher:fisherman_hat_yellow": [
@@ -537,7 +500,9 @@
         "hits_to_spawn_treasure": 5
       },
       {
-        "type": "starcatcher:deep_dark"
+        "type": "starcatcher:deep_dark",
+        "other_darkness": 10,
+        "sculk_darkness": 10
       },
       {
         "type": "starcatcher:add_basic_sweetspot",
@@ -568,6 +533,10 @@
     ],
     "starcatcher:shiny_hook": [
       {
+        "type": "starcatcher:hide_catch",
+        "weight": 1.0
+      },
+      {
         "type": "starcatcher:spawn_treasure_on_hit_x",
         "hits_to_spawn_treasure": 3
       }
@@ -575,13 +544,15 @@
     "starcatcher:slimey_bobber": [
       {
         "type": "starcatcher:bounce_back"
+      },
+      {
+        "type": "starcatcher:rebound"
       }
     ],
     "starcatcher:split_hook": [
       {
-        "type": "starcatcher:extra_base_catch",
-        "count": 1,
-        "only_for_perfect_catch": true
+        "type": "starcatcher:split_sweetspots",
+        "reward_multiplier": 0.5
       }
     ],
     "starcatcher:steady_bobber": [

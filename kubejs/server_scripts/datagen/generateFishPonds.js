@@ -3661,3 +3661,110 @@ Array.from(fishPondDefinitions.keys()).forEach((fishID) => {
     let splitId = fishID.split(":")
     JsonIO.write(`kubejs/data/${splitId[0]}/plentifulponds/ponds/${splitId[1]}.json`, pondJson);
 });
+
+
+// Graveyard
+//     [
+//         'starcatcher:petal_bass',
+//         {
+//             quests: [
+//                 {
+//                     population: 3,
+//                     requestedItems: [{ item: "minecraft:experience_bottle", count: 16 }],
+//                 },
+//                 {
+//                     population: 5,
+//                     requestedItems: [
+//                         { item: "minecraft:zombie_head", count: 1 },
+//                         { item: "minecraft:bone", count: 16 },
+//                         { item: 'kaleidoscope_tavern:vodka', count: 1 },
+//                     ],
+//                 },
+//                 {
+//                     population: 7,
+//                     requestedItems: [
+//                         {
+//                             item: "create_enchantment_industry:hyper_experience_bottle",
+//                             count: 4,
+//                         },
+//                         { item: 'kaleidoscope_tavern:vodka', count: 1 },
+//                     ],
+//                 },
+//             ],
+//             additionalRewards: [
+//                 {
+//                     minPopulation: 4,
+//                     item: "create:experience_nugget",
+//                     count: 64,
+//                     chance: 0.64,
+//                 },
+//                 {
+//                     minPopulation: 6,
+//                     item: "create:experience_block",
+//                     count: 8,
+//                     chance: 0.32,
+//                 },
+//             ],
+//         },
+//     ],
+
+
+
+
+   
+//                 {
+//                     minPopulation: 8,
+//                     item: "society:spinel",
+//                     count: 1,
+//                     chance: 0.12,
+//                 },
+
+
+                
+//   [
+//     "aquaculture:catfish",
+//     {
+//       quests: [
+//         {
+//           population: 3,
+//           requestedItems: [
+//             { item: "society:aquamarine", count: 1 },
+//             { item: "minecraft:cornflower", count: 16 },
+//             { item: "vintagedelight:salt_lamp_light_blue", count: 1 },
+//           ],
+//         },
+//         {
+//           population: 5,
+//           requestedItems: [{ item: "farm_and_charm:cat_food", count: 24 }],
+//         },
+//         {
+//           population: 7,
+//           requestedItems: [
+//             { item: "minecraft:lapis_lazuli", count: 48 },
+//             { item: "minecraft:heart_of_the_sea", count: 1 },
+//             { item: "minecraft:enchanting_table", count: 1 },
+//           ],
+//         },
+//       ],
+//       additionalRewards: [
+//         {
+//           minPopulation: 4,
+//           item: "society:aquamarine",
+//           count: 4,
+//           chance: 0.44,
+//         },
+//         {
+//           minPopulation: 6,
+//           item: "society:kyanite",
+//           count: 1,
+//           chance: 0.22,
+//         },
+//         {
+//           minPopulation: 8,
+//           item: "minecraft:lapis_lazuli",
+//           count: 32,
+//           chance: 0.32,
+//         },
+//       ],
+//     },
+//   ],

@@ -1,8 +1,8 @@
 {
-  "base_chance": 5,
+  "base_chance": 0,
   "catch_info": {
     "fish_bucket": {
-      "identifier": "starcatcher:starcaught_bucket"
+      "identifier": "starcatcher:starcaught_lava_bucket"
     },
     "item": {
       "identifier": "starcatcher:brassgill"
@@ -12,11 +12,7 @@
     "decay": 1.0,
     "hp": 100,
     "missPenalty": 20,
-    "modifiers": [
-      {
-        "type": "starcatcher:teleport"
-      }
-    ],
+    "modifiers": [],
     "speed": 11,
     "sweetspots": [
       {
@@ -41,34 +37,33 @@
       }
     ]
   },
-  "has_guide_entry": false,
+  "has_guide_entry": true,
   "rarity": "uncommon",
   "restrictions": [
     {
       "type": "starcatcher:dimension",
-      "dimension_entry": "the_end",
-      "translation_override": "dimension.minecraft.the_end"
+      "dimension_entry": "society:sunlit_lands",
+      "translation_override": "dimension.society.sunlit_lands"
     },
     {
-      "type": "starcatcher:elevation_restriction",
-      "max_y": 2147483647,
-      "min_y": 50,
-      "translation_override": "gui.guide.elevation.surface"
+      "type": "starcatcher:bait",
+      "baits": {
+        "starcatcher:gunpowder_bait": 5
+      }
     },
     {
       "type": "starcatcher:fluid",
       "fluids": [
-        "minecraft:water"
+        "society:ichor"
       ],
-      "translation_override": "fluid.starcatcher.water"
+      "translation_override": "fluid.starcatcher.ichor"
     }
   ],
   "size_and_weight": {
     "average_size_cm": 7.0,
     "average_weight_grams": 17400.0,
     "deviation_size_cm": 1.0,
-    "deviation_weight_grams": 800.0,
-    "golden_chance": 0.02
+    "deviation_weight_grams": 800.0
   },
   "skips_minigame": false,
   "textures": {

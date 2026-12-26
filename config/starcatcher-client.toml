@@ -1,76 +1,144 @@
-#Shifts when minigame hits are registered, to make up for input or display delay
-# Default: 0.0
-# Range: -20.0 ~ 20.0
-hit_delay = 0.0
-#If enabled the new fish notifications will be removed when hovering on the index, instead of only when visiting the specific fish entry
-remove_notif_on_hover = true
-#Units used to show fish size and weight
-#Allowed Values: METRIC, IMPERIAL, CHEESEBURGER, DEVELOPER, BANANA, DUCK, SPACE_WHALE, SCIENTIFIC
-units = "METRIC"
-#Order of the fish entries in the guide
-#Allowed Values: ALPHABETICAL_UP, ALPHABETICAL_DOWN, MOD_UP, MOD_DOWN, RARITY_UP, RARITY_DOWN, CAUGHT_UP, CAUGHT_DOWN, CAUGHT_GOLDEN_UP, CAUGHT_GOLDEN_DOWN
-sort = "CAUGHT_UP"
-#Should missing a sweet-spot play the miss sound
-enable_miss_sound = true
-#Shows a bunch of extra text info during the minigame for debugging
-debug = false
-#How many MS to wait before refreshing starcatcher's ui overlays (not in minigame)
-# Default: 1000
-# Range: > 100
-overlay_update_frequency = 1000
-#Should sweet-spots play the hit sounds
-enable_hit_sounds = true
-#Controls whether villager sounds for winning and losing the minigame should play. Does not affect tackle skins with custom sounds.
-enable_villager_sound = true
-#Shows the caught fish, its size, weight and percentile above the hotbar after catching a fish
-show_caught_fish_overlay = true
-
+#Position and scale of the ui overlays
 [ui_settings]
-	#Horizontal offset of the fishing minigame
+
+	[ui_settings.minigame]
+		#Horizontal offset of the fishing minigame
+		# Default: 0
+		# Range: -10000 ~ 10000
+		minigame_x_offset = 0
+		#Vertical offset of the fishing minigame
+		# Default: 0
+		# Range: -10000 ~ 10000
+		minigame_y_offset = 0
+		#Scale of the fishing minigame
+		# Default: 1.5
+		# Range: 0.1 ~ 6.0
+		minigame_scale = 1.5
+
+	[ui_settings.tournament]
+		#Horizontal offset of the tournament overlay
+		# Default: 0
+		# Range: -10000 ~ 10000
+		tournament_x_offset = 0
+		#Vertical offset of the tournament overlay
+		# Default: 0
+		# Range: -10000 ~ 10000
+		tournament_y_offset = 0
+		#Scale of the tournament overlay
+		# Default: 1.0
+		# Range: -10000.0 ~ 10000.0
+		tournament_scale = 1.0
+
+	[ui_settings.radar]
+		#Horizontal offset of the fish radar overlay
+		# Default: 0
+		# Range: -10000 ~ 10000
+		radar_x_offset = 0
+		#Vertical offset of the fish radar overlay
+		# Default: 80
+		# Range: -10000 ~ 10000
+		radar_y_offset = 80
+		#Scale of the fish radar overlay
+		# Default: 1.0
+		# Range: -10000.0 ~ 10000.0
+		radar_scale = 1.0
+
+	[ui_settings.tracker]
+		#Horizontal offset of the fish tracker overlay
+		# Default: 0
+		# Range: -10000 ~ 10000
+		tracker_x_offset = 0
+		#Vertical offset of the fish tracker overlay
+		# Default: -50
+		# Range: -10000 ~ 10000
+		tracker_y_offset = -50
+		#Scale of the fish tracker overlay
+		# Default: 1.0
+		# Range: -10000.0 ~ 10000.0
+		tracker_scale = 1.0
+
+	[ui_settings.notification]
+		#Horizontal offset of the caught fish notification
+		# Default: 0
+		# Range: -10000 ~ 10000
+		notification_x_offset = 0
+		#Vertical offset of the caught fish notification
+		# Default: 0
+		# Range: -10000 ~ 10000
+		notification_y_offset = 0
+		#Scale of the caught fish notification
+		# Default: 1.0
+		# Range: 0.1 ~ 6.0
+		notification_scale = 1.0
+
+	[ui_settings.announcement]
+		#Horizontal offset of the tournament announcement
+		# Default: 0
+		# Range: -10000 ~ 10000
+		announcement_x_offset = 0
+		#Vertical offset of the tournament announcement
+		# Default: 0
+		# Range: -10000 ~ 10000
+		announcement_y_offset = 0
+		#Scale of the tournament announcement
+		# Default: 1.0
+		# Range: 0.1 ~ 6.0
+		announcement_scale = 1.0
+
+#Minigame timing and debug info
+[minigame]
+	#Shifts when minigame hits are registered, to make up for input or display delay
 	# Default: 0.0
-	# Range: -10000.0 ~ 10000.0
-	minigame_x_offset = 0.0
-	#Vertical offset of the fishing minigame
-	# Default: 0.0
-	# Range: -10000.0 ~ 10000.0
-	minigame_y_offset = 0.0
-	#Scale of the fishing minigame
-	# Default: 1.5
-	# Range: 0.1 ~ 6.0
-	minigame_scale = 1.5
-	#Horizontal offset of the tournament overlay
-	# Default: 0.0
-	# Range: -10000.0 ~ 10000.0
-	tournament_x_offset = 0.0
-	#Vertical offset of the tournament overlay
-	# Default: 0.0
-	# Range: -10000.0 ~ 10000.0
-	tournament_y_offset = 0.0
-	#Scale of the tournament overlay
-	# Default: 1.0
-	# Range: -10000.0 ~ 10000.0
-	tournament_scale = 1.0
-	#Horizontal offset of the fish radar overlay
-	# Default: 0.0
-	# Range: -10000.0 ~ 10000.0
-	radar_x_offset = 0.0
-	#Vertical offset of the fish radar overlay
-	# Default: 80.0
-	# Range: -10000.0 ~ 10000.0
-	radar_y_offset = 80.0
-	#Scale of the fish radar overlay
-	# Default: 1.0
-	# Range: -10000.0 ~ 10000.0
-	radar_scale = 1.0
-	#Horizontal offset of the fish tracker overlay
-	# Default: 0.0
-	# Range: -10000.0 ~ 10000.0
-	tracker_x_offset = 0.0
-	#Vertical offset of the fish tracker overlay
-	# Default: -50.0
-	# Range: -10000.0 ~ 10000.0
-	tracker_y_offset = -50.0
-	#Scale of the fish tracker overlay
-	# Default: 1.0
-	# Range: -10000.0 ~ 10000.0
-	tracker_scale = 1.0
+	# Range: -20.0 ~ 20.0
+	hit_delay = 0.0
+	#Shows a bunch of extra text info during the minigame for debugging
+	debug = false
+
+#Minigame sounds
+[sounds]
+	#Controls whether villager sounds for winning and losing the minigame should play. Does not affect tackle skins with custom sounds.
+	enable_villager_sound = true
+	#Should sweet-spots play the hit sounds
+	enable_hit_sounds = true
+	#Should missing a sweet-spot play the miss sound
+	enable_miss_sound = true
+
+#Overlays shown outside the minigame
+[overlays]
+	#How many MS to wait before refreshing starcatcher's ui overlays (not in minigame)
+	# Default: 1000
+	# Range: > 100
+	overlay_update_frequency = 1000
+	#Shows the caught fish, its size, weight and percentile above the hotbar after catching a fish
+	show_caught_fish_overlay = true
+	#Constellations only show while holding a spyglass, turn off to always show them at night
+	constellations_require_spyglass = true
+	#How many ticks between checks for terrain in front of each constellation star, lower hides them faster but costs more performance
+	# Default: 10
+	# Range: 1 ~ 100
+	star_terrain_check_delay = 10
+
+#Third person poses for holding fish and rods
+[holding_poses]
+	#Players hold fish above their head, showing the fish model
+	enable_fish_holding = true
+	#Players hold a cast rod with both hands when the other hand is empty
+	enable_rod_holding = true
+
+#Fishing guide settings
+[guide]
+	#Color of the silhouette of fish that haven't been caught yet
+	guide_silhouette = "#81303030"
+	#Shows fish in the guide index and entries as golden once a golden one has been caught
+	show_golden_in_guide = true
+	#Unit used to show fish size
+	#Allowed Values: METRIC, IMPERIAL, BANANA, DEVELOPER, FISHERMAN, WORM, BAGUETTE, BATTERY, SCIENTIFIC
+	size_unit = "IMPERIAL"
+	#Unit used to show fish weight
+	#Allowed Values: METRIC, IMPERIAL, CHEESEBURGER, DUCK, EINSTEIN, HAMSTER, CHICKEN_NUGGET, FLOPPY_DISK, SPACE_WHALE
+	weight_unit = "METRIC"
+	#Order of the fish entries in the guide
+	#Allowed Values: ALPHABETICAL_UP, ALPHABETICAL_DOWN, MOD_UP, MOD_DOWN, RARITY_UP, RARITY_DOWN, CAUGHT_UP, CAUGHT_DOWN, CAUGHT_GOLDEN_UP, CAUGHT_GOLDEN_DOWN, TIMES_CAUGHT_UP, TIMES_CAUGHT_DOWN, NEWEST_UP, NEWEST_DOWN, BIGGEST_UP, BIGGEST_DOWN
+	sort = "CAUGHT_UP"
+	#If enabled the new fish notifications will be removed when hovering on the index, instead of only when visiting the specific fish entry
+	remove_notif_on_hover = true

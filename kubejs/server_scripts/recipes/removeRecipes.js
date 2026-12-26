@@ -77,6 +77,7 @@ ServerEvents.recipes((event) => {
     '/^sophisticatedstorage:.*downgrade.*/',
     '#c:seeds',
     'kaleidoscope_tavern:barrel',
+    "starcatcher:aquarium",
     "starcatcher:amethyst_hook",
     "starcatcher:shiny_hook",
     "starcatcher:gold_hook",

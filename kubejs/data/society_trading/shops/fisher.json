@@ -35,9 +35,6 @@
     {
       "offer": {
         "id": "starcatcher:humble_rod",
-        "components": {
-          "starcatcher:tackle_skin": "starcatcher:valley"
-        },
         "count": 1
       },
       "request": {
@@ -50,9 +47,6 @@
     {
       "offer": {
         "id": "starcatcher:bamboo_rod",
-        "components": {
-          "starcatcher:tackle_skin": "starcatcher:valley"
-        },
         "count": 1
       },
       "request": {
@@ -69,9 +63,6 @@
     {
       "offer": {
         "id": "starcatcher:starcatcher_rod",
-        "components": {
-          "starcatcher:tackle_skin": "starcatcher:valley"
-        },
         "count": 1
       },
       "request": {
@@ -88,9 +79,6 @@
     {
       "offer": {
         "id": "starcatcher:obsidian_rod",
-        "components": {
-          "starcatcher:tackle_skin": "starcatcher:valley"
-        },
         "count": 1
       },
       "request": {
@@ -533,6 +521,18 @@
       },
       "numismatics_cost": 2048,
       "trade_id": "fisher_fish_radar"
+    },
+    {
+      "offer": {
+        "id": "starcatcher:aquarium",
+        "count": 1
+      },
+      "request": {
+        "id": "numismatics:crown",
+        "count": 2
+      },
+      "numismatics_cost": 1024,
+      "trade_id": "fisher_aquarium"
     },
     {
       "offer": {

@@ -1,83 +1,115 @@
-#Award guide when joining the world/server once per player
-give_guide = false
-#Enables/disables the ability to bonemeal block for worms.
-enable_worms = false
-#Enables/disables the fishing minigame
-enable_minigame = true
-#Enables/disables fishes caught being unlocked for all online team members.
-#Offline players won't be awarded the entry.
-enable_ftb_team_sharing = false
-#Adjusts the vanishing rate, useful if you want to adjust the fishes' difficulty globally.
-# Default: 1.0
-# Range: 0.0 ~ 10.0
-vanishing_rate_multiplier = 1.0
-#Adjusts the moving sweet-spots speed, useful if you want to adjust the fishes' difficulty globally.
-# Default: 1.0
-# Range: 0.0 ~ 10.0
-moving_speed_multiplier = 1.0
-#Adjusts the penalty for missing rate, useful if you want to adjust the fishes' difficulty globally.
-# Default: 1.0
-# Range: 0.0 ~ 10.0
-penalty_multiplier = 1.0
-#Adjusts the fish decay rate, useful if you want to adjust the fishes' difficulty globally.
-# Default: 1.0
-# Range: 0.0 ~ 10.0
-decay_multiplier = 1.0
-#Adjusts the fish's HP, useful if you want to adjust the fishes' difficulty globally.
-# Default: 1.0
-# Range: 0.0 ~ 10.0
-hp_multiplier = 1.0
-#Hides entries in the guide book until one has been caught.
-hide_entries_until_found = true
-#If enabled the size, weight, percentile, rarity & golden values will be saved to the item for displaying
-save_data_to_items = true
-#How many ticks should the bobber bobble for before being allowed to catch a fish (excluding modifiers)
-# Default: 100
-# Range: 0 ~ 999999
-base_min_ticks = 100
-#How many ticks at the maximum should the bobber bob for (excluding modifiers)
-# Default: 300
-# Range: 0 ~ 999999
-base_max_ticks = 300
-#The rod weight to fish every tick (out of 1)
-# Default: 0.005
-# Range: 0.0 ~ 1.0
-base_chance = 0.005
-#Restricts items placeable inside the tackle box to #starcatcher:placeable_in_tacle_box
-restrict_tackle_box_to_tag = true
-#Controls the maximum scale of the fish model based on the size and weight percentile
-# Default: 1.5
-# Range: 0.0 ~ 100.0
-fish_percentile_size_max_scale = 1.5
-#Controls the minimum scale of the fish model based on the size and weight percentile
-# Default: 0.5
-# Range: 0.0 ~ 100.0
-fish_percentile_size_min_scale = 0.5
-#Sets the maximum number of fishes the tackle box can store in its 'infinite slot'
-# Default: 99999
-# Range: 0 ~ 99999
-max_tackle_box_fish_storage = 900
-#Award rod & guide the first time a player fishes with a vanilla fishing rod
-give_rod = true
-#Adjusts the handle speed, useful if you want to adjust the fishes' difficulty globally.
-# Default: 1.0
-# Range: 0.0 ~ 10.0
-handle_speed_multiplier = 1.0
-#Hides the treasure item during minigame
-hide_treasures = true
-#Hides the catch during minigame
-hide_catches = false
-#Enable Starcatcher's fishing rod durability
-enable_rod_durability = false
-#Allows players to use a keybind to open the guide without having the item
-allow_guide_keybind = true
-#Whether players should see and access the guide help pages
-enable_guide_help_pages = true
-#If enabled each golden fish can only be caught once per player. If disabled golden fish can be caught again.
-single_golden_catch = true
-#Base cooldown in ticks between fish movements in the aquarium, a random 0-99 ticks is added on top
-# Default: 20
-# Range: 0 ~ 12000
-aquarium_fish_movement_cooldown = 20
-#Disables the vanilla rod, it can still be used for crafting
-disable_vanilla_rod = true
+#Guide and rod awarding, and the vanilla rod
+[first_join]
+	#Award guide when joining the world/server once per player
+	give_guide = true
+	#Award rod & guide the first time a player fishes with a vanilla fishing rod
+	give_rod = true
+	#Disables the vanilla rod, it can still be used for crafting
+	disable_vanilla_rod = true
+
+#Minigame toggles
+[minigame]
+	#Enables/disables the fishing minigame
+	enable_minigame = true
+	#Hides the treasure item during minigame
+	hide_treasures = false
+	#Hides the catch during minigame
+	hide_catches = false
+
+#Global minigame difficulty multipliers
+[difficulty]
+	#Adjusts the vanishing rate, useful if you want to adjust the fishes' difficulty globally.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	vanishing_rate_multiplier = 1.0
+	#Adjusts the moving sweet-spots speed, useful if you want to adjust the fishes' difficulty globally.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	moving_speed_multiplier = 1.0
+	#Adjusts the penalty for missing rate, useful if you want to adjust the fishes' difficulty globally.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	penalty_multiplier = 1.0
+	#Adjusts the fish decay rate, useful if you want to adjust the fishes' difficulty globally.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	decay_multiplier = 1.0
+	#Adjusts the fish's HP, useful if you want to adjust the fishes' difficulty globally.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	hp_multiplier = 1.0
+	#Adjusts the handle speed, useful if you want to adjust the fishes' difficulty globally.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	handle_speed_multiplier = 1.0
+
+#How long the bobber takes to get a bite
+[bobber]
+	#How many ticks should the bobber bobble for before being allowed to catch a fish (excluding modifiers)
+	# Default: 100
+	# Range: 0 ~ 999999
+	base_min_ticks = 100
+	#How many ticks at the maximum should the bobber bob for (excluding modifiers)
+	# Default: 500
+	# Range: 0 ~ 999999
+	base_max_ticks = 500
+	#The % chance to get a bite every second
+	# Default: 9.5
+	# Range: 0.0 ~ 100.0
+	base_chance_per_second = 9.5
+
+#Fishing guide settings
+[guide]
+	#Whether players should see and access the guide help pages
+	enable_guide_help_pages = true
+	#Hides entries in the guide book until one has been caught.
+	hide_entries_until_found = true
+	#Allows players to use a keybind to open the guide without having the item
+	allow_guide_keybind = true
+	#Enables/disables fishes caught being unlocked for all online team members.
+	#Offline players won't be awarded the entry.
+	enable_ftb_team_sharing = false
+
+#Caught fish data and model scale
+[caught_fish]
+	#If enabled the size, weight, percentile, rarity & golden values will be saved to the item for displaying
+	save_data_to_items = true
+	#If enabled each golden fish can only be caught once per player. If disabled golden fish can be caught again.
+	single_golden_catch = false
+	#Controls the maximum scale of the fish model based on the size and weight percentile
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	fish_percentile_size_max_scale = 1.5
+	#Controls the minimum scale of the fish model based on the size and weight percentile
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	fish_percentile_size_min_scale = 0.5
+
+#Rods, worms, tackle box and aquarium
+[items_and_blocks]
+	#Enable Starcatcher's fishing rod durability
+	enable_rod_durability = false
+	#Enables/disables the ability to bonemeal block for worms.
+	enable_worms = false
+	#Restricts items placeable inside the tackle box to #starcatcher:placeable_in_tackle_box
+	restrict_tackle_box_to_tag = true
+	#Sets the maximum number of fishes the tackle box can store in its 'infinite slot'
+	# Default: 1000
+	# Range: 0 ~ 99999
+	max_tackle_box_fish_storage = 1000
+	#Sets the maximum number of fish a fish crate can store, from 1 to 1000
+	max_fish_crate_storage = 1000
+	#Base cooldown in ticks between fish movements in the aquarium, a random 0-99 ticks is added on top
+	# Default: 20
+	# Range: 0 ~ 12000
+	aquarium_fish_movement_cooldown = 20
+
+#Fish entities spawning naturally in water and lava
+[natural_spawning]
+	#Bucketable fish spawn naturally in water and lava where they can be caught
+	enable_natural_spawning = false
+	#Highest rarity that can spawn naturally
+	#Allowed Values: TRASH, COMMON, UNCOMMON, RARE, EPIC, LEGENDARY
+	natural_spawning_max_rarity = "UNCOMMON"
+	#Right clicking targeted bait throws it, with a chance to spawn its fish when it lands on water or lava
+	enable_targeted_bait_throwing = true
