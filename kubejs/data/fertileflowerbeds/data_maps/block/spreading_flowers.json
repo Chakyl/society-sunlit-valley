@@ -1,8 +1,39 @@
 {
   "values": {
     "#minecraft:flowers": 0.5,
+    "windswept:moss_campion": 1,
+    "nomansland:ground_ivy": 1,
+    "nomansland:pickleweed": 0.8,
+    "minecraft:dandelion": 0.75,
+    "minecraft:poppy": 0.75,
+    "minecraft:blue_orchid": 0.75,
+    "minecraft:allium": 0.75,
+    "minecraft:azure_bluet": 0.75,
+    "minecraft:oxeye_daisy": 0.75,
+    "minecraft:cornflower": 0.75,
+    "minecraft:lily_of_the_valley": 0.75,
+    "nomansland:clover_patch": 0.67,
+    "minecraft:closed_eyeblossom": 0.6,
+    "windswept:bluebells": 0.4,
+    "minecraft:cactus_flower": 0.3,
+    "ribbits:swamp_daisy": 0.3,
+    "herbalbrews:hibiscus": 0.22,
     "minecraft:torchflower": 0.2,
     "minecraft:pitcher_plant": 0.2,
-    "minecraft:wither_rose": 0.1
-  }
+    "minecraft:wither_rose": 0.1,
+    "atmospheric:warm_monkey_brush": 0.15,
+    "windswept:lions_tail": 0.12,
+    "atmospheric:hot_monkey_brush": 0.1,
+    "atmospheric:scalding_monkey_brush": 0.05,
+    "veggiesdelight:mature_dandelion": 0.15,
+    "buzzier_bees:buttercup": 0.05,
+    "minecraft:open_eyeblossom": 0.01,
+    "nomansland:starflower": 0.01
+  },
+  "remove": [
+    "minecraft:spore_blossom",
+    "windswept:wild_ginger",
+    "farmersdelight:wild_onions",
+    "atmospheric:water_hyacinth"
+  ]
 }

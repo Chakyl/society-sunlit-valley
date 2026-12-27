@@ -411,6 +411,9 @@ ServerEvents.generateData('after_mods', (e) => {
     global.ARTIFACTS.forEach((mineral) => {
         data.values[mineral.item] = global.getSaleData(mineral.value, [])
     })
+        global.FLOWERS.forEach((flower) => {
+        data.values[flower.item] = global.getSaleData(flower.value, [])
+    })
     let bugObj = {}
     global.BUGS.forEach((bug) => {
         bugObj[bug.item] = bug.value;

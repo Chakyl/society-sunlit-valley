@@ -120,6 +120,10 @@ ServerEvents.tags('item', (e) => {
         e.remove('minecraft:villager_plantable_seeds', seed);
         e.remove('tconstruct:seeds', seed);
     });
+    ['meadow:pine_sapling', 'windswept:flowering_acacia_sapling', 'meadow:alpine_birch_sapling', 'meadow:yellow_pine_sapling', 'minecraft:mangrove_propagule'].forEach((sapling) => {
+        e.remove('minecraft:small_flowers', sapling);
+        e.remove('minecraft:flowers', sapling);
+    });
 })
 
 ServerEvents.tags('block', (e) => {
@@ -127,6 +131,8 @@ ServerEvents.tags('block', (e) => {
     e.add("society:opens_tanuki_catalog", "society:tanuki_catalog");
     e.add("society:opens_fantasy_catalog", "society:fantasy_catalog");
     e.add("society:opens_modern_catalog", "society:modern_catalog");
+    e.add("atmospheric:desert_plant_placeable", 'fertileflowerbeds:wooden_flower_bed');
+    e.add("atmospheric:monkey_brush_placeable", 'fertileflowerbeds:wooden_flower_bed');
     [
         "whimsy_deco:phone",
         "whimsy_deco:red_phone",
@@ -179,7 +185,12 @@ ServerEvents.tags('block', (e) => {
     rawLogs.forEach((log) => {
         e.add("society:raw_logs", log);
     });
-
+    ['meadow:delphinium', 'meadow:saxifrage', 'meadow:enzian', 'meadow:fire_lily', 'meadow:eriophorum', 'meadow:alpine_poppy', 'meadow:enzian'].forEach((flower) => {
+        e.add("minecraft:small_flowers", flower);
+    });
+    ['meadow:tall_eriophorum', 'meadow:small_fir'].forEach((flower) => {
+        e.add("minecraft:tall_flowers", flower);
+    });
     // [
     // ].forEach((gate) => {
     //     e.add("minecraft:fences", gate);

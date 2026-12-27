@@ -5,6 +5,11 @@
         "chance": 0.2,
         "required_flower": "minecraft:lily_of_the_valley",
         "mutation_flower": "minecraft:azure_bluet"
+      },
+      {
+        "chance": 0.4,
+        "required_flower": "buzzier_bees:buttercup",
+        "mutation_flower": "veggiesdelight:mature_dandelion"
       }
     ],
     "minecraft:azure_bluet": [
@@ -19,11 +24,28 @@
         "mutation_flower": "minecraft:sunflower"
       }
     ],
+    "minecraft:lily_of_the_valley": [
+      {
+        "chance": 0.2,
+        "required_flower": "atmospheric:firethorn",
+        "mutation_flower": "meadow:fire_lily"
+      },
+      {
+        "chance": 0.25,
+        "required_flower": "minecraft:cactus_flower",
+        "mutation_flower": "windswept:desert_lily"
+      }
+    ],
     "minecraft:oxeye_daisy": [
       {
         "chance": 0.25,
         "required_flower": "minecraft:dandelion",
         "mutation_flower": "minecraft:sunflower"
+      },
+      {
+        "chance": 0.05,
+        "required_flower": "buzzier_bees:buttercup",
+        "mutation_flower": "nomansland:starflower"
       }
     ],
     "minecraft:allium": [
@@ -31,6 +53,13 @@
         "chance": 0.4,
         "required_flower": "minecraft:rose_bush",
         "mutation_flower": "minecraft:lilac"
+      }
+    ],
+    "minecraft:poppy": [
+      {
+        "chance": 0.75,
+        "required_flower": "minecraft:dandelion",
+        "mutation_flower": "meadow:alpine_poppy"
       }
     ],
     "minecraft:flowering_azalea": [
@@ -70,13 +99,18 @@
     "minecraft:cornflower": [
       {
         "chance": 0.4,
-        "required_flower": "minecraft:lily_of_the_valley",
+        "required_flower": "windswept:larkspur",
         "mutation_flower": "minecraft:blue_orchid"
       },
       {
         "chance": 0.15,
         "required_flower": "minecraft:poppy",
         "mutation_flower": "minecraft:allium"
+      },
+      {
+        "chance": 0.7,
+        "required_flower": "minecraft:lily_of_the_valley",
+        "mutation_flower": "windswept:bluebells"
       }
     ],
     "minecraft:sunflower": [
@@ -86,11 +120,339 @@
         "mutation_flower": "minecraft:torchflower"
       }
     ],
+    "minecraft:torchflower": [
+      {
+        "chance": 1,
+        "required_flower": "minecraft:wither_rose",
+        "mutation_flower": "windswept:snowdrop"
+      }
+
+    ],
     "minecraft:blue_orchid": [
+      {
+        "chance": 0.33,
+        "required_flower": "nomansland:wild_mint",
+        "mutation_flower": "windswept:larkspur"
+      },
       {
         "chance": 0.05,
         "required_flower": "minecraft:wither_rose",
         "mutation_flower": "minecraft:pitcher_plant"
+      }
+    ],
+    "minecraft:wildflowers": [
+      {
+        "chance": 0.05,
+        "required_flower": "minecraft:pink_tulip",
+        "mutation_flower": "minecraft:pink_petals"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "meadow:saxifrage",
+        "mutation_flower": "minecraft:pink_petals"
+      },
+      {
+        "chance": 0.75,
+        "required_flower": "buzzier_bees:pink_clover",
+        "mutation_flower": "minecraft:pink_petals"
+      },
+      {
+        "chance": 0.95,
+        "required_flower": "minecraft:cherry_leaves",
+        "mutation_flower": "minecraft:pink_petals"
+      }
+    ],
+    "atmospheric:warm_monkey_brush": [
+      {
+        "chance": 0.5,
+        "required_flower": "minecraft:torchflower",
+        "mutation_flower": "atmospheric:hot_monkey_brush"
+      }
+    ],
+    "atmospheric:hot_monkey_brush": [
+      {
+        "chance": 1,
+        "required_flower": "minecraft:torchflower",
+        "mutation_flower": "atmospheric:scalding_monkey_brush"
+      }
+    ],
+    "nomansland:yellow_lupine": [
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:violet_flowerbed",
+        "mutation_flower": "nomansland:pink_lupine"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:red_flowerbed",
+        "mutation_flower": "nomansland:red_lupine"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:blue_flowerbed",
+        "mutation_flower": "nomansland:blue_lupine"
+      }
+    ],
+    "nomansland:pink_lupine": [
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:red_flowerbed",
+        "mutation_flower": "nomansland:red_lupine"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:yellow_flowerbed",
+        "mutation_flower": "nomansland:yellow_lupine"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:blue_flowerbed",
+        "mutation_flower": "nomansland:blue_lupine"
+      }
+    ],
+    "nomansland:blue_lupine": [
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:yellow_flowerbed",
+        "mutation_flower": "nomansland:yellow_lupine"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:violet_flowerbed",
+        "mutation_flower": "nomansland:pink_lupine"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:red_flowerbed",
+        "mutation_flower": "nomansland:red_lupine"
+      }
+    ],
+    "nomansland:red_lupine": [
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:violet_flowerbed",
+        "mutation_flower": "nomansland:pink_lupine"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:yellow_flowerbed",
+        "mutation_flower": "nomansland:yellow_lupine"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:blue_flowerbed",
+        "mutation_flower": "nomansland:blue_lupine"
+      }
+    ],
+    "nomansland:white_flowerbed": [
+      {
+        "chance": 0.15,
+        "required_flower": "minecraft:allium",
+        "mutation_flower": "nomansland:violet_flowerbed"
+      },
+      {
+        "chance": 0.15,
+        "required_flower": "windswept:blue_rose",
+        "mutation_flower": "nomansland:blue_flowerbed"
+      },
+      {
+        "chance": 0.15,
+        "required_flower": "windswept:yellow_rose",
+        "mutation_flower": "nomansland:yellow_flowerbed"
+      },
+      {
+        "chance": 0.15,
+        "required_flower": "windswept:red_rose",
+        "mutation_flower": "nomansland:red_flowerbed"
+      }
+    ],
+    "windswept:white_rose": [
+      {
+        "chance": 0.5,
+        "required_flower": "minecraft:rose_bush",
+        "mutation_flower": "windswept:white_rose_bush"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:blue_lupine",
+        "mutation_flower": "windswept:blue_rose"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:red_lupine",
+        "mutation_flower": "windswept:red_rose"
+      },
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:yellow_lupine",
+        "mutation_flower": "windswept:yellow_rose"
+      },
+      {
+        "chance": 0.3,
+        "required_flower": "meadow:eriophorum",
+        "mutation_flower": "nomansland:wild_mint"
+      }
+    ],
+    "windswept:blue_rose": [
+      {
+        "chance": 0.5,
+        "required_flower": "minecraft:rose_bush",
+        "mutation_flower": "windswept:blue_rose_bush"
+      }
+    ],
+    "windswept:red_rose": [
+      {
+        "chance": 0.5,
+        "required_flower": "minecraft:rose_bush",
+        "mutation_flower": "windswept:red_rose_bush"
+      }
+    ],
+    "windswept:yellow_rose": [
+      {
+        "chance": 0.5,
+        "required_flower": "minecraft:rose_bush",
+        "mutation_flower": "windswept:yellow_rose_bush"
+      },
+      {
+        "chance": 0.4,
+        "required_flower": "buzzier_bees:buttercup",
+        "mutation_flower": "windswept:mimosa"
+      }
+    ],
+    "buzzier_bees:white_clover": [
+      {
+        "chance": 0.5,
+        "required_flower": "minecraft:cactus_flower",
+        "mutation_flower": "buzzier_bees:pink_clover"
+      }
+    ],
+    "nomansland:ground_ivy": [
+      {
+        "chance": 0.67,
+        "required_flower": "buzzier_bees:buttercup",
+        "mutation_flower": "nomansland:clover_patch"
+      }
+    ],
+    "oreganized:datura": [
+      {
+        "chance": 0.2,
+        "required_flower": "twigs:azalea_flowers",
+        "mutation_flower": "oreganized:purple_datura"
+      }
+    ],
+    "oreganized:purple_datura": [
+      {
+        "chance": 0.2,
+        "required_flower": "ribbits:swamp_daisy",
+        "mutation_flower": "oreganized:datura"
+      }
+    ],
+    "windswept:bluebells": [
+      {
+        "chance": 0.04,
+        "required_flower": "minecraft:torchflower",
+        "mutation_flower": "windswept:nightshade"
+      }
+    ],
+    "meadow:eriophorum": [
+      {
+        "chance": 0.5,
+        "required_flower": "windswept:lupine",
+        "mutation_flower": "meadow:tall_eriophorum"
+      }
+    ],
+    "atmospheric:yucca_flower": [
+      {
+        "chance": 0.25,
+        "required_flower": "windswept:desert_lily",
+        "mutation_flower": "atmospheric:tall_yucca_flower"
+      }
+    ],
+    "windswept:verbena": [
+      {
+        "chance": 0.15,
+        "required_flower": "minecraft:lilac",
+        "mutation_flower": "windswept:lupine"
+      }
+    ],
+    "nomansland:starflower": [
+      {
+        "chance": 0.9,
+        "required_flower": "minecraft:wither_rose",
+        "mutation_flower": "minecraft:closed_eyeblossom"
+      }
+    ],
+       "meadow:enzian": [
+      {
+        "chance": 0.65,
+        "required_flower": "windswept:foxglove",
+        "mutation_flower": "nomansland:aconite"
+      }
+    ],
+    "ribbits:swamp_daisy": [
+      {
+        "chance": 0.5,
+        "required_flower": "herbalbrews:hibiscus",
+        "mutation_flower": "nomansland:rafflesia"
+      }
+    ],
+    "nomansland:thistle": [
+      {
+        "chance": 1,
+        "required_flower": "nomansland:rafflesia",
+        "mutation_flower": "windswept:moss_campion"
+      }
+    ],
+    "meadow:fire_lily": [
+      {
+        "chance": 0.25,
+        "required_flower": "meadow:small_fir",
+        "mutation_flower": "windswept:lions_tail"
+      }
+    ],
+    "windswept:foxglove": [
+      {
+        "chance": 0.5,
+        "required_flower": "nomansland:autumn_crocus",
+        "mutation_flower": "meadow:saxifrage"
+      }
+    ],
+    "nomansland:pickleweed": [
+      {
+        "chance": 0.1,
+        "required_flower": "windswept:mimosa",
+        "mutation_flower": "atmospheric:forsythia"
+      }
+    ],
+    "minecraft:flowering_azalea_leaves": [
+      {
+        "chance": 0.1,
+        "required_flower": "minecraft:flowering_azalea",
+        "mutation_flower": "twigs:azalea_flowers"
+      }
+    ],
+    "meadow:delphinium": [
+      {
+        "chance": 0.1,
+        "required_flower": "windswept:lavender",
+        "mutation_flower": "herbalbrews:lavender"
+      },
+      {
+        "chance": 0.1,
+        "required_flower": "herbalbrews:lavender",
+        "mutation_flower": "windswept:lavender"
+      },
+      {
+        "chance": 0.8,
+        "required_flower": "windswept:brittlebush",
+        "mutation_flower": "atmospheric:gilia"
+      }
+    ],
+    "atmospheric:forsythia": [
+      {
+        "chance": 0.5,
+        "required_flower": "windswept:desert_lily",
+        "mutation_flower": "windswept:brittlebush"
       }
     ]
   }
