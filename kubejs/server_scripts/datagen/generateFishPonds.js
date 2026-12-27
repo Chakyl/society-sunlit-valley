@@ -3630,32 +3630,36 @@ const fishRoeMapping = [
     { item: "unusualfishmod:raw_amber_goby", hex: "#fcae2a" },
     { item: "unusualfishmod:raw_eyelash", hex: "#dc66a0" },
 ];
+
+// TODO: Add water type
 Array.from(fishPondDefinitions.keys()).forEach((fishID) => {
     let pondData = fishPondDefinitions.get(fishID);
-    let roeHex = fishRoeMapping.find((val) => val.item === fishID)?.hex;
+    let roeHex = fishRoeMapping.find((fish) => fish.item === fishID)?.hex;
+    let fishCostEntry = global.FISH.find((fish) => fish.item === fishID);
+    let price = fishCostEntry ? fishCostEntry.value : 50;
     let pondJson = {
-        "color": roeHex ? roeHex : "#ffffff",
-        "fish": fishID,
-        "max_population": 10,
-        "max_roe": 1,
-        "reproduction_rate": 4,
-        "quests": pondData.quests.map((quest) => ({
-            "population": quest.population,
-            "requested_items": quest.requestedItems.map((request) => ({
-                "id": request.item,
-                "count": request.count
+        color: roeHex ? roeHex : "#ffffff",
+        fish: fishID,
+        max_population: 10,
+        max_roe: 1,
+        reproduction_rate: pondData.reproduction_rate? reproduction_rate : Math.floor(price / 50),
+        quests: pondData.quests.map((quest) => ({
+            population: quest.population,
+            requested_items: quest.requestedItems.map((request) => ({
+                id: request.item,
+                count: request.count
             }))
         }))
     }
 
     if (pondData.additionalRewards != undefined) {
         pondJson.drops = pondData.additionalRewards.map((reward) => ({
-            "min_population": reward.minPopulation,
-            "drop": {
-                "id": reward.item,
-                "count": reward.count
+            min_population: reward.minPopulation,
+            drop: {
+                id: reward.item,
+                count: reward.count
             },
-            "chance": reward.chance
+            chance: reward.chance
         }));
     }
     let splitId = fishID.split(":")
