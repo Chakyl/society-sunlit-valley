@@ -360,6 +360,31 @@ StartupEvents.registry("item", (e) => {
       food.effect("minecraft:strength", 3000, 0, 1.0);
       // food.effect("farm_and_charm:sweets", 3000, 2, 1.0);
     });
+  e.create("society:onion_rings").texture("society:item/dishes/onion_rings")
+    .food((food) => {
+      food.nutrition(6);
+      food.saturation(0.25);
+    });
+  e.create("society:onion_kugel").texture("society:item/dishes/onion_kugel")
+    .food((food) => {
+      food.nutrition(6);
+      food.saturation(0.75);
+    });
+  e.create("society:onion_tart").texture("society:item/dishes/onion_tart")
+    .food((food) => {
+      food.nutrition(12);
+      food.saturation(0.5);
+    });
+      e.create("society:bacon_wrapped_venison_tenderloin").texture("society:item/dishes/bacon_wrapped_venison_tenderloin")
+    .food((food) => {
+      food.nutrition(12);
+      food.saturation(0.5);
+    });
+  e.create("society:venison_bourguignon").texture("society:item/dishes/venison_bourguignon")
+    .food((food) => {
+      food.nutrition(10);
+      food.saturation(0.5);
+    });
   e.create("society:magic_rock_candy").texture("society:item/dishes/magic_rock_candy")
     .rarity("epic")
     .food((food) => {
@@ -464,7 +489,7 @@ StartupEvents.registry("item", (e) => {
   ].forEach((item) => {
     e.create(`society:${item}`)
       .texture(`society:item/milk/${item}`)
-        .tag(`society:${item.includes("large") ? "large" : "small"}_milk`)
+      .tag(`society:${item.includes("large") ? "large" : "small"}_milk`)
       .food((food) => {
         food.nutrition(item.includes("large") ? 5 : 1);
         food.saturation(1);

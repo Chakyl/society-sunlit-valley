@@ -3642,7 +3642,7 @@ Array.from(fishPondDefinitions.keys()).forEach((fishID) => {
         fish: fishID,
         max_population: 10,
         max_roe: 1,
-        reproduction_rate: pondData.reproduction_rate? reproduction_rate : Math.floor(price / 50),
+        reproduction_rate: pondData.reproduction_rate ? pondData.reproduction_rate : Math.floor(price / 50),
         quests: pondData.quests.map((quest) => ({
             population: quest.population,
             requested_items: quest.requestedItems.map((request) => ({

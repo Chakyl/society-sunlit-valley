@@ -5,23 +5,25 @@
       "item": "minecraft:sugar_cane"
     }
   ],
-  "processingTime": 50,
+  "processing_time": 50,
   "results": [
     {
       "count": 2,
-      "item": "minecraft:sugar",
-      "nbt": {
-        "quality_food": {
-          "quality": 1
+      "id": "minecraft:sugar",
+      "components": {
+        "quality_food:quality": {
+          "type": "quality_food:iron",
+          "level": 1
         }
       }
     },
     {
       "chance": 0.1,
-      "item": "minecraft:sugar",
-      "nbt": {
-        "quality_food": {
-          "quality": 2
+      "id": "minecraft:sugar",
+      "components": {
+        "quality_food:quality": {
+          "type": "quality_food:gold",
+          "level": 2
         }
       }
     }

@@ -49,7 +49,8 @@ const rawLogs = [
 ServerEvents.tags('item', (e) => {
     e.add("oreganized:stone_types/glance", "oreganized:glance");
     e.add("society:prismatic_shard", "society:prismatic_shard");
-    [
+    e.add("society:cooked_birds", ['minecraft:cooked_chicken', 'untitledduckmod:cooked_goose', 'untitledduckmod:cooked_duck', 'wildernature:cooked_turkey_meat']);
+    e.add("c:seeds", [
         "etcetera:cotton",
         "society:carrot_seeds",
         "society:garlic_seeds",
@@ -59,33 +60,25 @@ ServerEvents.tags('item', (e) => {
         "society:potato_seeds",
         "society:sweet_potato_seeds",
         "culturaldelights:eggplant_seeds"
-    ].forEach((item) => {
-        e.add("c:seeds", item);
-    });
-    [
+    ]);
+    e.add("society:skill_xp_book", [
         "society:yard_work_yearly",
         "society:husbandry_hourly",
         "society:mining_monthly",
         "society:foraging_fortnightly",
         "society:wet_weekly",
         "society:combat_quarterly",
-    ].forEach((item) => {
-        e.add("society:skill_xp_book", item);
-    });
-    [
+    ]);
+    e.add("society:large_eggs", [
         "society:large_egg",
         "society:large_duck_egg",
         "society:large_goose_egg",
         "society:large_turkey_egg",
         "society:penguin_egg",
         "society:flamingo_egg"
-    ].forEach((egg) => {
-        e.add("society:large_eggs", egg);
-    });
-    rawLogs.forEach((log) => {
-        e.add("society:raw_logs", log);
-    });
-    [
+    ]);
+    e.add("society:raw_logs", rawLogs);
+    e.add("society:keg_product", [
         "kaleidoscope_tavern:wine",
         "kaleidoscope_tavern:vodka",
         "kaleidoscope_tavern:brandy",
@@ -108,18 +101,16 @@ ServerEvents.tags('item', (e) => {
         "kaleidoscope_tavern:sauvignon_blanc_dry_white",
         "kaleidoscope_tavern:watermelon_juice",
         "kaleidoscope_tavern:vinegar"
-    ].forEach((ingredient) => {
-        e.add("society:keg_product", ingredient)
-    });
+    ])
     e.add('species:fossil_stand', 'species:fossil_stand');
     e.add('c:seeds', 'etcetera:cotton_seeds');
     // So many seed tags
-    ['minecraft:carrot', 'minecraft:potato', 'vintagedelight:peanut', 'vintagedelight:magic_peanut', 'farmersdelight:onion', 'veggiesdelight:sweet_potato', 'culturaldelights:avocado_pit'].forEach((seed) => {
-        e.remove('quark:seed_pouch_holdable', seed);
-        e.remove('c:seeds', seed);
-        e.remove('minecraft:villager_plantable_seeds', seed);
-        e.remove('tconstruct:seeds', seed);
-    });
+    let seeds = ['minecraft:carrot', 'minecraft:potato', 'vintagedelight:peanut', 'vintagedelight:magic_peanut', 'farmersdelight:onion', 'veggiesdelight:sweet_potato', 'culturaldelights:avocado_pit'];
+    e.remove('quark:seed_pouch_holdable', seeds);
+    e.remove('c:seeds', seeds);
+    e.remove('minecraft:villager_plantable_seeds', seeds);
+    e.remove('tconstruct:seeds', seeds);
+
     ['meadow:pine_sapling', 'windswept:flowering_acacia_sapling', 'meadow:alpine_birch_sapling', 'meadow:yellow_pine_sapling', 'minecraft:mangrove_propagule'].forEach((sapling) => {
         e.remove('minecraft:small_flowers', sapling);
         e.remove('minecraft:flowers', sapling);
@@ -133,17 +124,15 @@ ServerEvents.tags('block', (e) => {
     e.add("society:opens_modern_catalog", "society:modern_catalog");
     e.add("atmospheric:desert_plant_placeable", 'fertileflowerbeds:wooden_flower_bed');
     e.add("atmospheric:monkey_brush_placeable", 'fertileflowerbeds:wooden_flower_bed');
-    [
+    e.add("society_trading:opens_shop_selector", [
         "whimsy_deco:phone",
         "whimsy_deco:red_phone",
         "whimsy_deco:black_phone",
         "whimsy_deco:blue_phone",
         "tanukidecor:antique_phone"
-    ].forEach((item) => {
-        e.add("society_trading:opens_shop_selector", item);
-    });
+    ]);
 
-    [
+    e.add("ftbchunks:interact_whitelist", [
         "minecraft:crafting_table",
         "numismatics:andesite_depositor",
         "numismatics:brass_depositor",
@@ -166,10 +155,8 @@ ServerEvents.tags('block', (e) => {
         "lootr:lootr_chest",
         "lootr:lootr_barrel",
         "lootr:lootr_trapped_chest"
-    ].forEach((item) => {
-        e.add("ftbchunks:interact_whitelist", item);
-    });
-    [
+    ]);
+    e.add("minecraft:fence_gates", [
         "darkerdepths:petrified_fence_gate",
         "meadow:pine_fence_gate",
         "quark:ancient_fence_gate",
@@ -179,20 +166,9 @@ ServerEvents.tags('block', (e) => {
         "cluttered:deep_chalcedony_picket_fence_gate",
         "cluttered:marble_picket_fence_gate",
         "cluttered:wooden_picket_fence_gate"
-    ].forEach((gate) => {
-        e.add("minecraft:fence_gates", gate);
-    });
-    rawLogs.forEach((log) => {
-        e.add("society:raw_logs", log);
-    });
-    ['meadow:delphinium', 'meadow:saxifrage', 'meadow:enzian', 'meadow:fire_lily', 'meadow:eriophorum', 'meadow:alpine_poppy', 'meadow:enzian'].forEach((flower) => {
-        e.add("minecraft:small_flowers", flower);
-    });
-    ['meadow:tall_eriophorum', 'meadow:small_fir'].forEach((flower) => {
-        e.add("minecraft:tall_flowers", flower);
-    });
-    // [
-    // ].forEach((gate) => {
-    //     e.add("minecraft:fences", gate);
-    // });
+    ]);
+    e.add("society:raw_logs", rawLogs);
+
+    e.add("minecraft:small_flowers", ['meadow:delphinium', 'meadow:saxifrage', 'meadow:enzian', 'meadow:fire_lily', 'meadow:eriophorum', 'meadow:alpine_poppy', 'meadow:enzian']);
+    e.add("minecraft:tall_flowers", ['meadow:tall_eriophorum', 'meadow:small_fir']);
 })

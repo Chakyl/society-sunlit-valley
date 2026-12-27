@@ -86,7 +86,7 @@ global.FORAGE_CROPS = [
     { item: "society:crabapple", value: 32, storageBlock: "society:_crate", products: [], classifications: ["forage_crop", "fruit"] },
     { item: "minecraft:glow_berries", value: 24, storageBlock: "berry_good:glow_berry_basket", products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:glowflower_brew", classifications: ["forage_crop", "fruit", "berry"], seed: "berry_good:glow_berry_pips" },
     { item: "minecraft:chorus_fruit", value: 16, products: ["preserves", "wine", "dried"], wine: "kaleidoscope_tavern:polaris_sweet_white", classifications: ["forage_crop", "fruit", "berry"] },
-    { item: "atmospheric:yucca_fruit", value: 8, products: ["preserves", "wine"], classifications: ["forage_crop", "fruit", "berry"] },
+    { item: "atmospheric:yucca_fruit", value: 8, storageBlock: "atmospheric:yucca_bundle", products: ["preserves", "wine"], classifications: ["forage_crop", "fruit", "berry"] },
     { item: "atmospheric:currant", value: 8, products: ["preserves", "wine", "dried"], classifications: ["forage_crop", "fruit", "berry"] },
     { item: "atmospheric:aloe_leaves", value: 16, products: ["preserves"], classifications: ["forage_crop", "industrial"], seed: "atmospheric:aloe_kernels" },
     { item: "society:winter_root", value: 16, products: [], classifications: ["forage_crop", "vegetable"] },
@@ -106,6 +106,7 @@ global.FORAGE_CROPS = [
     { item: "windswept:chestnuts", value: 2, storageBlock: 'windswept:chestnut_crate', products: [], classifications: ["forage_crop", "nut", "tree_crop"], cropBlock: "orchard:_bud" },
     { item: "windswept:holly_berries", value: 3, storageBlock: 'windswept:holly_berry_basket', products: [], classifications: ["forage_crop", "tree_crop"], cropBlock: "orchard:_bud" },
     { item: 'nomansland:duckweed', value: 4, products: [], classifications: ["forage_crop"] },
+    { item: 'minecraft:kelp', value: 1, products: [], classifications: ["forage_crop"] },
 ]
 global.MUSHROOMS = [
     { item: "minecraft:brown_mushroom", value: 8, classifications: ["forage_crop", "mushroom"] },
@@ -157,10 +158,14 @@ global.MILK = [
 ]
 global.MEAT = [
     { item: "minecraft:beef", value: 16 },
+    // { item: "farmersdelight:minced_beef", value: 16 }, // Handled in RegistryGenerator
     { item: "minecraft:porkchop", value: 32 },
+    { item: "farmersdelight:bacon", value: 32 },
     { item: "snowpig:frozen_porkchop", value: 64 },
     { item: "minecraft:mutton", value: 16 },
+    { item: "farmersdelight:mutton_chops", value: 16 },
     { item: "minecraft:chicken", value: 8 },
+    { item: "farmersdelight:chicken_cuts", value: 8 },
     { item: "untitledduckmod:raw_duck", value: 16 },
     { item: "quark:crab_leg", value: 24 },
     { item: "quark:crab_shell", value: 40 },
@@ -168,13 +173,10 @@ global.MEAT = [
     { item: "farmersdelight:ham", value: 64 },
     { item: "minecraft:rabbit", value: 64 },
     { item: "untitledduckmod:raw_goose", value: 16 },
-    // { item: "autumnity:turkey", value: 32 },
+    { item: "wildernature:turkey_meat", value: 32 },
     { item: "windswept:goat", value: 40 },
     { item: "atmospheric:carmine_husk", value: 10 },
-    // { item: "crabbersdelight:raw_squid_tentacles", value: 16 },
-    // { item: "crabbersdelight:squid_barrel", value: 144 },
-    // { item: "crabbersdelight:raw_glow_squid_tentacles", value: 32 },
-    // { item: "crabbersdelight:glow_squid_barrel", value: 288 },
+    { item: 'culturaldelights:raw_calamari', value: 40 },
     { item: "nomansland:frog_leg", value: 120 },
     { item: "wildernature:cassowary_meat", value: 90 },
     { item: "wildernature:venison", value: 48 },
