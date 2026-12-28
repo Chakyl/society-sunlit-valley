@@ -3,6 +3,13 @@
 	"pokemon": "inkay",
 	"forages": [
 		{
+			"item": "minecraft:ink_sac",
+			"count": 2,
+			"chance": 1,
+			"has_quality": true,
+			"min_hearts": 2
+		},
+		{
 			"item": "crabbersdelight:raw_glow_squid_tentacles",
 			"count": 1,
 			"chance": 0.25,

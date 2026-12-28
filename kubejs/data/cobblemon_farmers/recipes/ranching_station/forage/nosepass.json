@@ -1,0 +1,18 @@
+{
+	"type": "cobblemon_farmers:ranching_station/forage",
+	"pokemon": "nosepass",
+	"forages": [
+		{
+			"item": "minecraft:raw_iron",
+			"count": 1,
+			"chance": 1,
+			"min_hearts": 2
+		},
+		{
+			"item": "minecraft:cinnabar",
+			"count": 4,
+			"chance": 1,
+			"min_hearts": 5
+		}
+	]
+}

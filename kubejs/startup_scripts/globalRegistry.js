@@ -256,6 +256,7 @@ global.artifacts = [
   { item: "society:heart_of_neptunium", value: 4096 },
   { item: "society:token_of_unity", value: 3 },
   { item: "society:red_wrench", value: 233 },
+  { item: "society:magic_conch", value: 62 },
 ];
 
 // Relics

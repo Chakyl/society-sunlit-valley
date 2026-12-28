@@ -1,10 +1,10 @@
-console.info("[SOCIETY] dayCounterTick.js loaded");
+console.info("[SOCIETY-S-COBBLEMON] cobblemonCheckDexStatus.js loaded");
 
 const $GeneralUtils = Java.loadClass("io.github.chakyl.sunlitcobblemon.util.GeneralUtils");
 
 PlayerEvents.tick((e) => {
     const { player, server } = e;
-    let achievableDex = 950; // This is a rough estimate of implemented pokemon
+    let achievableDex = 975; // This is a rough estimate of implemented pokemon
 
     if (player.age % 600 == 0) { 
         let dexPercent = ($GeneralUtils.getDexCount(player) / achievableDex) * 100;
