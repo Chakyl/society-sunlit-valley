@@ -5,6 +5,7 @@
 --- 
 - Added Cobblemon Ranching drops for: Nosepass, Probopass, Stunky, Skunktank, Cloyster, Inkay, Malamar
 - Added type to worker priority button tooltip to make it more clear
+- Added SSC-Monotype-Doubles showdown challenge format
 - Cobblemon workstation priority button no longer appears when a pokemon is monotype
 - Cobblemon Showdown stuff appears on the interaction wheel
 - Removed Cobblemon Challenge as Cobblemon Showdown does everything it can
@@ -15,7 +16,7 @@
 
 ## Sunlit Valley 4.2.0 - Future Forever
 - Added and integrated backport content from MC updates: Copper Age, Mounts of Mayhem, and Wilderness Bound
-- Added Cavern farm building set by Malcureos
+- Added Cavern farm building set by Malcureos\
 - Added Parched to Desert Caves/Maelstrom, reducing Mummy spawns
 - Added Lost Bowtie artifact
 - Added Dish Soap fluid that can wash Cozy Cafe dirty dishes automatically
