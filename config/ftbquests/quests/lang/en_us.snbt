@@ -863,9 +863,8 @@
 	quest.327A1D1FC0BFA7C5.quest_desc: [
 		"&6Flowers&r are a specialization of foraging. In order to harvest flowers from the world, you'll need a pair of shears."
 		""
-		"&6Flower Beds&r allow you to breed flowers."
+		"Flowers placed on &6Flower Beds&r will spread to adjacent beds if they do not have a flower on top of them."
 	]
-	quest.327A1D1FC0BFA7C5.quest_subtitle: "Desc WIP"
 	quest.3291A30C1D1B009D.quest_desc: [
 		"The one thing that stands between you and mining wealth is the &6Skull Cavern Teleporter&r."
 		""
@@ -1944,6 +1943,13 @@
 		"&oYou should aim to get through this area as fast as possible...&r"
 	]
 	quest.6A94BB4CB99D814E.title: "Layer I - The Cavern Shallows"
+	quest.6A9B0AEB974D7ED7.quest_desc: [
+		"When two flowers can spread to the same block, they may &6mutate&r! Looking at the uses of the flower in the recipe viewer will list out all the possible mutations it has."
+		""
+		"*insert pic here*"
+	]
+	quest.6A9B0AEB974D7ED7.quest_subtitle: "Desc WIP"
+	quest.6A9B0AEB974D7ED7.title: "Flower Mutation"
 	quest.6ADD884F3FFE5D42.quest_desc: [
 		"Your journey into farming starts with the &6Market&r, which sells a variety of basic seeds."
 		""
@@ -2426,6 +2432,7 @@
 	task.5E760A955BFF6876.title: "Any Iridium Armor"
 	task.5F3330533AD364D1.title: "Understood!"
 	task.5F9BEDE31C44BA36.title: "Understood"
+	task.602BFA1C7B75165B.title: "Understood!"
 	task.60760AF29A6A1954.title: "Unlock Adventuring Mastery"
 	task.60BC53B1056204F0.title: "Complete Farm And Charm collection"
 	task.62E5A962C8F9D3E3.title: "Invited the Librarian"

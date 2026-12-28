@@ -1542,5 +1542,18 @@
 			x: -1.5d
 			y: 0.0d
 		}
+		{
+			dependencies: ["327A1D1FC0BFA7C5"]
+			icon: {
+				id: "minecraft:torchflower"
+			}
+			id: "6A9B0AEB974D7ED7"
+			tasks: [{
+				id: "602BFA1C7B75165B"
+				type: "checkmark"
+			}]
+			x: -14.0d
+			y: 6.5d
+		}
 	]
 }

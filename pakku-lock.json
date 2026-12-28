@@ -15724,50 +15724,47 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sunrisegardening-1.5.jar",
+                    "file_name": "sunrisegardening-1.8.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/l5h99wH2/versions/RFq5Ehbj/sunrisegardening-1.5.jar",
-                    "id": "RFq5Ehbj",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/l5h99wH2/versions/q21072ZJ/sunrisegardening-1.8.jar",
+                    "id": "q21072ZJ",
                     "parent_id": "l5h99wH2",
                     "hashes": {
-                        "sha512": "c83db1090c9780e55275262bb448fb271a688d921628b6548c9ef4f384209f95b456624d91ab8671c73cd8e9c673c0b291427530c51f97e5ced62649ceb8e538",
-                        "sha1": "65cd857160c574e27ae39f2a1749ece162e0fb51"
+                        "sha512": "74102700a1d37834c0a33dc49e02221bfe4cc17838317bb87adfc73700a2102150c50630269ac2ffabe0988d2e983f3c33a9c636b99fe9a1481633bff3d157a0",
+                        "sha1": "8a16958e668c88269f2031961ceb74d839d98bc7"
                     },
                     "required_dependencies": [
-                        "e0bNACJD",
                         "Oeb74GyG"
                     ],
-                    "size": 208144,
-                    "date_published": "2026-12-09T03:54:25.509627Z"
+                    "size": 213348,
+                    "date_published": "2026-12-28T20:23:49.059123Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sunrisegardening-1.5.jar",
+                    "file_name": "sunrisegardening-1.8.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10155/322/sunrisegardening-1.5.jar",
-                    "id": "10155322",
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10688/853/sunrisegardening-1.8.jar",
+                    "id": "10688853",
                     "parent_id": "1782557",
                     "hashes": {
-                        "sha1": "65cd857160c574e27ae39f2a1749ece162e0fb51",
-                        "md5": "73fb80690dd2a023664202d9f926a9d8"
+                        "sha1": "8a16958e668c88269f2031961ceb74d839d98bc7",
+                        "md5": "62f34529e907aadc2c4790b99008cf71"
                     },
-                    "required_dependencies": [
-                        "291874"
-                    ],
-                    "size": 208144,
-                    "date_published": "2026-12-09T03:54:38.393Z"
+                    "required_dependencies": [],
+                    "size": 213348,
+                    "date_published": "2026-12-28T20:22:34.487Z"
                 }
             ]
         },
