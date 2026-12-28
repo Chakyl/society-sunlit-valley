@@ -1,0 +1,22 @@
+
+#PC Settings
+[pc]
+	#Switch PC boxes with the mouse wheel
+	scrollBoxes = true
+	#Reverse the mouse wheel direction when scrolling through PC boxes
+	invertScroll = false
+	#Show the sort button in the PC
+	sortPanel = true
+
+#Tooltip Settings
+[tooltips]
+	#Show the extra pokemon info tooltip in the PC and in battle
+	pokemonInfo = true
+
+#Battle Settings
+[battle]
+	#Show field, party and stat info on the battle screen
+	overlay = true
+	#Show how effective each move is against the opposing pokemon
+	moveEffectiveness = true
+

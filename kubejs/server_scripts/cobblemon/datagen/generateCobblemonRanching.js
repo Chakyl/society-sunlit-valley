@@ -2616,6 +2616,40 @@
 //             ],
 //         },
 //         {
+//             pokemon: "stunky",
+//             forages: [
+//                 {
+//                     item: "minecraft:sulfur_spike",
+//                     count: 4,
+//                     chance: 1,
+//                     min_hearts: 4
+//                 },
+//                 {
+//                     item: "society:scavenged_food_bag",
+//                     count: 2,
+//                     chance: 1,
+//                     min_hearts: 6
+//                 }
+//             ],
+//         },
+//         {
+//             pokemon: "skuntank",
+//             forages: [
+//                 {
+//                     item: "minecraft:sulfur",
+//                     count: 4,
+//                     chance: 0.9,
+//                     min_hearts: 1
+//                 },
+//                 {
+//                     item: 'minecraft:sulfur_cube_spawn_egg',
+//                     count: 1,
+//                     chance: 0.05,
+//                     min_hearts: 10
+//                 }
+//             ],
+//         },
+//         {
 //             pokemon: "garbodor",
 //             forages: [
 //                 {
@@ -3758,6 +3792,12 @@
 //                     count: 1,
 //                     chance: 1,
 //                     min_hearts: 9
+//                 },
+//                 {
+//                     item: "society:magic_conch",
+//                     count: 1,
+//                     chance: 0.01,
+//                     min_hearts: 10
 //                 },
 //             ],
 //         },
@@ -5357,6 +5397,13 @@
 //             pokemon: "inkay",
 //             forages: [
 //                 {
+//                     item: 'minecraft:ink_sac',
+//                     count: 2,
+//                     chance: 1,
+//                     has_quality: true,
+//                     min_hearts: 2
+//                 },
+//                 {
 //                     item: "crabbersdelight:raw_glow_squid_tentacles",
 //                     count: 1,
 //                     chance: 0.25,
@@ -5372,8 +5419,19 @@
 //             ],
 //         },
 //         {
+//             pokemon: "inkay",
+//             milk: { sm: 'minecraft:ink_sac' },
+//         },
+//         {
 //             pokemon: "malamar",
 //             forages: [
+//                 {
+//                     item: 'minecraft:ink_sac',
+//                     count: 2,
+//                     chance: 1,
+//                     has_quality: true,
+//                     min_hearts: 2
+//                 },
 //                 {
 //                     item: "crabbersdelight:raw_glow_squid_tentacles",
 //                     count: 1,
@@ -5388,6 +5446,10 @@
 //                     min_hearts: 6
 //                 }
 //             ],
+//         },
+//         {
+//             pokemon: "malamar",
+//             milk: { sm: 'minecraft:glow_ink_sac' },
 //         },
 //         {
 //             pokemon: "shroomish",
@@ -6416,6 +6478,40 @@
 //                     min_hearts: 9
 //                 },
 
+//             ],
+//         },
+//         {
+//             pokemon: "nosepass",
+//             forages: [
+//                 {
+//                     item: "minecraft:raw_iron",
+//                     count: 1,
+//                     chance: 1,
+//                     min_hearts: 2
+//                 },
+//                 {
+//                     item: "minecraft:cinnabar",
+//                     count: 4,
+//                     chance: 1,
+//                     min_hearts: 5
+//                 }
+//             ],
+//         },
+//         {
+//             pokemon: "probopass",
+//             forages: [
+//                 {
+//                     item: "minecraft:raw_iron",
+//                     count: 4,
+//                     chance: 1,
+//                     min_hearts: 2
+//                 },
+//                 {
+//                     item: "minecraft:cinnabar",
+//                     count: 16,
+//                     chance: 1,
+//                     min_hearts: 10
+//                 }
 //             ],
 //         },
 //         {

@@ -1136,6 +1136,26 @@
           "stage_required": "trainer_lvl_8",
           "unlock_description": "jei.society_trading.trainer_lvl_8",
           "trade_id": "pmart_shiny_mystery_gift_gwenindoubt"
+        },
+        {
+          "offer": {
+            "item": "sunlit_cobblemon:mystery_gift",
+            "nbt": "{pokemon: \"mudkip\", ot: \"XBigChungus\", shiny:1}",
+            "count": 1
+          },
+          "request": {
+            "item": "numismatics:prismatic_coin",
+            "count": 8
+          },
+          "second_request": {
+            "item": "society:token_of_unity",
+            "count": 1
+          },
+          "numismatics_cost": 268435456,
+          "limit": 1,
+          "stage_required": "trainer_lvl_8",
+          "unlock_description": "jei.society_trading.trainer_lvl_8",
+          "trade_id": "pmart_shiny_mystery_gift_xbigchungus"
         }
       ]
     }

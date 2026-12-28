@@ -89,6 +89,10 @@ ItemEvents.tooltip((tooltip) => {
       item: "society:red_wrench",
       tooltip: "I swear I won't use it...",
     },
+    {
+      item: "society:magic_conch",
+      tooltip: "Coral again later",
+    },
   ];
   artifactTooltips.forEach((artifact) => {
     tooltip.add(

@@ -678,6 +678,7 @@ global.removedItems = [
   "rctmod:trainer_card",
   "cobblemon:repeat_ball",
   "create_klinks_n_klangs:wrapper",
+  "farmingforblockheads:market",
   "minecraft:copper_grate",
   "minecraft:exposed_copper_grate",
   "minecraft:weathered_copper_grate",

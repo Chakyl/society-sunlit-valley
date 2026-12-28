@@ -1,0 +1,73 @@
+{
+    "name": "SSC-Monotype-Doubles",
+    "party_size": 4,
+    "description": "Monotype doubles tournament!",
+    "best_of": 1,
+    "set_level": 100,
+    "battle_timer": true,
+    "team_preview": true,
+    "species_clause": true,
+    "bans": {
+        "pokemon": [
+            "annihilape",
+			"deoxysattack",
+            "dialga",
+            "dracovish",
+            "fluttermane",
+            "genesect",
+            "giratina",
+            "groudon",
+            "hooh",
+            "hoopaunbound",
+            "kyogre",
+			"lugia",
+            "lunala",
+            "magearna",
+            "marshadow",
+            "mewtwo",
+            "naganadel",
+            "palkia",
+            "rayquaza",
+            "reshiram",
+            "shayminsky",
+            "solgaleo",
+            "ursaluna_bloodmoon",
+            "urshifu",
+			"urshifurs",
+            "xerneas",
+            "yveltal",
+            "zekrom"
+        ],
+        "moves": [
+            "acupressure",
+			"assist",
+            "baton_pass",
+			"coaching",
+			"dark_void",
+			"double_team",
+			"expanding_force",
+			"minimize",
+			"swagger"
+        ],
+        "abilities": [
+            "arena_trap",
+			"commander",
+            "moody",
+            "sand_veil",
+            "shadow_tag",
+            "snow_cloak"
+        ],
+        "items": [
+            "bright_powder",
+            "focus_band",
+            "kings_rock",
+			"lax_incense",
+            "quick_claw",
+            "razor_fang",
+            "shed_tail"
+        ]
+    },
+    "battle_type": "doubles",
+    "ban_all_pokemon_except_whitelist": false,
+    "whitelist_species": []
+}
