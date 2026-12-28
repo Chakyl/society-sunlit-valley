@@ -3,10 +3,15 @@
 ### 1.1.7-SSV4.2.3
 ^^^
 --- 
-- Gourgeist now drops pumpkins relative to how big its pumpkin size is
-- Fixed the Burmy invasion of forests
-- Fixed Poke Radar missing texturews
-- Fixed errors with battles and other situations
+- Added Cobblemon Ranching drops for: Nosepass, Probopass, Stunky, Skunktank, Cloyster, Inkay, Malamar
+- Added type to worker priority button tooltip to make it more clear
+- Cobblemon workstation priority button no longer appears when a pokemon is monotype
+- Cobblemon Showdown stuff appears on the interaction wheel
+- Removed Cobblemon Challenge as Cobblemon Showdown does everything it can
+- Fixed dex counter being not as accurate due to pokemon additions
+- Fixed workstation priority button not updating properly
+- Fixed Booster energy being consumed
+- Fixed Crystal Ball buff odds being 10x lower on ranching station forages
 
 ## Sunlit Valley 4.2.0 - Future Forever
 - Added and integrated backport content from MC updates: Copper Age, Mounts of Mayhem, and Wilderness Bound
@@ -32,6 +37,7 @@
 - Updated zh_cn translation (Thanks Thirace!)
 - Fixed several logs not being sellable
 - Fixed save data related crash
+
 ### 4.2.1
 - Added Poplar Saplings to Carpenter
 - Added a bunch of customer skins to Cozy Cafe
@@ -45,3 +51,14 @@
 - Fixed spears not being upgradable
 - Fixed Blackfish quest
 - Removed Ember's Text API due to targeted removal of verison off CurseForge
+
+### 4.2.3
+- Added Magic Conch artifact
+- Fixed world loading time being excessive
+- Fixed Parched spawning above ground
+- Fixed critical crash with the waypoint_transmit_range attribute
+- Fixed Cozy Cafe not taking into account shipping bin multipliers and Brine and Punishment
+- Fixed Copper trapdoor/bar recipe conflict
+- Fixed crash with Splendid Slimes
+- Fixed Farming for Blockheads Market block not being removed
+- Fixed Splendid Slimes owner offline check not working (Thanks Kamilkime!)
