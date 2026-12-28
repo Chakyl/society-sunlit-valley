@@ -72,21 +72,11 @@
     "goggles.detailed": false,
     "placard": true
   },
-  "jade_access": {
-    "held_item": true,
-    "sign": true,
-    "block": true,
-    "entity": true,
-    "entity_variant": true
-  },
   "ftbquests": {
     "barrier": true
   },
   "plentifulponds": {
     "fish_pond": true
-  },
-  "artisan_machines": {
-    "machine_time": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -99,23 +89,9 @@
     "block_properties": false,
     "mod_name": true
   },
-  "husbandry": {
-    "animal_info": true
-  },
   "redomesticate": {
     "collar_tag": true,
     "pet_owner": true
-  },
-  "quality_food": {
-    "quality_block": true,
-    "quality_mob": true
-  },
-  "balm": {
-    "jade": true
-  },
-  "functionalstorage": {
-    "armory": true,
-    "drawer": true
   },
   "ae2": {
     "part_icon": true,
@@ -129,6 +105,42 @@
     "crafting_monitor": true,
     "part_name": true
   },
+  "sunrisegardening": {
+    "crop_info": true
+  },
+  "quark": {
+    "oretoise_eating_cooldown": true
+  },
+  "kaleidoscope_tavern": {
+    "barrel": true
+  },
+  "waystones": {
+    "waystone": true
+  },
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
+  },
+  "artisan_machines": {
+    "machine_time": true
+  },
+  "husbandry": {
+    "animal_info": true
+  },
+  "quality_food": {
+    "quality_block": true,
+    "quality_mob": true
+  },
+  "balm": {
+    "jade": true
+  },
+  "functionalstorage": {
+    "armory": true,
+    "drawer": true
+  },
   "jadeaddons": {
     "equipment_requirement": ""
   },
@@ -139,23 +151,15 @@
   "jadeaddons.lootr": {
     "info": true
   },
-  "sunrisegardening": {
-    "crop_info": true
-  },
   "untitledduckmod": {
     "lay_egg": true,
     "next_eat": true
   },
-  "quark": {
-    "oretoise_eating_cooldown": true
-  },
   "supplementaries": {
     "hat_stand": true
   },
-  "kaleidoscope_tavern": {
-    "barrel": true
-  },
-  "waystones": {
-    "waystone": true
+  "item_descriptions": {
+    "block_descriptions": true,
+    "entity_descriptions": true
   }
 }

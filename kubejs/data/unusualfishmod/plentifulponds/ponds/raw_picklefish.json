@@ -43,7 +43,7 @@
 			"population": 7,
 			"requested_items": [
 				{
-					"id": "society:aged_century_egg",
+					"id": "vintagedelight:century_egg",
 					"count": 8
 				}
 			]
@@ -51,9 +51,25 @@
 	],
 	"drops": [
 		{
+			"min_population": 2,
+			"drop": {
+				"id": "minecraft:sulfur",
+				"count": 32
+			},
+			"chance": 0.54
+		},
+		{
 			"min_population": 4,
 			"drop": {
-				"id": "vintagedelight:pickle",
+				"id": "minecraft:sea_pickle",
+				"count": 4
+			},
+			"chance": 0.24
+		},
+		{
+			"min_population": 4,
+			"drop": {
+				"id": "society:pickled_cucumber",
 				"count": 8
 			},
 			"chance": 0.44
@@ -65,14 +81,6 @@
 				"count": 8
 			},
 			"chance": 0.09
-		},
-		{
-			"min_population": 8,
-			"drop": {
-				"id": "society:tanuki_leaf",
-				"count": 1
-			},
-			"chance": 0.28
 		}
 	]
 }

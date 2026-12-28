@@ -1,6 +1,52 @@
-[
-  {
-    "type": "starcatcher:fish_messages",
-    "chance": 0.05
-  }
-]
+{
+  "add": [
+    {
+      "type": "starcatcher:fish_messages",
+      "chance": 0.05
+    },
+    {
+      "type": "starcatcher:little_joys"
+    },
+    {
+      "type": "starcatcher:ftb_teams_share"
+    },
+    {
+      "type": "starcatcher:quality_food"
+    },
+    {
+      "type": "starcatcher:quality_food_roll",
+      "add_rolls": 1.0
+    },
+    {
+      "type": "starcatcher:quality_food_roll",
+      "add_rolls": 4.0,
+      "only_for_perfect_catch": true
+    },
+    {
+      "type": "starcatcher:quality_food_roll",
+      "add_min_chance": 1.0,
+      "only_for_golden": true
+    },
+    {
+      "type": "starcatcher:quality_food_roll",
+      "add_min_chance": 0.5,
+      "add_rolls": 3.0,
+      "only_for_percentile_below": 20.0
+    },
+    {
+      "type": "starcatcher:extra_golden_chance",
+      "weight": 0.01
+    },
+    {
+      "type": "starcatcher:extra_golden_chance",
+      "only_for_perfect_catch": true,
+      "weight": 0.01
+    },
+    {
+      "type": "starcatcher:luck_attribute"
+    },
+    {
+      "type": "starcatcher:fish_of_the_day"
+    }
+  ]
+}

@@ -455,10 +455,10 @@
 //   tooltip.add(
 //     [
 //       "minecraft:eye_armor_trim_smithing_template",
-//       "pamhc2trees:hazelnut_sapling",
-//       "pamhc2trees:pawpaw_sapling",
-//       "pamhc2trees:pawpaw_sapling",
-//       "pamhc2trees:passionfruit_sapling",
+//       "orchard:hazelnut_sapling",
+//       "orchard:pawpaw_sapling",
+//       "orchard:pawpaw_sapling",
+//       "orchard:passion_fruit_sapling",
 //       "etcetera:eggple",
 //       "etcetera:golden_eggple",
 //     ],

@@ -1165,6 +1165,15 @@
 		"Aim for at least &67&r of them."
 	]
 	quest.41FD632FA78AFB49.title: "Harnessing Fire"
+	quest.42478C72881F9EB1.quest_desc: [
+		"Chopping items in a &6Cutting Board&r can be used to chop of certain foods, often giving you more output for meats."
+		""
+		"&6Right click&r with an item to place it on the cutting board"
+		"&6Right click&r with a knife or other tool to chop it"
+		""
+		"Mangrove Roots can be chopped with an axe to make more &6Sturdy Roots&r."
+	]
+	quest.42478C72881F9EB1.title: "Chopping Food"
 	quest.429FEBEC239B975F.quest_desc: [""]
 	quest.429FEBEC239B975F.quest_subtitle: "Requires iniviting Fisher"
 	quest.429FEBEC239B975F.title: "Fishing"
@@ -1280,12 +1289,6 @@
 	quest.469CEB4C8B3C0EA9.quest_desc: ["Completeting the Fish Tank gives you the &3Neptunium-Infused Hook&r. This can be added to your rod to give you higher luck and a chance to catch &6Relic Troves&r."]
 	quest.469CEB4C8B3C0EA9.quest_subtitle: "Reward: Neptunium-Infused Hook"
 	quest.469CEB4C8B3C0EA9.title: "Fish Tank Completed!"
-	quest.472A339723DE2777.quest_desc: [
-		"Placing a &6Tapper&r on an &6Acacia&r tree will yield &6Sap&r the next day."
-		""
-		"This can be smelted into &6Rubber&r, a key resource for Create used in Belts, Funnels, and other items."
-	]
-	quest.472A339723DE2777.title: "Industrially Crafted Rubber"
 	quest.472F40ECF199DD42.quest_desc: [
 		"Unlike vanilla Minecraft, crops need water to grow, and farmland won't be hydrated from nearby water!"
 		""
@@ -1494,12 +1497,6 @@
 		"They can also be automated using &6Train Schedules&r to transport items and fluids."
 	]
 	quest.53836B96EE81A695.title: "Advanced Trains"
-	quest.5384CAC9635C71E5.quest_desc: [
-		"Grape juice in liquid form can be easily put inside of Advanced Wine Kegs using the &6Juice Inserter&r."
-		""
-		"Pump liquids in and they will continually provide juice fluids."
-	]
-	quest.5384CAC9635C71E5.title: "Automated Juice Logistics"
 	quest.53C771625381F8F8.quest_desc: [
 		"&6Lead&r is a sturdy enough material to build trains in your world!"
 		""
@@ -1553,6 +1550,14 @@
 	]
 	quest.5558DB4DE54C890D.title: "Cogs of the Ancients"
 	quest.55A3F4C2B6F3460B.quest_desc: ["&6Mining Dynamite&r is highly efficient at breaking stone, dropping all the items on the ground at the point of contact."]
+	quest.55C7EA7F16949483.quest_desc: [
+		"Certain recipes require mixed and crushed ingredients. A &6Mortar&r can be used with a &6Pestle&r to crush things, and a &6Ladle&r can be used to mix."
+		""
+		""
+		"&6Right click&r with an item to place it in the Mortar"
+		"&6Right click&r with a tool to mix or grind"
+	]
+	quest.55C7EA7F16949483.title: "Mixing and Grinding"
 	quest.55D658B5939D9DEB.quest_desc: [
 		"The &6Wireless Crafting Grid&r allows you to access your storage network from a distance!"
 		""
@@ -2207,6 +2212,12 @@
 		"They'll only be useful to rod champion (or a person that's just upgraded their rod a ton)."
 	]
 	quest.785F3754068D5C2D.title: "Masterful Bobbers"
+	quest.79AD65F615A91D57.quest_desc: [
+		"Fish have different weights, sizes, and even quality. This can quickly fill up your inventory!"
+		""
+		"The humble &6Fish Crate&r allows you to store these fish in a single stack per fish type."
+	]
+	quest.79AD65F615A91D57.title: "Bulk Storage"
 	quest.79C92AEDE15E7E6D.quest_desc: [
 		"Crops can be processed in a &6Fermenting Jar&r to increase their value and nutrition."
 		""

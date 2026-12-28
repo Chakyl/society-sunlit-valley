@@ -26,7 +26,7 @@
 					"count": 1
 				},
 				{
-					"id": "society:nether_jelly",
+					"id": "society:lava_jelly",
 					"count": 4
 				},
 				{
@@ -50,14 +50,6 @@
 		}
 	],
 	"drops": [
-		{
-			"min_population": 4,
-			"drop": {
-				"id": "netherdepthsupgrade:fortress_grouper_plate",
-				"count": 8
-			},
-			"chance": 0.32
-		},
 		{
 			"min_population": 6,
 			"drop": {

@@ -1,4 +1,4 @@
-#Allows splash water bottles to water farmland
+#Global chance for flower beds to spread flowers. This is rolled before the individual flower chance.
 # Default: 0.2
 # Range: 0.01 ~ 1.0
-splash_potion_watering = 0.2
+global_spread_chance = 0.25

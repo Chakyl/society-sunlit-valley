@@ -1,0 +1,7 @@
+# Which config screen to use. Requires the preferred mod to be installed, otherwise will fall back to vanilla.
+# options: YET_ANOTHER_CONFIG_LIB, CLOTH_CONFIG, VANILLA
+# default: YET_ANOTHER_CONFIG_LIB
+preferredConfigScreen = "YET_ANOTHER_CONFIG_LIB"
+# Changes the minimum width of multi-line tooltip.
+# default: 160
+maxTooltipLength = 160

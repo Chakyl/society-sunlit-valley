@@ -1463,6 +1463,15 @@
 				id: "manual_labour:ladle"
 			}
 			id: "55C7EA7F16949483"
+			rewards: [{
+				count: 4
+				id: "758F4BDE93C4E033"
+				item: {
+					count: 1
+					id: "meadow:cheese_sandwich"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "6040398C3E0196AE"
@@ -1485,14 +1494,53 @@
 		}
 		{
 			dependencies: ["122BB9885C33C85F"]
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
 			id: "42478C72881F9EB1"
-			tasks: [{
-				id: "454A93D36B01C6B6"
-				item: { count: 1, id: "farmersdelight:cutting_board" }
+			rewards: [{
+				count: 4
+				id: "5B38EAB2CFA1068E"
+				item: {
+					count: 1
+					id: "minecraft:mangrove_roots"
+				}
 				type: "item"
 			}]
+			tasks: [
+				{
+					id: "454A93D36B01C6B6"
+					item: { count: 1, id: "farmersdelight:cutting_board" }
+					type: "item"
+				}
+				{
+					id: "32AEA43D8A124F46"
+					item: { count: 1, id: "farmersdelight:flint_knife" }
+					type: "item"
+				}
+			]
 			x: -13.0d
 			y: -2.5d
+		}
+		{
+			dependencies: ["26315E4AC203348C"]
+			id: "79AD65F615A91D57"
+			rewards: [{
+				count: 4
+				id: "70B2C3E70900E75C"
+				item: {
+					count: 1
+					id: "starcatcher_delight:pumpkin_taiyaki"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "206E1403848B091A"
+				item: { count: 1, id: "starcatcher:fish_crate" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
 		}
 	]
 }

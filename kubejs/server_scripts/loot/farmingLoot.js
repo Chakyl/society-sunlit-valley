@@ -1,5 +1,3 @@
-console.info("[SOCIETY] farmingLoot.js loaded");
-
 const cropCollectorDenied = [
   "orchard:apple",
   "orchard:cherry",
@@ -10,12 +8,12 @@ const cropCollectorDenied = [
   "orchard:pawpaw",
   "orchard:banana",
   "orchard:cinnamon",
-  "orchard:dragonfruit",
+  "orchard:dragon_fruit",
   "orchard:mango",
   "orchard:starfruit",
   "orchard:lychee",
   "orchard:lemon",
-  "orchard:passionfruit",
+  "orchard:passion_fruit",
 ];
 let cropBlocks = global.CROP_DEFINITIONS.filter((item) => item.cropBlock !== undefined).map((item) => item.cropBlock);
 const checkMaxGrown = (destroyedBlock) => {
@@ -47,7 +45,6 @@ const randomBetween = (min, max) => Math.floor(Math.random() * (max - min + 1)) 
 
 
 LootJS.modifiers((e) => {
-  console.log(cropBlocks)
   e.addBlockModifier(cropBlocks)
     .removeLoot("#c:seeds");
 

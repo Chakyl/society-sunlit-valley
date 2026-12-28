@@ -51,6 +51,18 @@
 		# Range: 0.25 ~ 2.0
 		pinned_quests_scale: 0.75d
 		
+		# Default: 0.75
+		# Range: 0.25 ~ 2.0
+		pinned_quests_scale_widget: 0.75d
+		
+		# Default: -1
+		# Range: -1 ~ 2147483647
+		pinned_screen_x: -1
+		
+		# Default: -1
+		# Range: -1 ~ 2147483647
+		pinned_screen_y: -1
+		
 		# Default: "all"
 		# Valid values: "all", "quests_only", "hidden"
 		pinned_visibility: "all"

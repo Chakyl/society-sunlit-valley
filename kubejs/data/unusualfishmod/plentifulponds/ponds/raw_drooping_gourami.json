@@ -9,8 +9,8 @@
 			"population": 3,
 			"requested_items": [
 				{
-					"id": "vinery:white_grape_bag",
-					"count": 32
+					"id": "kaleidoscope_tavern:green_grape",
+					"count": 64
 				}
 			]
 		},
@@ -18,7 +18,7 @@
 			"population": 5,
 			"requested_items": [
 				{
-					"id": "orchard:pawpawitem",
+					"id": "orchard:pawpaw",
 					"count": 32
 				},
 				{
@@ -41,7 +41,7 @@
 		{
 			"min_population": 4,
 			"drop": {
-				"id": "society:white_grape_preserves",
+				"id": "society:green_grape_preserves",
 				"count": 8
 			},
 			"chance": 0.24

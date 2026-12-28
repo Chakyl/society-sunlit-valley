@@ -15,17 +15,23 @@
     "tickWeatherAsync": true,
     "deferredTextureTick": true,
     "failPerSecLimit": 5,
-    "failBehavior": "RAISE_CRASH",
     "suppressCME": false,
     "syncAnimationClasses": [],
     "syncParticleClasses": [
-      "pigcart.particlerain.particle.BlockDisplayParticle"
+      "pigcart.particlerain.particle.BlockDisplayParticle",
+      "org.mesdag.particlestorm.particle.MolangParticleInstance",
+      "com.goby56.wakes.particle.custom.SplashPlaneParticle",
+      "com.leclowndu93150.wakes.particle.custom.SplashPlaneParticle",
+      "com.endertech.minecraft.mods.adchimneys.particles.ModernSmokeParticle$Instance",
+      "net.magister.liberanimalium.render.gpu.GpuParticles$Anchor",
+      "com.mna.particles.trail.FXTrail"
     ]
   },
   "rendering": {
     "particleCulling": "SPHERE",
     "gpuAcceleration": true,
     "appendNewParticlesToRenderer": true,
+    "shrinkGpuParticleBuffers": true,
     "computeExecutionStage": "LEVEL_RENDERING",
     "tickRendererOnMainThread": false,
     "cullWeathers": true
@@ -35,13 +41,21 @@
     "fixParticleLights": true
   },
   "sable": {
-    "fixParticleLights": true
+    "fixParticleLights": true,
+    "simplifyParticleSkyLight": true
   },
   "polytone": {
     "takeover": true,
     "asyncTick": true,
     "gpuOnlyAsyncTick": false,
     "gpuRendering": true
+  },
+  "particleStorm": {
+    "gpuRendering": true
+  },
+  "opalLight": {
+    "gpuRenderingCompatibility": true,
+    "destructionColorPrediction": true
   },
   "create": {
     "rainEffect": "ALWAYS",

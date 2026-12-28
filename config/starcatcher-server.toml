@@ -16,6 +16,48 @@
 	#Hides the catch during minigame
 	hide_catches = false
 
+	#Base chance to spawn a treasure on each hit
+	[minigame.minigame_treasure_chances]
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		trash = 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		common = 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		uncommon = 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		rare = 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		epic = 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		legendary = 2.0
+
+	#Base treasure chance when the minigame is skipped
+	[minigame.skipped_minigame_treasure_chances]
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		trash = 0.0
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		common = 0.0
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		uncommon = 0.0
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		rare = 0.0
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		epic = 0.0
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		legendary = 0.0
+
 #Global minigame difficulty multipliers
 [difficulty]
 	#Adjusts the vanishing rate, useful if you want to adjust the fishes' difficulty globally.

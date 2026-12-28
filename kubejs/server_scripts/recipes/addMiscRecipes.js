@@ -450,7 +450,7 @@ ServerEvents.recipes((e) => {
   // e.shaped("society:auto_tapper", [" F ", "bTb", "fPf"], {
   //   f: "create_factory_logistics:fluid_mechanism",
   //   F: "create:fluid_tank",
-  //   T: "artisanmachines:tapper",
+  //   T: "artisan_machines:tapper",
   //   b: "society:battery",
   //   P: "create:precision_mechanism",
   // });
@@ -518,7 +518,7 @@ ServerEvents.recipes((e) => {
   // ]);
   // e.shapeless("society:white_energy_drink", [
   //   "society:starfruit_juice",
-  //   "orchard:dragonfruit",
+  //   "orchard:dragon_fruit",
   //   "minecraft:sugar",
   // ]);
   // e.shapeless("society:mana_energy_drink", [
@@ -641,7 +641,7 @@ ServerEvents.recipes((e) => {
   // e.shaped("unusualfishmod:thunderous_shell", [" r ", "chc", " c "], {
   //   r: "botania:rune_wrath",
   //   h: "unusualfishmod:fluvial_shell",
-  //   c: "society:charging_rod",
+  //   c: "artisan_machines:charging_rod",
   // });
 
   // e.shaped("whimsy_deco:gnome", [" h ", "iti", " s "], {
@@ -767,8 +767,8 @@ ServerEvents.recipes((e) => {
     p: "minecraft:paper",
     b: "#minecraft:planks",
   });
-
-  // e.shapeless("society:sun_candy", ['pamhc2trees:lemonitem', 'atmospheric:blood_orange', 'pamhc2trees:mangoitem', 'atmospheric:passion_fruit', Item.of('splendid_slimes:plort', '{plort:{id:"splendid_slimes:sweet"}}').strongNBT(), 'pamhc2trees:dragonfruititem', 'pamhc2trees:starfruititem', 'pamhc2trees:plumitem', 'pamhc2trees:peachitem'])
+// TODO: plort
+  e.shapeless("society:sun_candy", ['orchard:lemon','orchard:orange', 'orchard:mango','orchard:passion_fruit', 'splendid_slimes:plort', 'orchard:dragon_fruit','orchard:starfruit','orchard:plum','orchard:peach'])
   // Sophisticated
   e.shapeless("sophisticatedbackpacks:stack_upgrade_tier_1", ["2x sophisticatedbackpacks:stack_upgrade_starter_tier"]);
   e.shapeless("sophisticatedbackpacks:stack_upgrade_tier_2", ["2x sophisticatedbackpacks:stack_upgrade_tier_1"]);

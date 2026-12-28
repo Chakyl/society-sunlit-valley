@@ -553,7 +553,7 @@ let fishPondDefinitions = new Map([
                     population: 5,
                     requestedItems: [
                         { item: "minecraft:oak_log", count: 64 },
-                        { item: "artisanmachines:tapper", count: 8 },
+                        { item: "artisan_machines:tapper", count: 8 },
                         { item: "minecraft:dark_oak_log", count: 64 },
                     ],
                 },
@@ -743,7 +743,7 @@ let fishPondDefinitions = new Map([
                 {
                     population: 3,
                     requestedItems: [
-                        { item: "society:ginger_preserves", count: 2 },
+                        { item: "society:ginger_root_preserves", count: 2 },
                         { item: "windswept:gingerbread_cookie", count: 16 },
                     ],
                 },
@@ -852,14 +852,14 @@ let fishPondDefinitions = new Map([
                     population: 3,
                     requestedItems: [
                         { item: "minecraft:calcite", count: 16 },
-                        { item: 'farmersdelight:onions', count: 16 },
+                        { item: 'farmersdelight:onion', count: 16 },
                     ],
                 },
                 {
                     population: 5,
                     requestedItems: [
                         { item: "society:calcite_gem", count: 1 },
-                        { item: 'farmersdelight:onions', count: 64 },
+                        { item: 'farmersdelight:onion', count: 64 },
                     ],
                 },
                 {
@@ -1380,12 +1380,6 @@ let fishPondDefinitions = new Map([
                 },
                 {
                     minPopulation: 8,
-                    item: "candlelight:typewriter_iron",
-                    count: 1,
-                    chance: 0.08,
-                },
-                {
-                    minPopulation: 8,
                     item: "society:placeholder", // Typewriter
                     count: 1,
                     chance: 0.08,
@@ -1412,7 +1406,7 @@ let fishPondDefinitions = new Map([
                             count: 1,
                         },
                         { item: "create:brass_ingot", count: 16 },
-                        { item: "windswept:ginger", count: 30 },
+                        { item: "windswept:ginger_root", count: 30 },
                     ],
                 },
                 {
@@ -2055,7 +2049,7 @@ let fishPondDefinitions = new Map([
                 },
                 {
                     population: 7,
-                    requestedItems: [{ item: "simplehats:fakefire", count: 1 }],
+                    requestedItems: [{ item: 'kaleidoscope_tavern:sunset_glow', count: 4 }],
                 },
             ],
             additionalRewards: [
@@ -2103,9 +2097,7 @@ let fishPondDefinitions = new Map([
                 {
                     population: 7,
                     requestedItems: [
-                        { item: "society:aged_bolvar_wine", count: 3 },
-                        { item: "society:aged_good_catawba", count: 3 },
-                        { item: "society:aged_lava_fizz", count: 3 },
+                        { item: "kaleidoscope_tavern:honey_wine", count: 3 }
                     ],
                 },
             ],
@@ -2175,11 +2167,11 @@ let fishPondDefinitions = new Map([
                 },
                 {
                     population: 5,
-                    requestedItems: [{ item: "society:nether_raisins", count: 16 }],
+                    requestedItems: [{ item: 'society:dried_gold_grape', count: 16 }],
                 },
                 {
                     population: 7,
-                    requestedItems: [{ item: "society:aged_lava_fizz", count: 2 }],
+                    requestedItems: [{ item: 'kaleidoscope_tavern:honey_wine', count: 2 }],
                 },
             ],
             additionalRewards: [
@@ -2223,7 +2215,7 @@ let fishPondDefinitions = new Map([
                 },
                 {
                     population: 7,
-                    requestedItems: [{ item: "society:nether_jelly", count: 2 }],
+                    requestedItems: [{ item: "society:lava_jelly", count: 2 }],
                 },
             ],
             additionalRewards: [
@@ -2253,7 +2245,7 @@ let fishPondDefinitions = new Map([
                 },
                 {
                     minPopulation: 8,
-                    item: "society:nether_jelly",
+                    item: "society:lava_jelly",
                     count: 1,
                     chance: 0.04,
                 },
@@ -2284,7 +2276,7 @@ let fishPondDefinitions = new Map([
                     population: 7,
                     requestedItems: [
                         { item: "farmersdelight:glow_berry_custard", count: 8 },
-                        { item: "society:aged_glowing_wine", count: 2 },
+                        { item: "kaleidoscope_tavern:glowflower_brew", count: 2 },
                         { item: "orchard:orange", count: 16 },
                     ],
                 },
@@ -2364,7 +2356,7 @@ let fishPondDefinitions = new Map([
                     population: 5,
                     requestedItems: [
                         { item: "society:placeholder", count: 1 }, // Lava Sponge
-                        { item: "society:nether_jelly", count: 4 },
+                        { item: "society:lava_jelly", count: 4 },
                         { item: "society:magma_geode", count: 16 },
                     ],
                 },
@@ -2377,12 +2369,6 @@ let fishPondDefinitions = new Map([
                 },
             ],
             additionalRewards: [
-                {
-                    minPopulation: 4,
-                    item: "netherdepthsupgrade:fortress_grouper_plate",
-                    count: 8,
-                    chance: 0.32,
-                },
                 { minPopulation: 6, item: "society:ruby", count: 1, chance: 0.22 },
                 {
                     minPopulation: 8,
@@ -2563,28 +2549,34 @@ let fishPondDefinitions = new Map([
                 },
                 {
                     population: 7,
-                    requestedItems: [{ item: "society:aged_century_egg", count: 8 }],
+                    requestedItems: [{ item: "vintagedelight:century_egg", count: 8 }],
                 },
             ],
             additionalRewards: [
-                {
-                    minPopulation: 4,
-                    item: "vintagedelight:pickle",
-                    count: 8,
-                    chance: 0.44,
-                },
-                {
-                    minPopulation: 6,
-                    item: "vintagedelight:cucumber",
-                    count: 8,
-                    chance: 0.09,
-                },
-                {
-                    minPopulation: 8,
-                    item: "society:tanuki_leaf",
-                    count: 1,
-                    chance: 0.28,
-                },
+        {
+          minPopulation: 2,
+          item: "minecraft:sulfur",
+          count: 32,
+          chance: 0.54,
+        },
+        {
+          minPopulation:4,
+          item: "minecraft:sea_pickle",
+          count: 4,
+          chance: 0.24,
+        },
+        {
+          minPopulation: 4,
+          item: "society:pickled_cucumber",
+          count: 8,
+          chance: 0.44,
+        },
+        {
+          minPopulation: 6,
+          item: "vintagedelight:cucumber",
+          count: 8,
+          chance: 0.09,
+        }
             ],
         },
     ],
@@ -2650,7 +2642,7 @@ let fishPondDefinitions = new Map([
                     requestedItems: [
                         { item: "snuffles:snuffle_fluff", count: 4 },
                         { item: "species:frozen_meat", count: 4 },
-                        { item: "herbalbrews:cinnamon_coffee", count: 4 },
+                        { item: "society:cinnamon_coffee", count: 4 },
                     ],
                 },
                 {
@@ -2755,9 +2747,9 @@ let fishPondDefinitions = new Map([
                 {
                     population: 5,
                     requestedItems: [
-                        { item: "trials:breeze_rod", count: 4 },
+                        { item: "minecraft:breeze_rod", count: 4 },
                         { item: "create:asurine", count: 64 },
-                        { item: "trials:trial_key_ominous", count: 4 },
+                        { item: "minecraft:ominous_trial_key", count: 4 },
                     ],
                 },
                 {
@@ -2774,7 +2766,7 @@ let fishPondDefinitions = new Map([
                 },
                 {
                     minPopulation: 6,
-                    item: "trials:breeze_rod",
+                    item: "minecraft:breeze_rod",
                     count: 8,
                     chance: 0.22,
                 },
@@ -2809,7 +2801,7 @@ let fishPondDefinitions = new Map([
                     population: 5,
                     requestedItems: [
                         { item: "minecraft:oak_log", count: 64 },
-                        { item: "artisanmachines:tapper", count: 8 },
+                        { item: "artisan_machines:tapper", count: 8 },
                         { item: "minecraft:dark_oak_log", count: 64 },
                     ],
                 },
@@ -2856,12 +2848,12 @@ let fishPondDefinitions = new Map([
             quests: [
                 {
                     population: 3,
-                    requestedItems: [{ item: "vinery:white_grape_bag", count: 32 }],
+                    requestedItems: [{ item: 'kaleidoscope_tavern:green_grape', count: 64 }],
                 },
                 {
                     population: 5,
                     requestedItems: [
-                        { item: "orchard:pawpawitem", count: 32 },
+                        { item: "orchard:pawpaw", count: 32 },
                         { item: "vintagedelight:gearo_berry_bag", count: 32 },
                     ],
                 },
@@ -2873,7 +2865,7 @@ let fishPondDefinitions = new Map([
             additionalRewards: [
                 {
                     minPopulation: 4,
-                    item: "society:white_grape_preserves",
+                    item: "society:green_grape_preserves",
                     count: 8,
                     chance: 0.24,
                 },
@@ -2905,15 +2897,15 @@ let fishPondDefinitions = new Map([
                 {
                     population: 3,
                     requestedItems: [
-                        { item: "trials:trial_key", count: 8 },
-                        { item: "trials:ominous_bottle", count: 4 },
-                        { item: "trials:breeze_rod", count: 4 },
+                        { item: "minecraft:trial_key", count: 8 },
+                        { item: "minecraft:ominous_bottle", count: 4 },
+                        { item: "minecraft:breeze_rod", count: 4 },
                     ],
                 },
                 {
                     population: 5,
                     requestedItems: [
-                        { item: "trials:trial_key_ominous", count: 4 },
+                        { item: "minecraft:ominous_trial_key", count: 4 },
                         { item: "minecraft:blaze_rod", count: 32 },
                         { item: "society:holy_symbol", count: 1 },
                     ],
@@ -2938,12 +2930,6 @@ let fishPondDefinitions = new Map([
                     item: "society:combat_quarterly",
                     count: 1,
                     chance: 0.04,
-                },
-                {
-                    minPopulation: 7,
-                    item: "society:fantasy_dust",
-                    count: 1,
-                    chance: 0.17,
                 },
                 {
                     minPopulation: 8,
@@ -3068,9 +3054,8 @@ let fishPondDefinitions = new Map([
                 {
                     population: 3,
                     requestedItems: [
-                        { item: "farm_and_charm:oat_ball", count: 48 },
-                        { item: "beachparty:sweetberry_milkshake", count: 4 },
-                        { item: "society:aged_grain_cheese_block", count: 4 },
+                        { item: "society:strawberry", count: 32 },
+                        { item: "meadow:grain_cheese_wheel", count: 4 },
                     ],
                 },
                 {
@@ -3083,7 +3068,7 @@ let fishPondDefinitions = new Map([
                 {
                     population: 7,
                     requestedItems: [
-                        { item: "bakery:bundt_cake", count: 32 },
+                        { item: 'atmospheric:orange_pudding', count: 32 },
                         { item: "vintagedelight:pickled_pepper", count: 32 },
                     ],
                 },
@@ -3130,21 +3115,20 @@ let fishPondDefinitions = new Map([
                     population: 3,
                     requestedItems: [
                         { item: "minecraft:oxidized_copper", count: 8 },
-                        { item: "minecraft:copper_block", count: 64 },
-                        { item: "farm_and_charm:silo_copper", count: 8 },
+                        { item: "minecraft:copper_block", count: 64 }
                     ],
                 },
                 {
                     population: 5,
                     requestedItems: [
                         { item: "minecraft:verdant_froglight", count: 8 },
-                        { item: "trials:copper_bulb", count: 16 },
+                        { item: "minecraft:copper_bulb", count: 16 },
                     ],
                 },
                 {
                     population: 7,
                     requestedItems: [
-                        { item: "vinery:magnetic_wine", count: 1 },
+                        { item: 'kaleidoscope_tavern:ice_wine', count: 1 },
                         { item: "plentifulponds:oceanite", count: 1 },
                     ],
                 },
@@ -3240,7 +3224,7 @@ let fishPondDefinitions = new Map([
                 {
                     population: 5,
                     requestedItems: [
-                        { item: "orchard:bananaitem", count: 32 },
+                        { item: "orchard:banana", count: 32 },
                         { item: "society:espresso", count: 4 },
                         { item: "unusualfishmod:cooked_unusual_fillet", count: 32 },
                     ],
@@ -3248,11 +3232,7 @@ let fishPondDefinitions = new Map([
                 {
                     population: 7,
                     requestedItems: [
-                        {
-                            item: "refurbished_furniture:light_electricity_generator",
-                            count: 1,
-                        },
-                        { item: "society:charging_rod", count: 1 },
+                        { item: "artisan_machines:charging_rod", count: 1 },
                         { item: "society:battery", count: 8 },
                     ],
                 },
@@ -3325,7 +3305,7 @@ let fishPondDefinitions = new Map([
                     population: 3,
                     requestedItems: [
                         { item: "quark:lavender_blossom_sapling", count: 64 },
-                        { item: "orchard:peachitem", count: 16 },
+                        { item: "orchard:peach", count: 16 },
                     ],
                 },
                 {
@@ -3378,8 +3358,7 @@ let fishPondDefinitions = new Map([
                 {
                     population: 3,
                     requestedItems: [
-                        { item: "twigs:silt", count: 1 },
-                        { item: "society:placeholder", count: 32 }, // Eyeball
+                        { item: "twigs:silt", count: 1 }
                     ],
                 },
                 {
@@ -3407,12 +3386,6 @@ let fishPondDefinitions = new Map([
                     chance: 0.44,
                 },
                 {
-                    minPopulation: 6,
-                    item: "relics:shadow_glaive",
-                    count: 1,
-                    chance: 0.03,
-                },
-                {
                     minPopulation: 8,
                     item: "society:book_of_stars",
                     count: 1,
@@ -3438,14 +3411,14 @@ let fishPondDefinitions = new Map([
                     requestedItems: [
                         { item: "society:purple_sheet", count: 4 },
                         { item: "minecraft:budding_amethyst", count: 4 },
-                        { item: "nightlights:octopus_purple", count: 2 },
+                        { item: 'kaleidoscope_tavern:string_lights_purple', count: 2 },
                     ],
                 },
                 {
                     population: 7,
                     requestedItems: [
                         { item: "orchard:plum", count: 16 },
-                        { item: "vinery:jo_special_mixture", count: 1 },
+                        { item: 'kaleidoscope_tavern:plum_wine', count: 1 },
                     ],
                 },
             ],

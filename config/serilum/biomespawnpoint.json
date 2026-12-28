@@ -19,5 +19,9 @@
 	"preferSpawningOnLand": {
 		"//": "Whether the spawn point should be on land when the chosen biome also exists under water, like beaches that continue into the sea. A spot in water is only used when the biome has no land nearby.",
 		"value": true
+	},
+	"spawnNewPlayersInsideUndergroundBiomes": {
+		"//": "Whether new players are teleported into the spawn biome when it is underground, like the lush caves.",
+		"value": true
 	}
 }

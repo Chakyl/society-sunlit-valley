@@ -9,15 +9,15 @@
 			"population": 3,
 			"requested_items": [
 				{
-					"id": "trials:trial_key",
+					"id": "minecraft:trial_key",
 					"count": 8
 				},
 				{
-					"id": "trials:ominous_bottle",
+					"id": "minecraft:ominous_bottle",
 					"count": 4
 				},
 				{
-					"id": "trials:breeze_rod",
+					"id": "minecraft:breeze_rod",
 					"count": 4
 				}
 			]
@@ -26,7 +26,7 @@
 			"population": 5,
 			"requested_items": [
 				{
-					"id": "trials:trial_key_ominous",
+					"id": "minecraft:ominous_trial_key",
 					"count": 4
 				},
 				{
@@ -69,14 +69,6 @@
 				"count": 1
 			},
 			"chance": 0.04
-		},
-		{
-			"min_population": 7,
-			"drop": {
-				"id": "society:fantasy_dust",
-				"count": 1
-			},
-			"chance": 0.17
 		},
 		{
 			"min_population": 8,

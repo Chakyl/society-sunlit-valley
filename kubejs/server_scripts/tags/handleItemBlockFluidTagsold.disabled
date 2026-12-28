@@ -126,7 +126,7 @@ ServerEvents.tags("item", (e) => {
     "orchard:lime_sapling",
     "orchard:rambutanitem",
     "orchard:tamarinditem",
-    "orchard:passionfruititem",
+    "orchard:passion_fruititem",
     "orchard:papayaitem",
     "orchard:guavaitem",
     "orchard:pecanitem",
@@ -860,7 +860,7 @@ ServerEvents.tags("block", (e) => {
     e.add("society:aging_cask", log);
   });
   const randomTickMachines = [
-    "society:charging_rod",
+    "artisan_machines:charging_rod",
     "society:espresso_machine",
   ];
   randomTickMachines.forEach((log) => {

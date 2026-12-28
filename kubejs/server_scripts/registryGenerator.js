@@ -35,7 +35,7 @@ let dishes = [
     { dish: "minecraft:cooked_porkchop", ingredients: ['minecraft:porkchop'], cookedCount: 1, type: "smoker" },
     { dish: "farmersdelight:bacon_and_eggs", ingredients: ["farmersdelight:cooked_bacon", "farmersdelight:cooked_bacon", "#c:eggs", "#c:eggs"], cookedCount: 1, type: "cooking_pot" },
     { dish: "farmersdelight:honey_glazed_ham_block", ingredients: ["minecraft:sweet_berries", "minecraft:honey_bottle", "minecraft:sweet_berries", "minecraft:sweet_berries", "farmersdelight:smoked_ham", "minecraft:sweet_berries", "farmersdelight:cooked_rice", "minecraft:bowl", "farmersdelight:cooked_rice"], cookedCount: 1, type: "oven" },
-    { dish: "farmersdelight:plate_of_honey_glazed_ham", ingredients: ["farmersdelight:honey_glazed_ham_block"], cookedCount: 4, type: "feast" },
+    { dish: "farmersdelight:honey_glazed_ham", ingredients: ["farmersdelight:honey_glazed_ham_block"], cookedCount: 4, type: "feast" },
     { dish: "farmersdelight:bacon_sandwich", ingredients: ["minecraft:bread", "farmersdelight:cooked_bacon", "#c:foods/leafy_green", "farmersdelight:tomato"], cookedCount: 1, type: "crafting_shapeless" },
     // Mutton
     { dish: "farmersdelight:mutton_chops", ingredients: ["minecraft:mutton"], cookedCount: 2, type: "chopping" },
@@ -43,7 +43,7 @@ let dishes = [
     { dish: "farmersdelight:pasta_with_mutton_chop", ingredients: ["#c:foods/raw_mutton", "#c:foods/pasta", "farmersdelight:tomato_sauce"], cookedCount: 1, type: "cooking_pot" },
     { dish: "farmersdelight:roasted_mutton_chops", ingredients: ["#c:foods/raw_mutton", "minecraft:mutton", "minecraft:bowl", "farmersdelight:cooked_rice", "farmersdelight:tomato"], cookedCount: 1, type: "cooking_pot" },
     { dish: "farmersdelight:shepherds_pie_block", ingredients: ["minecraft:baked_potato", "#society:small_milk", "minecraft:baked_potato", "#c:foods/cooked_mutton", "#c:foods/cooked_mutton", "#c:foods/cooked_mutton", "farmersdelight:onion", "minecraft:bowl", "farmersdelight:onion"], cookedCount: 1, type: "oven" },
-    { dish: "farmersdelight:plate_of_shepherds_pie", ingredients: ["farmersdelight:shepherds_pie_block"], cookedCount: 4, type: "feast" },
+    { dish: "farmersdelight:shepherds_pie", ingredients: ["farmersdelight:shepherds_pie_block"], cookedCount: 4, type: "feast" },
     { dish: "farmersdelight:mutton_wrap", ingredients: ["culturaldelights:tortilla", "#c:foods/cooked_mutton", "#c:foods/leafy_green", "farmersdelight:onion"], cookedCount: 1, type: "crafting_shapeless" },
     // Goat
     { dish: "windswept_delights:goat_shanks", ingredients: ["windswept:goat"], cookedCount: 2, type: "chopping" },
@@ -544,11 +544,7 @@ const addChoppingRecipe = (e, output, input) => {
     }
     e.custom({
         type: "farmersdelight:cutting",
-        ingredients: [
-            {
-                item: input
-            }
-        ],
+        ingredients: ingredients,
         result: [{ item: output }],
         tool: [
             {

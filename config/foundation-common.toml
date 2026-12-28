@@ -87,3 +87,8 @@
 	# Default: 0
 	# Range: 0 ~ 3650
 	claimLoadedChunkExpiryDays = 0
+
+#How menus look.
+[Misc]
+	#Menus and the recipe book of all Let's Do mods use detailed textures. Turn it off for the plain Minecraft look. Only affects your own screen.
+	enableDetailedTextures = true

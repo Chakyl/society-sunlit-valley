@@ -245,39 +245,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["221306DB217B8F93"]
-			icon: {
-				id: "etcetera:rubber"
-			}
-			id: "472A339723DE2777"
-			rewards: [{
-				count: 2
-				id: "4B09C38243950978"
-				item: {
-					components: {
-						"ftbquests:missing_item": "artisanmachines:tapper"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "289A285E75B3D418"
-					item: { count: 1, id: "society:sap" }
-					type: "item"
-				}
-				{
-					id: "592D9C86382ADE39"
-					item: { count: 1, id: "etcetera:rubber" }
-					type: "item"
-				}
-			]
-			x: -3.0d
-			y: 4.0d
-		}
-		{
 			dependencies: [
 				"01B84BE72772B00B"
 				"264888DE7B32E80B"
@@ -311,7 +278,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["472A339723DE2777"]
+			dependencies: ["221306DB217B8F93"]
 			icon: {
 				id: "create:belt_connector"
 			}
@@ -337,8 +304,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 5.5d
+			x: -2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["6A931F456D6FEA3E"]
@@ -903,28 +870,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["472A339723DE2777"]
-			id: "5384CAC9635C71E5"
-			rewards: [{
-				id: "499721765F7F78CB"
-				item: {
-					components: {
-						"ftbquests:missing_item": "nethervinery:crimson_grape_juice_bucket"
-					}
-					count: 1
-					id: "ftbquests:missing_item"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "7CEDED2175C3ACFD"
-				item: { components: { "ftbquests:missing_item": "society:juice_inserter" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -1.5d
-			y: 4.5d
-		}
-		{
 			dependencies: ["6A931F456D6FEA3E"]
 			id: "501D5F9B05EF9B3F"
 			rewards: [{
@@ -974,7 +919,6 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["472A339723DE2777"]
 			id: "54B5FB32B885916A"
 			rewards: [{
 				id: "352303D920F6A3CF"

@@ -154,7 +154,7 @@ const upgradeTooltips = [
     { item: "artisan_machines:recycled_core", tooltips: [`Use on a ${wrapUpgradeKeyword("Recycling Machine")} to double most outputs.`] }
 ];
 generateColorWrappedTooltip(upgradeTooltips, upgradeTooltipHex)
-const artisanMachines = [
+const artisan_machines = [
     { item: "artisan_machines:aging_cask", tooltips: ["Turns any wine or cheese Vintage level"] },
     { item: "artisan_machines:ancient_cask", tooltips: ["Improves the quality of any wine or cheese."] },
     { item: "artisan_machines:bait_maker", tooltips: ["Turns any fish into 3 targeted bait"] },
@@ -175,7 +175,7 @@ const artisanMachines = [
     { item: "artisan_machines:fish_smoker", tooltips: ["Smokes a fish, making it tastier and more expensive"] },
     { item: "artisan_machines:wine_keg", tooltips: ["Turns 3 of the same crop into wine"] },
 ]
-generateTaggedTooltip(artisanMachines, ARTISAN_MACHINE)
+generateTaggedTooltip(artisan_machines, ARTISAN_MACHINE)
 const craftingMaterials = [
     { item: "society:plant_nutrients", tooltips: ["Found by skilled farmers after harvesting a crop."] },
     { item: "society:flax_oil", tooltips: ["Industrial oil used for advanced farming equipment."] },

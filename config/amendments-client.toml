@@ -58,8 +58,6 @@
 	lantern_item_holding = true
 	#Makes lantern holding animation have the arm angled more upwards. Looks better if you have dynamic lights on
 	lantern_item_holding_up = false
-	#Shades swinging wall lanterns like an item instead of like a block. Makes them look the same on every wall, but loses ambient occlusion
-	entity_shading = true
 
 	[lantern.swing_physics]
 		min_angle = 0.79999995
@@ -80,6 +78,17 @@
 	#Makes jukebox disc spin while playing
 	disc_spin = true
 
+	[jukebox.disc_spin_pivot]
+		# Default: 8.0
+		# Range: 0.0 ~ 16.0
+		x = 8.0
+		# Default: 15.25
+		# Range: 0.0 ~ 16.0
+		y = 15.25
+		# Default: 8.0
+		# Range: 0.0 ~ 16.0
+		z = 8.0
+
 [misc]
 	#Gives a special animation to torches when held in hand
 	torch_item_holding = true
@@ -91,20 +100,24 @@
 	torch_item_size = 1.0
 	#Gives a special animation to supplementaries candle holders when held in hand
 	candle_holder_item_holding = true
-	#Size lanterns when held in hand
-	# Default: 0.625
-	# Range: 0.0 ~ 2.0
-	handle_holder_item_size = 0.625
 	#Prevents campfire smoke from rendering if there is a solid block above it
 	campfire_smoke_through_blocks = false
 	#Renders a flame particle on top of held torches
 	torch_item_flame = false
 	#Gives the villager trade buttons the same look loom and stonecutter buttons have
 	villager_trade_buttons = true
-	#Makes the selected hotbar slot slide to its new position. Higher is faster, 0 for vanilla behavior
-	# Default: 2.5
-	# Range: 0.0 ~ 5.0
-	hotbar_slot_animation_speed = 2.5
+	#Size of candle holders when held in hand
+	# Default: 0.625
+	# Range: 0.0 ~ 2.0
+	candle_holder_item_size = 0.625
+	#Shuts up the experimental settings warning screen
+	disable_experimental_warning = true
+
+	[misc.treading_water_swim]
+		#Players and humanoid mobs move their arms and legs like swimming when upright in water
+		enabled = true
+		#Spread legs a bit sideways while swimming upright
+		leg_splay = false
 
 [sign]
 	#Gives signs a pixel consistent model and texture. Also affects other mods. This also makes them use a Block Model, making them render much much much faster than as block entities
@@ -127,11 +140,28 @@
 	dragon_fireball_trail = true
 	#Makes 3D charges tumble in the air when moving
 	charges_tumble = true
-	#Makes 3D snowballs and slimeballs (supp compat) tumble in the air when moving
+	#Makes 3D snowballs, slimeballs (supp compat) and mud balls (environmental compat) tumble in the air when moving
 	projectiles_tumble = false
 	#Makes slimeballs render in 3D (supplementaries only)
 	slimeball_3d = true
+	#Makes snowballs leave a trail of snowflakes and spawn more of them on hit
+	extra_particles = true
 
 	[projectiles.dragon_fireball]
 		#Makes dragon's breath particles emissive to better match new visuals
 		dragon_breath_emissive = true
+
+[hotbar]
+	#Raises the hotbar by 2 pixels. could have issues with mods that add hotbar stuff
+	raise_bar = false
+
+	[hotbar.slot_animation]
+		#Makes the selected hotbar slot slide to its new position. Higher is faster, 0 for vanilla behavior
+		# Default: 2.5
+		# Range: 0.0 ~ 5.0
+		speed = 2.5
+		#If the hotbar slot animation wraps around the edges
+		wrap = true
+		#Draws the sliding selection in front of or behind the items. AUTO puts it behind when the selection texture has a background
+		#Allowed Values: AUTO, FOREGROUND, BACKGROUND
+		layer = "AUTO"

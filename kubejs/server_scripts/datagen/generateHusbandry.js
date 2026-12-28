@@ -362,7 +362,7 @@
 //                 minHearts: 1,
 //             },
 //             // {TODO: Orchard 
-//             //     item: "orchard:dragonfruit",
+//             //     item: "orchard:dragon_fruit",
 //             //     countMult: 4,
 //             //     chance: 0.5,
 //             //     minHearts: 6,
