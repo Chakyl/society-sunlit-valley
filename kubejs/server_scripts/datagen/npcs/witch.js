@@ -1,5 +1,5 @@
 // Priority: -100
-if (global.RUN_DATAGEN) {
+if (global.RUN_NPC_DIALOG_DATAGEN ) {
   runNpcDatagen("witch", {
     name: "Evelyne",
     intro: [
