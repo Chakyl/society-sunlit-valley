@@ -1,5 +1,5 @@
 // Priority: -100
-if (global.RUN_NPC_DIALOG_DATAGEN ) {
+if (global.RUN_NPC_DIALOG_DATAGEN) {
     runNpcDatagen("goddess", {
         name: "Selene",
         unique: [
