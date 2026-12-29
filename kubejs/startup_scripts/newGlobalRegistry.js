@@ -1,5 +1,8 @@
 // priority: -20
-global.datagenDialog = false;
+/**
+ * Runs file related datagen scripts. These files are not included in the final pakku build
+ */
+global.RUN_DATAGEN = false;
 
 global.CROP_DEFINITIONS = [
     // Vegetables

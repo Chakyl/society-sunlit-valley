@@ -1,5 +1,5 @@
 // Priority: -100
-if (global.datagenDialog) {
+if (!global.RUN_DATAGEN) return;
   runNpcDatagen("banker", {
     name: "Caroline",
     intro: [
@@ -301,4 +301,3 @@ if (global.datagenDialog) {
       },
     ]
   });
-}

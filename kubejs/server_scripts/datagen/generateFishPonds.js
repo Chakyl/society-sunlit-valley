@@ -1,6 +1,4 @@
-// Server Scripts
-// Migrated fish pond definitions from 1.20.1 to Plentiful Ponds mod via datagen
-
+if (!global.RUN_DATAGEN) return;
 const basicQuests = [
     {
         population: 3,

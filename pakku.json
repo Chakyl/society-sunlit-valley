@@ -4,6 +4,7 @@
     "overrides": [
         "config",
         "kubejs",
+        "!kubejs/server_scripts/datagen",
         "patchouli_books"
     ],
     "client_overrides": [

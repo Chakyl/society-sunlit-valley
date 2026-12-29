@@ -1,3 +1,8 @@
+if (!global.RUN_DATAGEN) return;
+/**
+ * Contributors: Instead of directly translating kubejs\assets\society_tooltips\lang\en_us.json, 
+ * make a copy of this file in your lang key and translate the strongs here.
+ */
 let translationKeys = {
     "00.translator.warning": "--------------------------------------------------------------------------------------------------------",
     "01.translator.warning": "                                                                                                        ",
