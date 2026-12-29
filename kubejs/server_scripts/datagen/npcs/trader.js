@@ -1,5 +1,5 @@
 // Priority: -100
-if (!global.RUN_DATAGEN) return;
+if (global.RUN_DATAGEN) {
   runNpcDatagen("trader", {
     name: "Carlos",
     intro: [
@@ -53,7 +53,7 @@ if (!global.RUN_DATAGEN) return;
         ["I bet a person like you would love the Camuy Caves!", "You just gotta watch out for those stupid horrifying spiders around there. Really don't like those things..."]
       ],
       friendship5: [
-        "Nobody around here dances which is a bit of a culture shock! I wonder if this is how Haruna constantly feels!",
+        "Nobody around here dances which is a bit of a culture shock! I wonder if this is how Haruna letantly feels!",
         "Watcha up to today @i?",
         "@i @i @i! I've been looking forward to your next visit.",
         "Do you want a drink? Or are you still working? You always work too hard!",
@@ -123,3 +123,4 @@ if (!global.RUN_DATAGEN) return;
       },
     ]
   });
+}

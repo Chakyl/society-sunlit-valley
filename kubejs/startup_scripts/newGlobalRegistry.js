@@ -2,7 +2,11 @@
 /**
  * Runs file related datagen scripts. These files are not included in the final pakku build
  */
-global.RUN_DATAGEN = false;
+global.RUN_DATAGEN = true;
+/**
+ * Same as the above but I put dialog files in society tweaks since there's like 2k of them
+ */
+global.RUN_NPC_DIALOG_DATAGEN = false;
 
 global.CROP_DEFINITIONS = [
     // Vegetables

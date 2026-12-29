@@ -1,5 +1,5 @@
 // Priority: -100
-if (!global.RUN_DATAGEN) return;
+if (global.RUN_DATAGEN) {
   runNpcDatagen("banker", {
     name: "Caroline",
     intro: [
@@ -301,3 +301,4 @@ if (!global.RUN_DATAGEN) return;
       },
     ]
   });
+}

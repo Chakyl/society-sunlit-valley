@@ -1,4 +1,3 @@
-if (!global.RUN_DATAGEN) return;
 let translationKeys = {};
 
 const generateDialogEntries = (npcId, dialogType, dialogIndex, dialogLines, portraitPath, isChatter, customOptions) => {
