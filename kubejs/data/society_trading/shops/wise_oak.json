@@ -10,6 +10,30 @@
   "trades": [
     {
       "offer": {
+        "item": "bakery:strawberry_cupcake",
+        "count": 1,
+        "nbt": "{display:{Name:'{\"italic\":false,\"color\":\"gold\",\"text\":\"Forest Biome Cupcake\"}',Lore:['{\"italic\":false,\"color\":\"gray\",\"text\":\"Turns a 17x17x17 area into the biome when eaten. Very tasty!\"}','{\"italic\":false,\"color\":\"green\",\"text\":\"Temperate Biome\"}']},biome:\"minecraft:forest\"}"
+      },
+      "request": {
+        "item": "society:glitched_vhs",
+        "count": 3
+      },
+      "trade_id": "wise_oak_forest_biome_cake"
+    },
+    {
+      "offer": {
+        "item": "bakery:strawberry_cupcake",
+        "count": 1,
+        "nbt": "{display:{Name:'{\"italic\":false,\"color\":\"gold\",\"text\":\"Dark Forest Biome Cupcake\"}',Lore:['{\"italic\":false,\"color\":\"gray\",\"text\":\"Turns a 17x17x17 area into the biome when eaten. Very tasty!\"}','{\"italic\":false,\"color\":\"green\",\"text\":\"Temperate Biome\"}']},biome:\"minecraft:dark_forest\"}"
+      },
+      "request": {
+        "item": "society:glitched_vhs",
+        "count": 6
+      },
+      "trade_id": "wise_oak_forest_biome_cake"
+    },
+    {
+      "offer": {
         "item": "etcetera:cotton_seeds",
         "count": 1
       },
@@ -81,7 +105,7 @@
       },
       "request": {
         "item": "society:dried_glow_shroom",
-        "count":1
+        "count": 1
       },
       "trade_id": "wise_oak_dried_glow_shroom_for_"
     },

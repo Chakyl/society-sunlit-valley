@@ -12,6 +12,40 @@
   "trades": [
     {
       "offer": {
+        "item": "bakery:strawberry_cupcake",
+        "count": 1,
+        "nbt": "{display:{Name:'{\"italic\":false,\"color\":\"gold\",\"text\":\"River Biome Cupcake\"}',Lore:['{\"italic\":false,\"color\":\"gray\",\"text\":\"Turns a 17x17x17 area into the biome when eaten. Very tasty!\"}','{\"italic\":false,\"color\":\"green\",\"text\":\"Temperate Biome\"}']},biome:\"minecraft:river\"}"
+      },
+      "request": {
+        "item": "numismatics:sun",
+        "count": 1
+      },
+      "second_request": {
+        "item": "crabbersdelight:pearl",
+        "count": 4
+      },
+      "numismatics_cost": 4096,
+      "trade_id": "fisherman_biome_cake_river"
+    },
+    {
+      "offer": {
+        "item": "bakery:strawberry_cupcake",
+        "count": 1,
+        "nbt": "{display:{Name:'{\"italic\":false,\"color\":\"gold\",\"text\":\"Warm Ocean Biome Cupcake\"}',Lore:['{\"italic\":false,\"color\":\"gray\",\"text\":\"Turns a 17x17x17 area into the biome when eaten. Very tasty!\"}','{\"italic\":false,\"color\":\"dark_red\",\"text\":\"Infertile Biome\"}']},biome:\"minecraft:cold_ocean\"}"
+      },
+      "request": {
+        "item": "numismatics:sun",
+        "count": 2
+      },
+      "second_request": {
+       "item": "society:river_jelly",
+        "count": 2
+      },
+      "numismatics_cost": 8192,
+      "trade_id": "fisherman_biome_cake_cold_ocean"
+    },
+    {
+      "offer": {
         "item": "aquaculture:worm",
         "count": 1
       },
