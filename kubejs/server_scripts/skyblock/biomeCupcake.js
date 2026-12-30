@@ -59,5 +59,5 @@ ItemEvents.foodEaten('veggiesdelight:sweet_potato_cupcake', (e) => {
     const biomeId = item.nbt.getString('biome');
     changeBiome(player, server, level, biomeId);
     const centerPos = player.blockPosition()
-     server.runCommandSilent(`place template society:sculk_altar ${centerPos.x - 10} ${centerPos.y - 4} ${centerPos.z - 10} none none`);
+     server.runCommandSilent(`place template society:sculk_altar ${centerPos.x - 10} ${centerPos.y - 4} ${centerPos.z - 8} none none`);
 });
