@@ -14,7 +14,7 @@
   "favorite_food": { 
      "item": "society:tubasmoke_stick" 
   },
-  "traits": ["feral", "defiant", "floating", "putrid"],
+  "traits": ["feral", "defiant", "floating"],
   "innate_effects": [
     {
       "effect": "minecraft:strength",
@@ -41,7 +41,7 @@
   "negative_emit_effects": [
     {
       "effect": "species:bloodlust",
-      "duration": 600,
+      "duration": 1200,
       "amplifier": 2
     }
   ]

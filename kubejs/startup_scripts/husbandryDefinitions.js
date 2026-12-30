@@ -538,6 +538,7 @@ global.husbandryForagingDefinitions = [
           "minecraft:apple",
           "pamhc2trees:lycheeitem",
           "pamhc2trees:bananaitem",
+          "minecraft:cocoa"
         ],
         countMult: 3,
         chance: 1,

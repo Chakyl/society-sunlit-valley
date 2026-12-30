@@ -292,6 +292,8 @@ ServerEvents.tags("item", (e) => {
   e.add("forge:grapes", "nethervinery:crimson_grape");
   e.add("forge:vegetables/eggplant", "society:eggplant");
   e.add("forge:vegetables", "society:eggplant");
+  e.add("forge:vegetables", "atmospheric:yucca_fruit");
+
   e.add("meadow:water_bottles", "herbalbrews:water_cup");
   e.add("farm_and_charm:water_bottles", "herbalbrews:water_cup");
   e.add("forge:water_bottles", "herbalbrews:water_cup");

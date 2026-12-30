@@ -283,6 +283,23 @@
     },
     {
       "offer": {
+        "item": "veggiesdelight:sweet_potato_cupcake",
+        "count": 1,
+        "nbt": "{display:{Name:'{\"italic\":false,\"color\":\"dark_purple\",\"text\":\"Corrupted Cupcake...\"}',Lore:['{\"italic\":false,\"color\":\"gray\",\"text\":\"Turns a 17x17x17 area into the biome when eaten. Extremely unsettling and best eaten far from anything important.\"}','{\"italic\":false,\"color\":\"dark_red\",\"text\":\"Infertile Biome\"}']},biome:\"minecraft:deep_dark\"}"
+      },
+      "request": {
+        "item": "numismatics:sun",
+        "count": 8
+      },
+      "second_request": {
+        "item": "society:prismatic_shard",
+        "count": 4
+      },
+      "numismatics_cost": 32768,
+      "trade_id": "witch_corrupted_cupcake"
+    },
+    {
+      "offer": {
         "item": "society:tanuki_catalog",
         "count": 1
       },

@@ -49,6 +49,14 @@
       "west": [
         [ 13, 10, 7 ]
       ]
+    },
+    "splendid_start": {
+      "north": [
+        [  12, 10, 5 ]
+      ],
+      "east": [],
+      "south": [],
+      "west": []
     }
   },
   
@@ -90,6 +98,12 @@
       "desc": "A fishcation! Comes with a Fish Pond, Fishing Rod, Haruna invitation, and river/ocean biome cupcakes. Difficulty: Hard",
       "file": "fishblock.nbt",
       "spawns": "fishblock"
+    },
+    {
+      "name": "Splendid Start",
+      "desc": "Comes with everything you need to ranch Slimes. Doesn't come with much else. Play the Splendid Ranching modpack! Difficulty: Hard",
+      "file": "splendid_start.nbt",
+      "spawns": "splendid_start"
     },
     {
       "name": "Skullblock",
