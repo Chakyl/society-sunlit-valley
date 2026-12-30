@@ -7082,6 +7082,42 @@
             ]
         },
         {
+            "pakku_id": "oV2dpeWacUEK7JjF",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "libx"
+            },
+            "name": {
+                "curseforge": "LibX"
+            },
+            "id": {
+                "curseforge": "412525"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "LibX-1.20.1-5.0.14.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "alpha",
+                    "url": "https://edge.forgecdn.net/files/5207/625/LibX-1.20.1-5.0.14.jar",
+                    "id": "5207625",
+                    "parent_id": "412525",
+                    "hashes": {
+                        "sha1": "d75610b0c34626cea8b1155a47d28333cc1f58a2",
+                        "md5": "3c0c0cdac0482e1f78a28614bebce36a"
+                    },
+                    "required_dependencies": [],
+                    "size": 1258082,
+                    "date_published": "2024-03-24T12:29:30.913Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "4SPRx2EiuepB91d7",
             "type": "MOD",
             "slug": {
@@ -10930,6 +10966,90 @@
                     ],
                     "size": 42109,
                     "date_published": "2025-06-30T21:28:20.153Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Z6bY13hTjL4sepFj",
+            "pakku_links": [
+                "oV2dpeWacUEK7JjF",
+                "ciIruCMwdcxgEV6W"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "sky-guis"
+            },
+            "name": {
+                "curseforge": "Sky GUIs"
+            },
+            "id": {
+                "curseforge": "557696"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "SkyGUIs-1.20.1-3.0.16.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/5492/269/SkyGUIs-1.20.1-3.0.16.jar",
+                    "id": "5492269",
+                    "parent_id": "557696",
+                    "hashes": {
+                        "sha1": "a9151420d70d1270d752b75dd199b3e3985bdb10",
+                        "md5": "de03ac38948561bef9aa4014849a427c"
+                    },
+                    "required_dependencies": [
+                        "412525",
+                        "446691"
+                    ],
+                    "size": 199762,
+                    "date_published": "2024-07-01T13:14:49.207Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ciIruCMwdcxgEV6W",
+            "pakku_links": [
+                "oV2dpeWacUEK7JjF"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "skyblock-builder"
+            },
+            "name": {
+                "curseforge": "Skyblock Builder"
+            },
+            "id": {
+                "curseforge": "446691"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "SkyblockBuilder-1.20.1-5.1.34.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9908/465/SkyblockBuilder-1.20.1-5.1.34.jar",
+                    "id": "9908465",
+                    "parent_id": "446691",
+                    "hashes": {
+                        "sha1": "af63f554be028f2b3bdab3c40470c16823205851",
+                        "md5": "c325b02d55216f953f951d5b183d6f52"
+                    },
+                    "required_dependencies": [
+                        "412525"
+                    ],
+                    "size": 459002,
+                    "date_published": "2026-11-29T15:09:09.513Z"
                 }
             ]
         },
