@@ -18,12 +18,36 @@
   "spawn": null,
   
   "spawns": {
-    "default": {
-      "east": [],
-      "west": [],
+    "sunlit_temple": {
       "north": [],
+      "east": [],
+      "south": [],
+      "west": [
+        [ 31, 14, 20 ]
+      ]
+    },
+    "classic": {
+      "north": [],
+      "east": [],
       "south": [
         [ 6, 3, 5 ]
+      ],
+      "west": []
+    },
+    "skullblock": {
+      "north": [],
+      "east": [],
+      "south": [
+        [ 0, 2, 0 ]
+      ],
+      "west": []
+    },
+    "fishblock": {
+      "north": [],
+      "east": [],
+      "south": [],
+      "west": [
+        [ 13, 10, 7 ]
       ]
     }
   },
@@ -50,11 +74,28 @@
   // The list of templates being available. The first entry is the default template.
   "templates": [
     {
-      "name": "default",
-      "file": "default.nbt",
-      "spawns": "default",
-      "surroundingBlocks": "default",
-      "spreads": "default"
+      "name": "Sunlit Temple",
+      "desc": "A temple fit for a sun god. Difficulty: Easy",
+      "file": "sunlit_temple.nbt",
+      "spawns": "sunlit_temple"
+    },
+    {
+      "name": "Classic",
+      "desc": "The classic Minecraft Skyblock start. Difficulty: Normal",
+      "file": "classic.nbt",
+      "spawns": "classic"
+    },
+    {
+      "name": "Fishblock",
+      "desc": "A fishcation! Comes with a Fish Pond, Fishing Rod, Haruna invitation, and river/ocean biome cupcakes. Difficulty: Hard",
+      "file": "fishblock.nbt",
+      "spawns": "fishblock"
+    },
+    {
+      "name": "Skullblock",
+      "desc": "Nothing but a Skull Cavern teleporter. Difficulty: Hard?",
+      "file": "skullblock.nbt",
+      "spawns": "skullblock"
     }
   ]
 }
