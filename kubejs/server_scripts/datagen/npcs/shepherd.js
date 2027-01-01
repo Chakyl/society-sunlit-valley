@@ -77,7 +77,7 @@ if (global.RUN_NPC_DIALOG_DATAGEN) {
         ["Caroline is a sucker for goat cheese.", "Don't mention I said that! I want to know more secrets..."],
         ["Leon has sewing supplies stocked at the market.", "Let me know if you need lessons!"],
         ["Caroline has some expensive taste.", "Most people don't have an eye for proper merino wool."],
-        ["Your hands are so calloused!", "Let me take a look later, I have a serum made from sheeps milk that will help."],
+        ["Your hands are so calloused!", "Let me take a look later, I have a serum made from sheep milk that will help."],
         ["Do you ever think about what our animals dream about?"],
         ["Someone like you could really use some pets.", "I bet it gets lonely over where you are."],
       ],

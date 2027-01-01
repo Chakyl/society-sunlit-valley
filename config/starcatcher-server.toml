@@ -155,3 +155,66 @@
 	natural_spawning_max_rarity = "UNCOMMON"
 	#Right clicking targeted bait throws it, with a chance to spawn its fish when it lands on water or lava
 	enable_targeted_bait_throwing = true
+	#Naturally spawned fish drop a Starcaught Fish when killed, instead of the actual fish
+	natural_spawning_drop_starcaught_fish = false
+	#Naturally spawned fish have a random size and weight
+	natural_spawning_size_and_weight = false
+	#Biggest percentile naturally spawned fish can have, 0% is the biggest and heaviest, 50% is average
+	# Default: 50
+	# Range: 0 ~ 100
+	natural_spawning_max_size_and_weight = 50
+	#The % chance for naturally spawned fish to be golden, golden fish are always the biggest
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	natural_spawning_golden_chance = 1.0
+
+#Rewards for solving Mora Jai boxes
+[mora_jai]
+
+	#Duration of Angler's Might in seconds, 0 disables the effect
+	[mora_jai.anglers_might_duration]
+		# Default: 30
+		# Range: 0 ~ 3600
+		easy = 30
+		# Default: 120
+		# Range: 0 ~ 3600
+		medium = 120
+		# Default: 600
+		# Range: 0 ~ 3600
+		hard = 600
+
+	#Number of main loot rolls, 0 disables main rewards
+	[mora_jai.mora_jai_loot_rolls]
+		# Default: 1
+		# Range: 0 ~ 10
+		easy = 1
+		# Default: 1
+		# Range: 0 ~ 10
+		medium = 1
+		# Default: 1
+		# Range: 0 ~ 10
+		hard = 1
+
+	#Minimum number of extra loot rolls
+	[mora_jai.mora_jai_min_extra_rolls]
+		# Default: 1
+		# Range: 0 ~ 10
+		easy = 1
+		# Default: 1
+		# Range: 0 ~ 10
+		medium = 1
+		# Default: 2
+		# Range: 0 ~ 10
+		hard = 2
+
+	#Maximum number of extra loot rolls, at least the minimum
+	[mora_jai.mora_jai_max_extra_rolls]
+		# Default: 1
+		# Range: 0 ~ 10
+		easy = 1
+		# Default: 2
+		# Range: 0 ~ 10
+		medium = 2
+		# Default: 3
+		# Range: 0 ~ 10
+		hard = 3

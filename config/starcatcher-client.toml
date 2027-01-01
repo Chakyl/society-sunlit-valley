@@ -142,3 +142,8 @@
 	sort = "CAUGHT_UP"
 	#If enabled the new fish notifications will be removed when hovering on the index, instead of only when visiting the specific fish entry
 	remove_notif_on_hover = true
+
+#Accessibility settings
+[accessibility]
+	#Shows an icon for each color on the tiles of mora jai boxes
+	mora_jai_icons = true

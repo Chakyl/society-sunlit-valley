@@ -10,6 +10,8 @@
 	bob_upgrade = 0.8
 	#Renders an exclamation mark above harvestable machines
 	render_harvestable_indicator = true
+	#Makes machines bob whilst working, turning it off improves performance
+	bob_enabled = true
 
 #Extra lines on item tooltips
 [tooltips]

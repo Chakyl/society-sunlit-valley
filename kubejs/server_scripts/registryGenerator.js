@@ -61,7 +61,7 @@ let dishes = [
     { dish: "nomansland:cooked_frog_leg", ingredients: ["nomansland:frog_leg"], cookedCount: 1, type: "smoker" },
     // Witch Stew, needs Cauldron?
     { dish: "nomansland:pot_of_witch_stew", ingredients: ["#c:fish", "nomansland:frog_leg", "nomansland:duckweed", "#c:mushrooms", "farmersdelight:onion"], cookedCount: 1, type: "cooking_pot" },
-    { dish: "nomansland:bowl_of_witch_stew", ingredients: ["nomansland:pot_of_witch_stew"], cookedCount: 4, type: "feast" },
+    { dish: "nomansland:witch_stew", ingredients: ["nomansland:pot_of_witch_stew"], cookedCount: 4, type: "feast" },
     // Buffalo - Beef
     { dish: "meadow:cooked_buffalo_meat", ingredients: ["meadow:raw_buffalo_meat"], cookedCount: 1, type: "smoker" },
     { dish: "meadow:roasted_buffalo_ham", ingredients: ["meadow:raw_buffalo_meat", "meadow:raw_buffalo_meat", "meadow:raw_buffalo_meat", "meadow:alpine_salt", "minecraft:potato", "minecraft:carrot"], cookedCount: 2, type: "cooking_pot" },
@@ -386,7 +386,10 @@ ServerEvents.generateData('after_mods', (e) => {
         }
         if (crop.brokenBlock) data.values[crop.brokenBlock] = global.getSaleData(Math.round(crop.value / 9), [])
         if (crop.products.includes("preserves")) data.values[`society:${crop.item.path}_preserves`] = global.getSaleData(calculatePreservesValue(crop.value), [])
-        if (crop.products.includes("wine") && crop.wine) data.values[crop.wine] = global.getSaleData(calculateWineValue(crop.value), ["wine"])
+        if (crop.products.includes("wine") && crop.wine) {
+            data.values[crop.wine] = global.getSaleData(calculateWineValue(crop.value), ["wine"]);
+            cozyCafeDishGenerator(crop.wine, calculateWineValue(crop.value), "artisan", "drink");
+        }
         if (crop.products.includes("pickle")) data.values[crop.pickle ? crop.pickle : `society:pickled_${crop.item.path}`] = global.getSaleData(calculatePickleValue(crop.value), [])
         if (crop.products.includes("dried")) data.values[crop.dried ? crop.dried : `society:dried_${crop.item == "nomansland:shelf_mushroom" ? "saddle_mushroom" : crop.item.path}`] = global.getSaleData(calculateDriedValue(crop.value), [])
     })
@@ -474,6 +477,7 @@ ServerEvents.generateData('after_mods', (e) => {
         data.values[fish.item] = global.getSaleData(fish.value, [])
         let mappedItemName = global.getFishMappedItemName(fish.item);
         data.values[`society:smoked_${mappedItemName}`] = global.getSaleData(calculateSmokeFishedValue(fish.value), [])
+        cozyCafeDishGenerator(`society:smoked_${mappedItemName}`, calculateSmokeFishedValue(fish.value), "artisan");
     })
     // Dish Calculation very last probably idk
     for (const { dish, ingredients, cookedCount, type } of dishes) {
@@ -481,6 +485,7 @@ ServerEvents.generateData('after_mods', (e) => {
         if (isNaN(value)) console.log(`[SELLING BIN CALC ERROR]: NAN found for cooked dish ${dish}`)
         else data.values[dish] = global.getSaleData(value, []);
         foodMap.set(dish, value);
+        cozyCafeDishGenerator(dish, value, "artisan");
     }
     e.json('selling_bin:data_maps/item/selling_bin_value.json', data)
 })
@@ -659,3 +664,47 @@ LootJS.lootTables((e) => {
         }
     })
 });
+
+// Cozy cafe stuff is datagen'd in files. Yeah it's odd to mix virtual and file datapacks but w/e
+
+const blacklist = ['herbalbrews:dried_green_tea', 'unusualfishmod:raw_aero_mono_stick', 'herbalbrews:dried_black_tea', 'herbalbrews:dried_oolong_tea'];
+const dessertBlacklist = ['veggiesdelight:sweet_potato_pancakes', 'farmersdelight:shepherds_pie_block', 'farmersdelight:honey_glazed_ham', 'farmersdelight:honey_glazed_ham_block', 'farmersdelight:shepherds_pie'];
+
+let cozyCafeDishGenerator = (dish, value, productType, categoryOverride) => {
+    if (!global.RUN_DATAGEN) return;
+    if (blacklist.includes(dish)) return;
+    let category = "main";
+    if (!dessertBlacklist.includes(dish)) {
+        ['misslilitu_biscuit', 'icecream', "popsicle", "jam", "tart", "sorbet", "muffin", "candy", "candied", "pie", "cake", "Slice of", "cookie", "pudding", "jam", "jelly", "sweet", "tart", "chocolate", "snow", "gateau", "custard", "honey"].forEach((keyword) => {
+            if (dish.path.includes(keyword)) category = "dessert"
+        });
+    }
+    ["bottle", "drink", "cocktail", "eggnog", "coffee", "latte", "shake", "_tea", "water", "juice", "cider", "hot_cocoa"].forEach((keyword) => {
+        if (dish.path.includes(keyword)) category = "drink"
+    });
+
+
+    let bottleDrink = ['create:builders_tea', "herbalbrews:green_tea", "herbalbrews:black_tea", "herbalbrews:hibiscus_tea", "herbalbrews:lavender_tea", "herbalbrews:coffee", "herbalbrews:milk_coffee", "herbalbrews:rooibos_tea", "herbalbrews:oolong_tea", "herbalbrews:yerba_mate_tea", "herbalbrews:cinnamon_coffee", "herbalbrews:hazelnut_coffee", "herbalbrews:chai_tea"];
+    let bowlFood = [];
+    let modid = dish.split(':')[0];
+    let finalizedPrice = Math.round(value * 1.5);
+    let menuJson = {};
+
+    menuJson.item = dish;
+    menuJson.category = categoryOverride || category;
+    menuJson.price = finalizedPrice;
+    menuJson.mult_attribute = productType;
+    menuJson.flavors = [];
+    menuJson.themes = [];
+    if (bottleDrink.includes(dish)) menuJson.bottle_drink = true;
+    if (bowlFood.includes(dish)) menuJson.bowl_food = true;
+    if (Item.of(dish).hasTag('society:wine')) {
+        menuJson.bottle_drink = true;
+        menuJson.bottle = "kaleidoscope_tavern:empty_bottle"
+    }
+    try {
+        JsonIO.write(`kubejs/data/cozycafe/menu/${modid}/${dish.split(":")[1]}.json`, menuJson);
+    } catch (err) {
+        console.error(`Failed to write JSON for ${modid}: ${err}`);
+    }
+}

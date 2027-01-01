@@ -53,3 +53,14 @@ farmland_config = []
 	# Default: 3
 	# Range: > 0
 	max_natural_loot_quality_level = 3
+
+[Growth]
+	#Quality crops which place additional blocks (e.g. stems placing melons, sugar cane growing upwards) pass their quality on - if the chance fails the quality is lowered by one level
+	#Chance to keep the quality when the new block is directly next to the crop (e.g. melon, sugar cane, tomato vine)
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	growth_retain_chance = 1.0
+	#Chance to keep the quality when the new block is further away from the crop (e.g. wild crops spreading through bone meal)
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	spread_retain_chance = 0.25
