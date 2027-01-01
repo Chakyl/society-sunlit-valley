@@ -11,6 +11,10 @@
 				{
 					"id": "minecraft:pink_petals",
 					"count": 16
+				},
+				{
+					"id": "windswept:yellow_petals",
+					"count": 16
 				}
 			]
 		},
@@ -18,16 +22,8 @@
 			"population": 5,
 			"requested_items": [
 				{
-					"id": "minecraft:zombie_head",
-					"count": 1
-				},
-				{
-					"id": "minecraft:bone",
-					"count": 16
-				},
-				{
-					"id": "kaleidoscope_tavern:vodka",
-					"count": 1
+					"id": "fertileflowerbeds:wooden_flower_bed",
+					"count": 4
 				}
 			]
 		},
@@ -35,7 +31,7 @@
 			"population": 7,
 			"requested_items": [
 				{
-					"id": "kaleidoscope_tavern:vodka",
+					"id": "society:perfect_cherry",
 					"count": 1
 				}
 			]
@@ -45,18 +41,26 @@
 		{
 			"min_population": 4,
 			"drop": {
-				"id": "create:experience_nugget",
-				"count": 64
+				"id": "orchard:cherry",
+				"count": 4
 			},
-			"chance": 0.64
+			"chance": 0.34
 		},
 		{
 			"min_population": 6,
 			"drop": {
-				"id": "create:experience_block",
-				"count": 8
+				"id": "fertileflowerbeds:wooden_flower_bed",
+				"count": 1
 			},
-			"chance": 0.32
+			"chance": 0.14
+		},
+		{
+			"min_population": 8,
+			"drop": {
+				"id": "society:perfect_cherry",
+				"count": 1
+			},
+			"chance": 0.07
 		}
 	]
 }

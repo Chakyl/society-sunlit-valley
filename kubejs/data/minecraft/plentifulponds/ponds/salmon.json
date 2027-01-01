@@ -9,15 +9,15 @@
 			"population": 3,
 			"requested_items": [
 				{
-					"id": "meadow:pine_log",
-					"count": 64
-				},
-				{
-					"id": "society:salmonberry",
-					"count": 16
-				},
-				{
 					"id": "meadow:alpine_poppy",
+					"count": 3
+				},
+				{
+					"id": "meadow:saxifrage",
+					"count": 3
+				},
+				{
+					"id": "meadow:eriophorum",
 					"count": 3
 				}
 			]
@@ -43,15 +43,15 @@
 			"population": 7,
 			"requested_items": [
 				{
-					"id": "society:mossberry",
+					"id": "society:salmonberry",
 					"count": 16
 				},
 				{
-					"id": "society:mossberry_preserves",
+					"id": "society:salmonberry_preserves",
 					"count": 4
 				},
 				{
-					"id": "society:dried_mossberry",
+					"id": "society:dried_salmonberry",
 					"count": 2
 				}
 			]
@@ -77,8 +77,8 @@
 		{
 			"min_population": 8,
 			"drop": {
-				"id": "society:mossberry",
-				"count": 3
+				"id": "society:salmonberry",
+				"count": 16
 			},
 			"chance": 0.82
 		}

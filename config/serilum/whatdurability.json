@@ -6,6 +6,6 @@
 	},
 	"itemsWithDurability": {
 		"//": "Items that keep their durability, separated by a comma. Item tags work too, starting with a '#'. For example: 'minecraft:elytra,#minecraft:trimmable_armor'. When the mod is installed on a server, the list of the server is used.",
-		"value": ""
+		"value": "#society:has_durability"
 	}
 }

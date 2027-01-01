@@ -542,9 +542,9 @@ if (global.RUN_DATAGEN) {
                     {
                         population: 3,
                         requestedItems: [
-                            { item: "meadow:pine_log", count: 64 },
-                            { item: "society:salmonberry", count: 16 },
                             { item: "meadow:alpine_poppy", count: 3 },
+                            { item: 'meadow:saxifrage', count: 3 },
+                            { item: 'meadow:eriophorum', count: 3 },
                         ],
                     },
                     {
@@ -558,9 +558,9 @@ if (global.RUN_DATAGEN) {
                     {
                         population: 7,
                         requestedItems: [
-                            { item: "society:mossberry", count: 16 },
-                            { item: "society:mossberry_preserves", count: 4 },
-                            { item: "society:dried_mossberry", count: 2 },
+                            { item: "society:salmonberry", count: 16 },
+                            { item: "society:salmonberry_preserves", count: 4 },
+                            { item: "society:dried_salmonberry", count: 2 },
                         ],
                     },
                 ],
@@ -579,8 +579,114 @@ if (global.RUN_DATAGEN) {
                     },
                     {
                         minPopulation: 8,
+                        item: "society:salmonberry",
+                        count: 16,
+                        chance: 0.82,
+                    },
+                ],
+            },
+        ],
+        [
+            "starcatcher:mossfin",
+            {
+                quests: [
+                    {
+                        population: 3,
+                        requestedItems: [
+                            { item: 'minecraft:moss_block', count: 64 },
+                            { item: 'starcatcher:mossy_boot', count: 1 },
+                            { item: "meadow:alpine_poppy", count: 3 },
+                        ],
+                    },
+                    {
+                        population: 5,
+                        requestedItems: [
+                            { item: 'society:mossy_fishing_crate', count: 1 },
+                            { item: 'windswept:moss_campion', count: 4 },
+                            { item: 'society:black_sheet', count: 4 }
+                        ],
+                    },
+                    {
+                        population: 7,
+                        requestedItems: [
+                            { item: "society:mossberry", count: 16 },
+                            { item: "society:mossberry_preserves", count: 4 },
+                            { item: "society:dried_mossberry", count: 2 },
+                        ],
+                    },
+                ],
+                additionalRewards: [
+                    {
+                        minPopulation: 4,
+                        item: 'minecraft:moss_block',
+                        count: 64,
+                        chance: 0.68,
+                    },
+                    {
+                        minPopulation: 6,
+                        item: 'windswept:dry_moss_block',
+                        count: 64,
+                        chance: 0.32,
+                    },
+                    {
+                        minPopulation: 7,
+                        item: 'nomansland:beard_moss',
+                        count: 4,
+                        chance: 0.16,
+                    },
+                    {
+                        minPopulation: 8,
                         item: "society:mossberry",
                         count: 3,
+                        chance: 0.82,
+                    },
+                ],
+            },
+        ],
+        [
+            "starcatcher:shadowfin",
+            {
+                quests: [
+                    {
+                        population: 3,
+                        requestedItems: [
+                            { item: 'minecraft:moss_block', count: 64 },
+                            { item: 'starcatcher:mossy_boot', count: 1 },
+                            { item: "meadow:alpine_poppy", count: 3 },
+                        ],
+                    },
+                    {
+                        population: 5,
+                        requestedItems: [
+                            { item: 'society:mossy_fishing_crate', count: 1 },
+                            { item: 'windswept:moss_campion', count: 4 },
+                            { item: "society:mossberry", count: 16 },
+                        ],
+                    },
+                    {
+                        population: 7,
+                        requestedItems: [
+                            { item: 'society:black_sheet', count: 4 }
+                        ],
+                    },
+                ],
+                additionalRewards: [
+                    {
+                        minPopulation: 4,
+                        item: 'darkerdepths:darkslate',
+                        count: 64,
+                        chance: 0.68,
+                    },
+                    {
+                        minPopulation: 6,
+                        item: 'oreganized:dark_grimstone_spyre_block',
+                        count: 64,
+                        chance: 0.32,
+                    },
+                    {
+                        minPopulation: 8,
+                        item: 'society:black_sheet',
+                        count: 4,
                         chance: 0.82,
                     },
                 ],
@@ -636,7 +742,7 @@ if (global.RUN_DATAGEN) {
             },
         ],
         [
-            'starcatcher:pale_carp',
+            'starcatcher:carpenjoe',
             {
                 max_population: 10,
                 max_roe: 2,
@@ -778,7 +884,7 @@ if (global.RUN_DATAGEN) {
         ],
         [
             // TODO
-            'starcatcher:petal_bass',
+            "starcatcher:hollowbelly_darter",
             {
                 quests: [
                     {
@@ -812,6 +918,53 @@ if (global.RUN_DATAGEN) {
                         item: "create:experience_block",
                         count: 8,
                         chance: 0.32,
+                    },
+                ],
+            },
+        ],
+        [
+            'starcatcher:petal_bass',
+            {
+                quests: [
+                    {
+                        population: 3,
+                        requestedItems: [
+                            { item: 'minecraft:pink_petals', count: 16 },   
+                            { item: 'windswept:yellow_petals', count: 16 }
+
+                        ],
+                    },
+                    {
+                        population: 5,
+                        requestedItems: [
+                            { item: 'fertileflowerbeds:wooden_flower_bed', count: 4 },
+                        ],
+                    },
+                    {
+                        population: 7,
+                        requestedItems: [
+                            { item: 'society:perfect_cherry', count: 1 },
+                        ],
+                    },
+                ],
+                additionalRewards: [
+                    {
+                        minPopulation: 4,
+                        item: 'orchard:cherry',
+                        count: 4,
+                        chance: 0.34,
+                    },                    
+                    {
+                        minPopulation: 6,
+                        item: 'fertileflowerbeds:wooden_flower_bed',
+                        count: 1,
+                        chance: 0.14,
+                    },
+                    {
+                        minPopulation: 8,
+                        item: 'society:perfect_cherry',
+                        count: 1,
+                        chance: 0.07,
                     },
                 ],
             },
@@ -1300,20 +1453,21 @@ if (global.RUN_DATAGEN) {
                     {
                         population: 3,
                         requestedItems: [
-                            { item: "minecraft:wither_skeleton_skull", count: 1 },
-                            { item: "minecraft:skeleton_skull", count: 1 },
+                            { item: "minecraft:big_dripleaf", count: 4 },
+                            { item: "minecraft:small_dripleaf", count: 4 },
+                            { item: 'society:cave_carrot', count: 8 },
                         ],
                     },
                     {
                         population: 5,
                         requestedItems: [
-                            { item: "society:prismatic_shard", count: 1 },
-                            { item: "minecraft:netherite_scrap", count: 16 },
+                            { item: "minecraft:decorated_pot", count: 4 },
+                            { item: 'culturaldelights:fried_potato', count: 16 },
                         ],
                     },
                     {
                         population: 7,
-                        requestedItems: [{ item: "society:omni_geode", count: 32 }],
+                        requestedItems: [{ item: 'starcatcher:dripstone_bobber', count: 1 }],
                     },
                 ],
                 additionalRewards: [
@@ -1331,9 +1485,9 @@ if (global.RUN_DATAGEN) {
                     },
                     {
                         minPopulation: 8,
-                        item: "society:omni_geode",
+                        item: "starcatcher:dripstone_bait",
                         count: 4,
-                        chance: 0.22,
+                        chance: 0.82,
                     },
                 ],
             },
@@ -1378,7 +1532,7 @@ if (global.RUN_DATAGEN) {
                     },
                     {
                         minPopulation: 8,
-                        item: "society:placeholder", // Typewriter
+                        item: "society:placeholder", 
                         count: 1,
                         chance: 0.08,
                     },
@@ -1392,49 +1546,38 @@ if (global.RUN_DATAGEN) {
                     {
                         population: 3,
                         requestedItems: [
-                            { item: "create:raw_zinc", count: 16 },
-                            { item: "create:zinc_ingot", count: 48 },
+                            { item: "minecraft:emerald", count: 4 },
+                            { item: 'society:hops_seeds', count: 16 },
                         ],
                     },
                     {
                         population: 5,
                         requestedItems: [
-                            {
-                                item: "society:placeholder", // Mechanical Extruder
-                                count: 1,
-                            },
-                            { item: "create:brass_ingot", count: 16 },
-                            { item: "windswept:ginger_root", count: 30 },
+                            { item: "vintagedelight:peanut", count: 32 },
+                            { item: "orchard:hazelnut", count: 4 }, 
                         ],
                     },
                     {
                         population: 7,
                         requestedItems: [
-                            { item: "society:furniture_box", count: 1 },
-                            { item: "society:battery", count: 4 },
-                            { item: "society:canvas", count: 16 },
+                            { item: "society:hazelnut_ella", count: 1 }, 
+                            { item: "vintagedelight:magic_peanut", count: 1 },
                         ],
                     },
                 ],
                 additionalRewards: [
                     {
                         minPopulation: 4,
-                        item: "minecraft:granite",
-                        count: 64,
-                        chance: 0.69,
+                        item: "minecraft:emerald",
+                        count: 4,
+                        chance: 0.34,
                     },
                     {
                         minPopulation: 6,
-                        item: "create:brass_ingot",
-                        count: 2,
-                        chance: 0.22,
-                    },
-                    {
-                        minPopulation: 8,
-                        item: "furniture:display",
-                        count: 1,
-                        chance: 0.16,
-                    },
+                        item: 'nomansland:walnuts',
+                        count: 8,
+                        chance: 0.72,
+                    }
                 ],
             },
         ],
@@ -1445,23 +1588,21 @@ if (global.RUN_DATAGEN) {
                     {
                         population: 3,
                         requestedItems: [
-                            { item: "create:raw_zinc", count: 48 },
+                            { item: 'nomansland:aconite', count: 4 },
                             { item: "society:truffle_oil", count: 1 },
-                            { item: "minecraft:diamond", count: 8 },
                         ],
                     },
                     {
                         population: 5,
                         requestedItems: [
-                            { item: "minecraft:diamond", count: 32 },
-                            { item: "create:zinc_block", count: 48 },
-                            { item: "society:truffle_tea", count: 8 },
+                            { item: "minecraft:diamond", count: 16 }
                         ],
                     },
                     {
                         population: 7,
                         requestedItems: [
                             { item: "quark:diamond_heart", count: 1 },
+                            { item: "society:truffle_tea", count: 8 },
                             { item: "plentifulponds:oceanite", count: 1 },
                         ],
                     },
@@ -1470,7 +1611,7 @@ if (global.RUN_DATAGEN) {
                     {
                         minPopulation: 4,
                         item: "create:raw_zinc",
-                        count: 48,
+                        count: 8,
                         chance: 0.44,
                     },
                     {
@@ -1534,44 +1675,42 @@ if (global.RUN_DATAGEN) {
                     {
                         population: 3,
                         requestedItems: [
-                            { item: "minecraft:emerald", count: 4 },
-                            { item: 'society:hops_seeds', count: 16 },
+                            { item: 'minecraft:spore_blossom', count: 4 },
+                            { item: "minecraft:big_dripleaf", count: 4 },
+                            { item: "minecraft:small_dripleaf", count: 4 },
                         ],
                     },
                     {
                         population: 5,
                         requestedItems: [
-                            { item: "vintagedelight:peanut", count: 32 },
-                            { item: "society:placeholder", count: 4 }, // Hazelnut
+                            { item: 'culturaldelights:oven', count: 1 },
+                            { item: 'nomansland:resin', count: 4 }, 
                         ],
                     },
                     {
                         population: 7,
-                        requestedItems: [
-                            { item: "society:placeholder", count: 1 }, // Hazelnut Ella
-                            { item: "society:jade", count: 1 },
-                            { item: "vintagedelight:magic_peanut", count: 1 },
-                        ],
+                        requestedItems: [{ item: 'starcatcher:leaf_bobber', count: 1 }],
                     },
                 ],
                 additionalRewards: [
+
                     {
                         minPopulation: 4,
-                        item: "minecraft:emerald",
+                        item: 'minecraft:clay',
                         count: 32,
-                        chance: 0.34,
+                        chance: 0.29,
                     },
                     {
                         minPopulation: 6,
-                        item: "society:malachite",
-                        count: 1,
-                        chance: 0.22,
+                        item: 'nomansland:resin',
+                        count: 8,
+                        chance: 0.41,
                     },
                     {
                         minPopulation: 8,
-                        item: "society:jade",
-                        count: 1,
-                        chance: 0.22,
+                        item: "starcatcher:lush_bait",
+                        count: 4,
+                        chance: 0.82,
                     },
                 ],
             },
@@ -2447,9 +2586,9 @@ if (global.RUN_DATAGEN) {
                     {
                         population: 7,
                         requestedItems: [
-                            { item: 'starcatcher:pearl', count: 16 },
+                            { item: 'starcatcher:pearl', count: 1 },
                             { item: "society:placeholder", count: 64 }, // Coral Fragments
-                            { item: "plentifulponds:oceanite_cluster", count: 1 },
+                            { item: "plentifulponds:oceanite", count: 1 },
                         ],
                     },
                 ],
@@ -3166,7 +3305,7 @@ if (global.RUN_DATAGEN) {
                     {
                         population: 3,
                         requestedItems: [
-                            { item: "society:aged_whiskey_lilitusinglemalt", count: 8 },
+                            { item: 'kaleidoscope_tavern:whiskey', count: 8 },
                         ],
                     },
                     {
@@ -3189,7 +3328,7 @@ if (global.RUN_DATAGEN) {
                 additionalRewards: [
                     {
                         minPopulation: 4,
-                        item: "brewery:whiskey_lilitusinglemalt",
+                        item: 'kaleidoscope_tavern:whiskey',
                         count: 4,
                         chance: 0.34,
                     },
@@ -3454,10 +3593,63 @@ if (global.RUN_DATAGEN) {
                 ],
             },
         ],
+        [
+            'starcatcher:brassgill',
+            {
+                quests: [
+                    {
+                        population: 3,
+                        requestedItems: [
+                            { item: 'create:large_cogwheel', count: 16 },
+                            { item: 'create:gearbox', count: 4 },
+                        ],
+                    },
+                    {
+                        population: 5,
+                        requestedItems: [
+                            { item: "create:brass_ingot", count: 16 },
+                            { item: "windswept:ginger_root", count: 30 },
+                        ],
+                    },
+                    {
+                        population: 7,
+                        requestedItems: [
+                            { item: "society:furniture_box", count: 1 },
+                            { item: "society:battery", count: 4 },
+                            { item: "society:canvas", count: 16 },
+                        ],
+                    },
+                ],
+                additionalRewards: [
+                    {
+                        minPopulation: 4,
+                        item: "minecraft:granite",
+                        count: 64,
+                        chance: 0.69,
+                    },
+                    {
+                        minPopulation: 6,
+                        item: "create:brass_ingot",
+                        count: 2,
+                        chance: 0.22,
+                    },
+                    {
+                        minPopulation: 8,
+                        item: "furniture:display",
+                        count: 1,
+                        chance: 0.16,
+                    },
+                ],
+            },
+        ],
     ]);
 
     let fishRoeMapping = [
         { item: "crittersandcompanions:koi_fish", hex: "#ef7639" },
+        { item: "minecraft:cod", hex: "#cdb695" },
+        { item: "minecraft:pufferfish", hex: "#f9b00a" }, // TODO
+        { item: "minecraft:salmon", hex: "#f77673" },
+        { item: "minecraft:tropical_fish", hex: "#f17226" }, // TODO
         { item: "culturaldelights:squid", hex: "#6f8697" },
         { item: "culturaldelights:glow_squid", hex: "#a3fcca" },
         { item: "starcatcher:blue_herring", hex: "#9fd9ea" },
@@ -3470,28 +3662,28 @@ if (global.RUN_DATAGEN) {
         { item: "starcatcher:sludge_catfish", hex: "#824545" },
         { item: "unusualfishmod:raw_beaked_herring", hex: "#7ffae5" },
         { item: "unusualfishmod:raw_blind_sailfin", hex: "#e6bfa8" },
+        { item: "starcatcher:bigeye_tuna", hex: "#dacfeb" },
+        { item: "starcatcher:deepjaw_herring", hex: "#d8d2e5" },
+        { item: "starcatcher:dripfin", hex: "#c19693" },
+        { item: "starcatcher:hollowbelly_darter", hex: "#a1f95b" }, 
+        { item: "starcatcher:lush_pike", hex: "#d9fc78" },
+        { item: "starcatcher:mirage_carp", hex: "#dbdbad" },
+        { item: "starcatcher:mossfin", hex: "#75ad5f" },
+        { item: "starcatcher:rainfin", hex: "#d8c7c2" }, // TODO
+        { item: "starcatcher:redscaled_tuna", hex: "#fc7272" },
+        { item: "starcatcher:shadowfin", hex: "#4b7364" }, // TODO
+        { item: "starcatcher:agave_bream", hex: "#f3a595" },
+        { item: "starcatcher:carpenjoe", hex: "#fcc19d" }, 
+        { item: "starcatcher:downfall_bream", hex: "#d8c7c2" }, // TODO
+        { item: "starcatcher:dusktail_snapper", hex: "#f29b60" },
+        { item: "starcatcher:shroomfish", hex: "#af2c2c" },
+        { item: "starcatcher:blue_crystal_fin", hex: "#cdeafc" },
         // TODO
-        { item: "starcatcher:bigeye_tuna", hex: "#999999" },
-        { item: "starcatcher:deepjaw_herring", hex: "#999999" },
-        { item: "starcatcher:dripfin", hex: "#999999" },
-        { item: "starcatcher:gold_fan", hex: "#999999" },
-        { item: "starcatcher:hollowbelly_darter", hex: "#999999" },
-        { item: "starcatcher:lightning_bass", hex: "#999999" },
-        { item: "starcatcher:lush_pike", hex: "#999999" },
-        { item: "starcatcher:mirage_carp", hex: "#999999" },
-        { item: "starcatcher:mossfin", hex: "#999999" },
-        { item: "starcatcher:shadowfin", hex: "#999999" },
-        { item: "starcatcher:agave_bream", hex: "#999999" },
-        { item: "starcatcher:carpenjoe", hex: "#999999" },
-        { item: "starcatcher:downfall_bream", hex: "#999999" },
-        { item: "starcatcher:dusktail_snapper", hex: "#999999" },
-        { item: "starcatcher:shroomfish", hex: "#999999" },
         { item: "starcatcher:crystalback_boreal", hex: "#999999" },
         { item: "starcatcher:frostgill_chub", hex: "#999999" },
         { item: "starcatcher:rose_siamese_fish", hex: "#999999" },
         { item: "starcatcher:sandtail", hex: "#999999" },
         { item: "starcatcher:sporefish", hex: "#999999" },
-        { item: "starcatcher:rainfin", hex: "#999999" },
         { item: "starcatcher:rockgill", hex: "#999999" },
         { item: "starcatcher:peakdweller", hex: "#999999" },
         { item: "starcatcher:ripple_catfish", hex: "#999999" },
@@ -3561,8 +3753,6 @@ if (global.RUN_DATAGEN) {
         { item: "starcatcher:drifting_bream", hex: "#999999" },
         { item: "starcatcher:mistback_chub", hex: "#999999" },
         { item: "starcatcher:crystalback_minnow", hex: "#999999" },
-        { item: "starcatcher:blue_crystal_fin", hex: "#999999" },
-        { item: "starcatcher:redscaled_tuna", hex: "#999999" },
         { item: "starcatcher:whiteveil", hex: "#999999" },
         { item: "starcatcher:yellowstone_fish", hex: "#999999" },
         { item: "starcatcher:vivid_moss", hex: "#999999" },
@@ -3578,21 +3768,18 @@ if (global.RUN_DATAGEN) {
         { item: "starcatcher:charfish", hex: "#999999" },
         { item: "starcatcher:voidbiter", hex: "#999999" },
 
-        { item: "minecraft:cod", hex: "#cdb695" },
-        { item: "minecraft:pufferfish", hex: "#f9b00a" },
-        { item: "minecraft:salmon", hex: "#f77673" },
-        { item: "minecraft:tropical_fish", hex: "#f17226" },
 
         { item: "unusualfishmod:raw_sneep_snorp", hex: "#19228e" },
+        { item: "unusualfishmod:raw_circus_fish", hex: "#9b3c2b" },
+        { item: "unusualfishmod:raw_sailor_barb", hex: "#bac990" }, // TODO
+        // TODO
         { item: "unusualfishmod:raw_picklefish", hex: "#6f7a41" },
         { item: "unusualfishmod:raw_forkfish", hex: "#9f9734" },
-        { item: "unusualfishmod:raw_sailor_barb", hex: "#bac990" },
         { item: "unusualfishmod:raw_demon_herring", hex: "#ec782f" },
         { item: "unusualfishmod:raw_triple_twirl_pleco", hex: "#415668" },
         { item: "unusualfishmod:raw_copperflame_anthias", hex: "#45c380" },
         { item: "unusualfishmod:raw_drooping_gourami", hex: "#a61377" },
         { item: "unusualfishmod:raw_duality_damselfish", hex: "#afb3b6" },
-        { item: "unusualfishmod:raw_circus_fish", hex: "#9b3c2b" },
         { item: "unusualfishmod:raw_frosty_fin", hex: "#91b2c8" },
         { item: "unusualfishmod:raw_aero_mono", hex: "#617c92" },
         { item: "unusualfishmod:raw_hatchetfish", hex: "#b43e5a" },
@@ -3600,6 +3787,10 @@ if (global.RUN_DATAGEN) {
         { item: "unusualfishmod:raw_bark_angelfish", hex: "#755838" },
         { item: "unusualfishmod:raw_amber_goby", hex: "#fcae2a" },
         { item: "unusualfishmod:raw_eyelash", hex: "#dc66a0" },
+        // Sunlit Lands
+        { item: "starcatcher:lightning_bass", hex: "#999999" },
+        // Legendary
+        { item: "starcatcher:gold_fan", hex: "#999999" },
     ];
 
     // TODO: Add water type
@@ -3744,3 +3935,24 @@ if (global.RUN_DATAGEN) {
     //     },
     //   ],
 }
+
+
+
+                    // {
+                    //     population: 3,
+                    //     requestedItems: [
+                    //         { item: "minecraft:wither_skeleton_skull", count: 1 },
+                    //         { item: "minecraft:skeleton_skull", count: 1 },
+                    //     ],
+                    // },
+                    // {
+                    //     population: 5,
+                    //     requestedItems: [
+                    //         { item: "society:prismatic_shard", count: 1 },
+                    //         { item: "minecraft:netherite_scrap", count: 16 },
+                    //     ],
+                    // },
+                    // {
+                    //     population: 7,
+                    //     requestedItems: [{ item: "society:omni_geode", count: 32 }],
+                    // },

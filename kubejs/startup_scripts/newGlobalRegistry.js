@@ -619,7 +619,6 @@ global.FISH = [
     { item: "starcatcher:dusktail_snapper", value: 24 },
     { item: "starcatcher:silverveil_perch", value: 32 },
     { item: "starcatcher:agave_bream", value: 40 },
-    { item: "starcatcher:pale_carp", value: 40 },
     { item: "starcatcher:hollowbelly_darter", value: 48 },
     { item: "starcatcher:petal_bass", value: 40 },
     { item: "minecraft:cod", value: 45 },
@@ -633,7 +632,7 @@ global.FISH = [
     { item: "starcatcher:redscaled_tuna", value: 80 },
     { item: "starcatcher:downfall_bream", value: 88 },
     { item: "minecraft:pufferfish", value: 92 },
-    { item: "starcatcher:carpenjoe", value: 96 },
+    { item: "starcatcher:carpenjoe", value: 40 },
     { item: "unusualfishmod:raw_forkfish", value: 96 },
     { item: "unusualfishmod:raw_frosty_fin", value: 96 },
     { item: "culturaldelights:squid", value: 100 },
@@ -642,6 +641,7 @@ global.FISH = [
     { item: "starcatcher:frostgill_chub", value: 120 },
     { item: "starcatcher:deepjaw_herring", value: 128 },
     { item: "unusualfishmod:raw_aero_mono", value: 128 },
+    { item: "starcatcher:mossfin", value: 136 },
     { item: "starcatcher:shadowfin", value: 136 },
     { item: "starcatcher:sludge_catfish", value: 144 },
     { item: "unusualfishmod:raw_bark_angelfish", value: 144 },
@@ -686,6 +686,8 @@ global.FISH = [
     { item: "starcatcher:deepslatefish", value: 200 },
     { item: "starcatcher:fossilized_angelfish", value: 256 },
     { item: "starcatcher:geode_eel", value: 324 },
+    // Skull Cavern
+    { item: "starcatcher:pale_carp", value: 40 },
     // NYI
     { item: "starcatcher:magma_fish", value: 408 },
     { item: "starcatcher:glowstone_pufferfish", value: 264 },

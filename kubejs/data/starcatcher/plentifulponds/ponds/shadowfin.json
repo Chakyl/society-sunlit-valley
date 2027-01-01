@@ -1,0 +1,78 @@
+{
+	"color": "#4b7364",
+	"fish": "starcatcher:shadowfin",
+	"max_population": 10,
+	"max_roe": 1,
+	"reproduction_rate": 2,
+	"quests": [
+		{
+			"population": 3,
+			"requested_items": [
+				{
+					"id": "minecraft:moss_block",
+					"count": 64
+				},
+				{
+					"id": "starcatcher:mossy_boot",
+					"count": 1
+				},
+				{
+					"id": "meadow:alpine_poppy",
+					"count": 3
+				}
+			]
+		},
+		{
+			"population": 5,
+			"requested_items": [
+				{
+					"id": "society:mossy_fishing_crate",
+					"count": 1
+				},
+				{
+					"id": "windswept:moss_campion",
+					"count": 4
+				},
+				{
+					"id": "society:mossberry",
+					"count": 16
+				}
+			]
+		},
+		{
+			"population": 7,
+			"requested_items": [
+				{
+					"id": "society:black_sheet",
+					"count": 4
+				}
+			]
+		}
+	],
+	"drops": [
+		{
+			"min_population": 4,
+			"drop": {
+				"id": "darkerdepths:darkslate",
+				"count": 64
+			},
+			"chance": 0.68
+		},
+		{
+			"min_population": 6,
+			"drop": {
+				"id": "oreganized:dark_grimstone_spyre_block",
+				"count": 64
+			},
+			"chance": 0.32
+		},
+		{
+			"min_population": 8,
+			"drop": {
+				"id": "society:black_sheet",
+				"count": 4
+			},
+			"chance": 0.82
+		}
+	]
+}

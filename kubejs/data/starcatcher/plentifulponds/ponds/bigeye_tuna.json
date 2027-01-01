@@ -1,5 +1,5 @@
 {
-	"color": "#999999",
+	"color": "#dacfeb",
 	"fish": "starcatcher:bigeye_tuna",
 	"max_population": 10,
 	"max_roe": 1,
@@ -9,16 +9,12 @@
 			"population": 3,
 			"requested_items": [
 				{
-					"id": "create:raw_zinc",
-					"count": 48
+					"id": "nomansland:aconite",
+					"count": 4
 				},
 				{
 					"id": "society:truffle_oil",
 					"count": 1
-				},
-				{
-					"id": "minecraft:diamond",
-					"count": 8
 				}
 			]
 		},
@@ -27,15 +23,7 @@
 			"requested_items": [
 				{
 					"id": "minecraft:diamond",
-					"count": 32
-				},
-				{
-					"id": "create:zinc_block",
-					"count": 48
-				},
-				{
-					"id": "society:truffle_tea",
-					"count": 8
+					"count": 16
 				}
 			]
 		},
@@ -45,6 +33,10 @@
 				{
 					"id": "quark:diamond_heart",
 					"count": 1
+				},
+				{
+					"id": "society:truffle_tea",
+					"count": 8
 				},
 				{
 					"id": "plentifulponds:oceanite",
@@ -58,7 +50,7 @@
 			"min_population": 4,
 			"drop": {
 				"id": "create:raw_zinc",
-				"count": 48
+				"count": 8
 			},
 			"chance": 0.44
 		},

@@ -1,0 +1,94 @@
+{
+	"color": "#75ad5f",
+	"fish": "starcatcher:mossfin",
+	"max_population": 10,
+	"max_roe": 1,
+	"reproduction_rate": 1,
+	"quests": [
+		{
+			"population": 3,
+			"requested_items": [
+				{
+					"id": "minecraft:moss_block",
+					"count": 64
+				},
+				{
+					"id": "starcatcher:mossy_boot",
+					"count": 1
+				},
+				{
+					"id": "meadow:alpine_poppy",
+					"count": 3
+				}
+			]
+		},
+		{
+			"population": 5,
+			"requested_items": [
+				{
+					"id": "society:mossy_fishing_crate",
+					"count": 1
+				},
+				{
+					"id": "windswept:moss_campion",
+					"count": 4
+				},
+				{
+					"id": "society:black_sheet",
+					"count": 4
+				}
+			]
+		},
+		{
+			"population": 7,
+			"requested_items": [
+				{
+					"id": "society:mossberry",
+					"count": 16
+				},
+				{
+					"id": "society:mossberry_preserves",
+					"count": 4
+				},
+				{
+					"id": "society:dried_mossberry",
+					"count": 2
+				}
+			]
+		}
+	],
+	"drops": [
+		{
+			"min_population": 4,
+			"drop": {
+				"id": "minecraft:moss_block",
+				"count": 64
+			},
+			"chance": 0.68
+		},
+		{
+			"min_population": 6,
+			"drop": {
+				"id": "windswept:dry_moss_block",
+				"count": 64
+			},
+			"chance": 0.32
+		},
+		{
+			"min_population": 7,
+			"drop": {
+				"id": "nomansland:beard_moss",
+				"count": 4
+			},
+			"chance": 0.16
+		},
+		{
+			"min_population": 8,
+			"drop": {
+				"id": "society:mossberry",
+				"count": 3
+			},
+			"chance": 0.82
+		}
+	]
+}

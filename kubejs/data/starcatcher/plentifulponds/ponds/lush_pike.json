@@ -1,5 +1,5 @@
 {
-	"color": "#999999",
+	"color": "#d9fc78",
 	"fish": "starcatcher:lush_pike",
 	"max_population": 10,
 	"max_roe": 1,
@@ -9,12 +9,16 @@
 			"population": 3,
 			"requested_items": [
 				{
-					"id": "minecraft:emerald",
+					"id": "minecraft:spore_blossom",
 					"count": 4
 				},
 				{
-					"id": "society:hops_seeds",
-					"count": 16
+					"id": "minecraft:big_dripleaf",
+					"count": 4
+				},
+				{
+					"id": "minecraft:small_dripleaf",
+					"count": 4
 				}
 			]
 		},
@@ -22,11 +26,11 @@
 			"population": 5,
 			"requested_items": [
 				{
-					"id": "vintagedelight:peanut",
-					"count": 32
+					"id": "culturaldelights:oven",
+					"count": 1
 				},
 				{
-					"id": "society:placeholder",
+					"id": "nomansland:resin",
 					"count": 4
 				}
 			]
@@ -35,15 +39,7 @@
 			"population": 7,
 			"requested_items": [
 				{
-					"id": "society:placeholder",
-					"count": 1
-				},
-				{
-					"id": "society:jade",
-					"count": 1
-				},
-				{
-					"id": "vintagedelight:magic_peanut",
+					"id": "starcatcher:leaf_bobber",
 					"count": 1
 				}
 			]
@@ -53,26 +49,26 @@
 		{
 			"min_population": 4,
 			"drop": {
-				"id": "minecraft:emerald",
+				"id": "minecraft:clay",
 				"count": 32
 			},
-			"chance": 0.34
+			"chance": 0.29
 		},
 		{
 			"min_population": 6,
 			"drop": {
-				"id": "society:malachite",
-				"count": 1
+				"id": "nomansland:resin",
+				"count": 8
 			},
-			"chance": 0.22
+			"chance": 0.41
 		},
 		{
 			"min_population": 8,
 			"drop": {
-				"id": "society:jade",
-				"count": 1
+				"id": "starcatcher:lush_bait",
+				"count": 4
 			},
-			"chance": 0.22
+			"chance": 0.82
 		}
 	]
 }

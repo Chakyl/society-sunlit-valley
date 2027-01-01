@@ -1,5 +1,5 @@
 {
-	"color": "#999999",
+	"color": "#c19693",
 	"fish": "starcatcher:dripfin",
 	"max_population": 10,
 	"max_roe": 1,
@@ -9,12 +9,16 @@
 			"population": 3,
 			"requested_items": [
 				{
-					"id": "minecraft:wither_skeleton_skull",
-					"count": 1
+					"id": "minecraft:big_dripleaf",
+					"count": 4
 				},
 				{
-					"id": "minecraft:skeleton_skull",
-					"count": 1
+					"id": "minecraft:small_dripleaf",
+					"count": 4
+				},
+				{
+					"id": "society:cave_carrot",
+					"count": 8
 				}
 			]
 		},
@@ -22,11 +26,11 @@
 			"population": 5,
 			"requested_items": [
 				{
-					"id": "society:prismatic_shard",
-					"count": 1
+					"id": "minecraft:decorated_pot",
+					"count": 4
 				},
 				{
-					"id": "minecraft:netherite_scrap",
+					"id": "culturaldelights:fried_potato",
 					"count": 16
 				}
 			]
@@ -35,8 +39,8 @@
 			"population": 7,
 			"requested_items": [
 				{
-					"id": "society:omni_geode",
-					"count": 32
+					"id": "starcatcher:dripstone_bobber",
+					"count": 1
 				}
 			]
 		}
@@ -61,10 +65,10 @@
 		{
 			"min_population": 8,
 			"drop": {
-				"id": "society:omni_geode",
+				"id": "starcatcher:dripstone_bait",
 				"count": 4
 			},
-			"chance": 0.22
+			"chance": 0.82
 		}
 	]
 }

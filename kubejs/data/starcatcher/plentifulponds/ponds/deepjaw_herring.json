@@ -1,5 +1,5 @@
 {
-	"color": "#999999",
+	"color": "#d8d2e5",
 	"fish": "starcatcher:deepjaw_herring",
 	"max_population": 10,
 	"max_roe": 1,
@@ -9,12 +9,12 @@
 			"population": 3,
 			"requested_items": [
 				{
-					"id": "create:raw_zinc",
-					"count": 16
+					"id": "minecraft:emerald",
+					"count": 4
 				},
 				{
-					"id": "create:zinc_ingot",
-					"count": 48
+					"id": "society:hops_seeds",
+					"count": 16
 				}
 			]
 		},
@@ -22,16 +22,12 @@
 			"population": 5,
 			"requested_items": [
 				{
-					"id": "society:placeholder",
-					"count": 1
+					"id": "vintagedelight:peanut",
+					"count": 32
 				},
 				{
-					"id": "create:brass_ingot",
-					"count": 16
-				},
-				{
-					"id": "windswept:ginger_root",
-					"count": 30
+					"id": "orchard:hazelnut",
+					"count": 4
 				}
 			]
 		},
@@ -39,16 +35,12 @@
 			"population": 7,
 			"requested_items": [
 				{
-					"id": "society:furniture_box",
+					"id": "society:hazelnut_ella",
 					"count": 1
 				},
 				{
-					"id": "society:battery",
-					"count": 4
-				},
-				{
-					"id": "society:canvas",
-					"count": 16
+					"id": "vintagedelight:magic_peanut",
+					"count": 1
 				}
 			]
 		}
@@ -57,26 +49,18 @@
 		{
 			"min_population": 4,
 			"drop": {
-				"id": "minecraft:granite",
-				"count": 64
+				"id": "minecraft:emerald",
+				"count": 4
 			},
-			"chance": 0.69
+			"chance": 0.34
 		},
 		{
 			"min_population": 6,
 			"drop": {
-				"id": "create:brass_ingot",
-				"count": 2
+				"id": "nomansland:walnuts",
+				"count": 8
 			},
-			"chance": 0.22
-		},
-		{
-			"min_population": 8,
-			"drop": {
-				"id": "furniture:display",
-				"count": 1
-			},
-			"chance": 0.16
+			"chance": 0.72
 		}
 	]
 }

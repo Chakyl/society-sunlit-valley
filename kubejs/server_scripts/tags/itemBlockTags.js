@@ -115,6 +115,7 @@ ServerEvents.tags('item', (e) => {
         e.remove('minecraft:small_flowers', sapling);
         e.remove('minecraft:flowers', sapling);
     });
+    e.add("society:has_durability", ['dew_drop_watering_cans:copper_watering_can', 'dew_drop_watering_cans:iron_watering_can', 'dew_drop_watering_cans:gold_watering_can', 'dew_drop_watering_cans:diamond_watering_can', 'dew_drop_watering_cans:netherite_watering_can']);
 })
 
 ServerEvents.tags('block', (e) => {
