@@ -226,6 +226,8 @@ if (global.RUN_DATAGEN) {
         { item: "unusualfishmod:ripper_tooth", tooltips: ["Threatens the fish in a Fish Pond into changing their active quest."] },
         { item: "society:wooden_fishing_crate", tooltips: ["A box of loot lost at sea...", "Place and break to open"] },
         { item: "society:mossy_fishing_crate", tooltips: ["A box of loot lost at sea and covered in moss...", "Place and break to open"] },
+        { item: "society:treasure_fishing_crate", tooltips: ["A box of valuable pirate loot lost at sea...", "Place and break to open"] },
+        { item: "society:armored_fishing_crate", tooltips: ["A very secure box found submerged in lava...", "Place and break to open"] },
         { item: "tanukidecor:diy_workbench", tooltips: ["Crafts any Catalog furniure item with Cobblestone, Logs, Clay Balls, and Iron Ingots"] },
         { item: "society:tanuki_catalog", tooltips: ["Allows you to purchase furniture from the ♤ §aTanuki collection"] },
         { item: "society:modern_catalog", tooltips: ["Allows you to purchase furniture from the ♧ §fModern collection"] },
@@ -235,6 +237,7 @@ if (global.RUN_DATAGEN) {
         { item: "society:thunder_totem", tooltips: ["Right click to summon a thunderstorm from its anger"] },
         { item: "husbandry:coop_manager", tooltips: ["Gives a coop animals like Chickens and Rabbits a place to live.", "Increasing the maximum affection of assigned animals to 10."] },
         { item: "husbandry:barn_manager", tooltips: ["Gives a barn animals like Cows and Sheep a place to live.", "Increasing the maximum affection of assigned animals to 10."] },
+        { item: "starcatcher:oxidised_copper_hook", tooltips: ["Can be crafted into other types of hooks."] }
     ];
 
     generateStandardTooltips(miscTooltips)
